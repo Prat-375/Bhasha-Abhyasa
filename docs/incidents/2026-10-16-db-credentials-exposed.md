@@ -4,7 +4,7 @@
 
 ## Summary
 
-Twice, a database password left this machine in terminal output that was shared with an external assistant during troubleshooting. The first time, the production password was typed on the same line as 'read -rs', so the command treated it as text and showed it on screen. The second time, a placeholder (<dev cluster host>) was left in the dev connection string instead of the real address. mongosh rejected it and printed the whole connection string, password included, in its error message. In both cases, nothing checked the output for secrets before it was shared. The production password was rotated within minutes, and the dev user was recreated with least privilege rights.
+Twice, a database password left this machine in terminal output that was shared with an external assistant during troubleshooting. The first time, the production password was typed on the same line as `read -rs`, so the command treated it as text and showed it on screen. The second time, a placeholder (`<dev cluster host>`) was left in the dev connection string instead of the real address. mongosh rejected it and printed the whole connection string, password included, in its error message. In both cases, nothing checked the output for secrets before it was shared. The production password was rotated within minutes, and the dev user was recreated with least-privilege rights.
 
 ## Timeline
 
@@ -37,7 +37,7 @@ Both credentials rotated or removed. Least-privilege dev user created; the over-
 
 ## Lessons
 
-Rule 1: Replace every placeholder before running; a leftover <…> is what triggered leak #2
-Rule 2: Secrets live in a chmod 600 env file, never typed into a command (leak #1).
-Rule 3: Name the filter: mask connection strings with sed before showing them
-Rule 4: Error messages print secrets too, so check the output, not only the command, before sharing it
+- **Replace every placeholder before running a command.** A leftover `<…>` caused the second leak.
+- **Secrets live in a `chmod 600` env file, never in a command.** Typing it after `read -rs` caused the first leak.
+- **Mask connection strings before showing them,** e.g. `sed 's#://[^@]*@#://USER:***@#'`.
+- **Error messages print secrets too.** Check the output, not only the command, before sharing it.

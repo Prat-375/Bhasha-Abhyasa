@@ -38,7 +38,7 @@ Any user who forgot their password since launch could not reset it and was locke
 
 ## Lessons
 
-- **Test the added or updated feature after deploy on the live site.** It would have caught the Forgot password feature if it worked properly. 
+- **Test the added or updated feature after deploy on the live site.** It would have caught the broken Forgot password feature on the day it was deployed. 
 - **Every network call needs a timeout and an error message.** The page hung because the email call had neither. 
 - **Email from a host: HTTPS method.** SMTP failed because Render's free plan blocks SMTP completely, to stop spammers since September 2025.
-- **Before relying on a free tier, read it's limits.** Blocked ports (#13) and the 30-day idle pause (#9) both broke production silently. 
+- **Before relying on a free tier, read its limits.** Blocked ports (#13) and the 30-day idle pause (#9) both broke production silently. 
