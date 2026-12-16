@@ -365,6 +365,44 @@ Each section has its own background theme that transitions smoothly:
 
 ---
 
+## ⚙️ Operations
+
+### Architecture (current)
+
+```mermaid
+flowchart LR
+  U[Users] --> FE[Frontend<br/>React · Vercel]
+  FE --> API[Backend API<br/>Node.js · Render free]
+  API --> DB[(MongoDB Atlas<br/>production project)]
+  UR[UptimeRobot<br/>every 5 min] -.-> API
+  OP[Operator laptop] -. read-only backup user .-> DB
+  OP -. encrypted backup .-> OD[(Off-site copy)]
+```
+
+### Environments
+
+| Environment | Frontend | Backend | Database | Who has access |
+| --- | --- | --- | --- | --- |
+| **Production** | Vercel | Render (free plan) | MongoDB Atlas, production project: real user data | Users through the website; the backend with its own database user; the operator only through a read-only backup user with a temporary IP entry |
+| **Development** | personal laptop | personal laptop (npm run dev) | bhasha-dev Atlas project, lesson content only and no users | Developer only: Atlas accepts the developer's IP; dev user with read/write on one database |
+
+### Recovery targets
+
+- **RPO (data that may be lost):** target 24 hours. Today: up to 14 days of user progress, because backups are taken by hand every two weeks; automated nightly backups are planned.
+- **RTO (time the app may be down):** target 1 hour. Today: not measured. production has never been restored from a backup. Detection now takes about 5 minutes (uptime monitoring). in incident #9 it took four weeks. A timed restore drill is planned.
+
+### Monitoring
+
+UptimeRobot calls the backend's `/api/health` endpoint every 5 minutes and emails the operator when it does not answer with success. The regular calls also keep the free backend awake, so its database connection stays open and the cluster is never paused for inactivity (incident #9).
+
+**Known gap:** `/api/health` does not check the database yet, so a database outage would not trigger an alert. A database-aware health check is planned.
+
+- [Backup and restore runbook](docs/runbooks/backup-restore.md)
+- [Incident log and postmortems](docs/incidents/README.md)
+- Every change goes through a pull request; `main` is protected.
+
+Production's IP access list is open (0.0.0.0/0), because the free backend host has no fixed IP; mitigated by strong credentials, least-privilege app user planned (step 15).
+
 ## 📝 Data Models
 
 ### Vocabulary Word
