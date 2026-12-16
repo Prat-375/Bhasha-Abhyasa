@@ -383,7 +383,7 @@ flowchart LR
 
 | Environment | Frontend | Backend | Database | Who has access |
 | --- | --- | --- | --- | --- |
-| **Production** | Vercel | Render (free plan) | MongoDB Atlas, production project: real user data | Users through the website; the backend with its own database user; the operator only through a read-only backup user with a temporary IP entry |
+| **Production** | Vercel | Render (free plan) | MongoDB Atlas, production project: real user data | Users through the website. the backend with its own database user. the operator through a read-only backup user |
 | **Development** | personal laptop | personal laptop (npm run dev) | bhasha-dev Atlas project, lesson content only and no users | Developer only: Atlas accepts the developer's IP; dev user with read/write on one database |
 
 ### Recovery targets
@@ -401,7 +401,9 @@ UptimeRobot calls the backend's `/api/health` endpoint every 5 minutes and email
 - [Incident log and postmortems](docs/incidents/README.md)
 - Every change goes through a pull request; `main` is protected.
 
-Production's IP access list is open (0.0.0.0/0), because the free backend host has no fixed IP; mitigated by strong credentials, least-privilege app user planned (step 15).
+### Known risks
+
+Production's IP access list is open (0.0.0.0/0) because the free backend host has no fixed outgoing IP. access is protected by strong, rotated credentials.
 
 ## 📝 Data Models
 
