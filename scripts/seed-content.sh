@@ -13,8 +13,7 @@ read -rp "Type 'seed' to continue: " answer
 
 for file in "$SEED_DIR"/*.json; do
   collection="$(basename "$file" .json)"
-  docker run --rm --network "$NETWORK" -e SEED_URI -v "$SEED_DIR:/seed:ro" mongo:8 \
-    mongoimport --uri "$SEED_URI" --collection "$collection" \
-      --file "/seed/$collection.json" --jsonArray --mode=upsert --quiet
+    docker run --rm --network "$NETWORK" -e SEED_URI -v "$SEED_DIR:/seed:ro" mongo:8 \
+    	sh -c 'mongoimport --uri "$SEED_URI" --collection "$1" --file "/seed/$1.json" --jsonArray --mode=upsert --quiet' _ "$collection"
   echo "seeded $collection"
 done
