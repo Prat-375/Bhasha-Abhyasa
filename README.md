@@ -121,78 +121,72 @@ bhasha_abhyasa/
 
 ### Prerequisites
 
-- Node.js v18+
-- MongoDB Atlas account
-- Google AI Studio API key (Gemini)
-- Gmail account (for OTP emails)
+- **Node.js 22.12+** (or 20.19+), required by Vite 8
+- **Docker**, used by the seed script, and for a local test database
+- **A MongoDB database:** a local Docker container (below) or a MongoDB Atlas cluster
+- *Optional:* a Google Gemini API key (AI features) and email settings (password reset). The app runs without them; only those features are off.
 
-### 1. Clone the repository
+### 1. Clone
 
 ```bash
 git clone https://github.com/Prat-375/Bhasha-Abhyasa.git
 cd Bhasha-Abhyasa
 ```
 
-### 2. Backend setup
+### 2. Start a database
+
+**Local (quickest):**
+
+```bash
+docker run -d --rm --name bhasha-mongo -p 27017:27017 mongo:8
+```
+
+Database URI: `mongodb://localhost:27017/Bhasha_abhyasha_config`
+
+**Or MongoDB Atlas:** create a cluster, a database user with read/write on the app's database only, and allow your IP. URI: `mongodb+srv://<USER>:<PASSWORD>@<HOST>/<DB_NAME>`
+
+### 3. Load the lesson content
+
+From the repository root:
+
+```bash
+SEED_URI='<your database URI>' SEED_NETWORK=host ./scripts/seed-content.sh
+```
+
+`SEED_NETWORK=host` is only needed for a database on `localhost`; leave it out for Atlas. The script asks for confirmation and can be run again safely (it upserts, it never deletes).
+
+### 4. Backend
 
 ```bash
 cd backend
-npm install
+npm ci
+cp .env.example .env
+chmod 600 .env
+openssl rand -hex 32        # use the output as JWT_SECRET
 ```
 
-Create `backend/.env`:
-
-```env
-PORT=5000
-MONGO_URI=mongodb+srv://your_connection_string
-JWT_SECRET=your_jwt_secret_key
-
-# Client URLs
-CLIENT_URL=http://localhost:5173
-PRODUCTION_CLIENT_URL=https://bhasha-abhyasa.vercel.app
-
-# Email (Gmail)
-EMAIL_USER=your_gmail@gmail.com
-EMAIL_PASS=your_gmail_app_password
-
-# Google Gemini AI
-GEMINI_API_KEY=your_gemini_api_key
-```
+In `backend/.env`, set at least `MONGO_URI` (your database URI) and `JWT_SECRET`. Leave the rest empty unless you need those features.
 
 ```bash
 npm run dev
 ```
 
-Backend runs at `http://localhost:5000`
+The log should show `MongoDB connected`. The backend runs at `http://localhost:5000`.
 
-### Load the lesson content
+### 5. Frontend
 
-The lesson content lives in `backend/seed/*.json`. To load it into an empty database:
-
-```bash
-SEED_URI='mongodb+srv://<USER>:<PASSWORD>@<HOST>/<DB_NAME>' ./scripts/seed-content.sh
-```
-
-The script asks for confirmation and can be run again safely (it upserts, it never deletes).
-
-### 3. Frontend setup
+In a second terminal, from the repository root:
 
 ```bash
 cd frontend
-npm install
-```
-
-Create `frontend/.env`:
-
-```env
-VITE_API_URL=http://localhost:5000
-```
-
-```bash
+npm ci
+cp .env.example .env        # points the frontend at http://localhost:5000
 npm run dev
 ```
 
-Frontend runs at `http://localhost:5173`
+Open `http://localhost:5173`, sign up a test user, and open a lesson.
+
+> `.env` files are git-ignored and must never be committed. All settings are listed in `backend/.env.example`.
 
 ---
 
