@@ -403,7 +403,7 @@ UptimeRobot calls the backend's `/api/health` endpoint every 5 minutes and email
 
 ### Known risks
 
-Production's IP access list is open (0.0.0.0/0) because the free backend host has no fixed outgoing IP. access is protected by strong, rotated credentials.
+Production's IP access list is open (0.0.0.0/0) because the free backend host has no fixed outgoing IP. access is protected by strong credentials.
 
 ## 📝 Data Models
 
