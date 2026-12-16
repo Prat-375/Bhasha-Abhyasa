@@ -165,6 +165,16 @@ npm run dev
 
 Backend runs at `http://localhost:5000`
 
+### Load the lesson content
+
+The lesson content lives in `backend/seed/*.json`. To load it into an empty database:
+
+```bash
+SEED_URI='mongodb+srv://<USER>:<PASSWORD>@<HOST>/<DB_NAME>' ./scripts/seed-content.sh
+```
+
+The script asks for confirmation and can be run again safely (it upserts, it never deletes).
+
 ### 3. Frontend setup
 
 ```bash

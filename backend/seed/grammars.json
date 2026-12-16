@@ -1,0 +1,4649 @@
+[{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03f2"
+	},
+	"level": "A2",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.379Z"
+	},
+	"lessons": [
+		{
+			"id": "a2-g1",
+			"title": "Simple Past Tense — Präteritum",
+			"icon": "⏪",
+			"explanation": "The Präteritum (simple past) is used mainly in written German — narratives, literature, news reports. In spoken German, the Perfekt is preferred EXCEPT for sein (war), haben (hatte) and modal verbs which always use Präteritum even in speech.",
+			"rules": [
+				"Regular (weak) verbs: stem + -te endings",
+				"ich/er/sie/es → -te, du → -test, wir/sie/Sie → -ten, ihr → -tet",
+				"Irregular (strong) verbs: vowel change, no -te: gehen→ging, kommen→kam, sehen→sah",
+				"sein: war, haben: hatte, gehen: ging, kommen: kam — must memorise",
+				"⚠️ In SPEECH: use Perfekt for most verbs, Präteritum ONLY for: war, hatte, konnte, musste, wollte...",
+				"⚠️ In WRITING: Präteritum is standard throughout narrative texts"
+			],
+			"table": {
+				"headers": [
+					"Person",
+					"spielen (weak)",
+					"gehen (strong)",
+					"sein",
+					"haben"
+				],
+				"rows": [
+					[
+						"ich",
+						"spielte",
+						"ging",
+						"war",
+						"hatte"
+					],
+					[
+						"du",
+						"spieltest",
+						"gingst",
+						"warst",
+						"hattest"
+					],
+					[
+						"er/sie/es",
+						"spielte",
+						"ging",
+						"war",
+						"hatte"
+					],
+					[
+						"wir",
+						"spielten",
+						"gingen",
+						"waren",
+						"hatten"
+					],
+					[
+						"ihr",
+						"spieltet",
+						"gingt",
+						"wart",
+						"hattet"
+					],
+					[
+						"sie/Sie",
+						"spielten",
+						"gingen",
+						"waren",
+						"hatten"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c968fd"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich spielte Fußball.",
+					"en": "I played football. (weak regular)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c968fe"
+					}
+				},
+				{
+					"de": "Er ging nach Hause.",
+					"en": "He went home. (strong irregular)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c968ff"
+					}
+				},
+				{
+					"de": "Sie war müde.",
+					"en": "She was tired. (sein→war, used in speech too)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96900"
+					}
+				},
+				{
+					"de": "Wir hatten keine Zeit.",
+					"en": "We had no time. (haben→hatten)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96901"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich ___ gestern Fußball. (spielen — Präteritum)",
+					"answer": "spielte",
+					"hint": "regular weak verb: stem + -te",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96902"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er ___ nach Berlin. (gehen — Präteritum)",
+					"answer": "ging",
+					"hint": "strong verb: gehen → ging",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96903"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Sie ___ sehr müde. (sein — Präteritum)",
+					"answer": "war",
+					"hint": "sein → war — used in speech AND writing",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96904"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Wir ___ keine Zeit. (haben — Präteritum)",
+					"answer": "hatten",
+					"hint": "haben → hatten",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96905"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c968fc"
+			}
+		},
+		{
+			"id": "a2-g2",
+			"title": "Modal Verbs",
+			"icon": "🎛️",
+			"explanation": "Modal verbs express ability, necessity, permission, obligation and desire. They conjugate irregularly and always send the main verb (infinitive) to the END. The ich and er/sie/es forms are always identical in present tense.",
+			"rules": [
+				"Structure: Modal (pos. 2) + … + Infinitive (at end)",
+				"können = can / be able to (ability)",
+				"müssen = must / have to (necessity)",
+				"wollen = to want to (intention)",
+				"dürfen = may / be allowed to (permission)",
+				"sollen = should / be supposed to (external obligation)",
+				"möchten = would like (polite wish — use for ordering!)",
+				"⚠️ ich = er/sie/es form for ALL modals: ich kann = er kann",
+				"⚠️ möchten vs. wollen: 'Ich möchte' is polite. 'Ich will' sounds demanding."
+			],
+			"table": {
+				"headers": [
+					"",
+					"können",
+					"müssen",
+					"wollen",
+					"dürfen",
+					"sollen",
+					"möchten"
+				],
+				"rows": [
+					[
+						"ich",
+						"kann",
+						"muss",
+						"will",
+						"darf",
+						"soll",
+						"möchte"
+					],
+					[
+						"du",
+						"kannst",
+						"musst",
+						"willst",
+						"darfst",
+						"sollst",
+						"möchtest"
+					],
+					[
+						"er/sie/es",
+						"kann",
+						"muss",
+						"will",
+						"darf",
+						"soll",
+						"möchte"
+					],
+					[
+						"wir",
+						"können",
+						"müssen",
+						"wollen",
+						"dürfen",
+						"sollen",
+						"möchten"
+					],
+					[
+						"ihr",
+						"könnt",
+						"müsst",
+						"wollt",
+						"dürft",
+						"sollt",
+						"möchtet"
+					],
+					[
+						"sie/Sie",
+						"können",
+						"müssen",
+						"wollen",
+						"dürfen",
+						"sollen",
+						"möchten"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96907"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich kann Deutsch sprechen.",
+					"en": "I can speak German.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96908"
+					}
+				},
+				{
+					"de": "Du musst das lernen.",
+					"en": "You have to learn that.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96909"
+					}
+				},
+				{
+					"de": "Darf ich hier parken?",
+					"en": "May I park here?",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9690a"
+					}
+				},
+				{
+					"de": "Ich möchte einen Kaffee.",
+					"en": "I would like a coffee. (polite!)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9690b"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich ___ nicht kommen. (können)",
+					"answer": "kann",
+					"hint": "ich + können = kann",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9690c"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ ich hier fotografieren? (dürfen)",
+					"answer": "Darf",
+					"hint": "permission → dürfen; ich-form",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9690d"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich ___ einen Kaffee, bitte. (möchten — polite)",
+					"answer": "möchte",
+					"hint": "möchten, ich-form",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9690e"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er ___ um 8 Uhr da sein. (sollen)",
+					"answer": "soll",
+					"hint": "sollen = external obligation",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9690f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96906"
+			}
+		},
+		{
+			"id": "a2-g3",
+			"title": "Comparative & Superlative Adjectives",
+			"icon": "📊",
+			"explanation": "Comparatives compare two things (bigger, older). Superlatives compare three or more (biggest, oldest). Most German comparatives add -er; many short adjectives also add an umlaut. Superlatives use 'am + -sten' or '-st-' as an attributive form.",
+			"rules": [
+				"Comparative: adjective + -er: alt→älter, groß→größer, schnell→schneller",
+				"Adjectives ending -e: just add -r: teuer→teurer, dunkel→dunkler",
+				"Superlative: am + adjective + -sten: am ältesten, am größten, am schnellsten",
+				"Attributive superlative: -ste/-sten: das älteste, der schnellste",
+				"Irregular: gut→besser→am besten; viel→mehr→am meisten; hoch→höher→am höchsten",
+				"Comparison: X ist … als Y: Er ist älter als sie.",
+				"⚠️ Short adjectives with a/o/u often get umlaut in comparative: alt→älter, jung→jünger, groß→größer"
+			],
+			"table": {
+				"headers": [
+					"Adjective",
+					"Comparative",
+					"Superlative"
+				],
+				"rows": [
+					[
+						"alt (old)",
+						"älter",
+						"am ältesten"
+					],
+					[
+						"groß (big)",
+						"größer",
+						"am größten"
+					],
+					[
+						"jung (young)",
+						"jünger",
+						"am jüngsten"
+					],
+					[
+						"teuer (expensive)",
+						"teurer",
+						"am teuersten"
+					],
+					[
+						"gut (good)",
+						"besser",
+						"am besten"
+					],
+					[
+						"viel (much)",
+						"mehr",
+						"am meisten"
+					],
+					[
+						"hoch (high)",
+						"höher",
+						"am höchsten"
+					],
+					[
+						"lang (long)",
+						"länger",
+						"am längsten"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96911"
+				}
+			},
+			"examples": [
+				{
+					"de": "Peter ist älter als Maria.",
+					"en": "Peter is older than Maria.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96912"
+					}
+				},
+				{
+					"de": "Mein Auto ist größer als deins.",
+					"en": "My car is bigger than yours.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96913"
+					}
+				},
+				{
+					"de": "Das ist das beste Restaurant.",
+					"en": "That is the best restaurant.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96914"
+					}
+				},
+				{
+					"de": "Sie läuft am schnellsten.",
+					"en": "She runs the fastest.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96915"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Er ist ___ als sie. (alt — comparative)",
+					"answer": "älter",
+					"hint": "alt → älter (umlaut change)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96916"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "'gut' → comparative: ___, superlative: ___",
+					"answer": "besser / am besten",
+					"hint": "completely irregular",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96917"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Sie ist die ___ Schülerin. (gut — attributive superlative, fem.)",
+					"answer": "beste",
+					"hint": "attributive superlative fem. = beste",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96918"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96910"
+			}
+		},
+		{
+			"id": "a2-g4",
+			"title": "Reflexive Verbs",
+			"icon": "🔄",
+			"explanation": "Reflexive verbs express actions directed back at the subject. They require a reflexive pronoun (mich, dich, sich...). Some verbs are ALWAYS reflexive; others can be used both ways. When there's also a direct object, use the dative reflexive pronoun.",
+			"rules": [
+				"Accusative reflexive: ich→mich, du→dich, er/sie/es/Sie→sich, wir→uns, ihr→euch",
+				"Dative reflexive: ich→mir, du→dir, er/sie/es/Sie→sich, wir→uns, ihr→euch",
+				"Use accusative when the reflexive pronoun IS the direct object: Ich wasche mich.",
+				"Use dative when there is ANOTHER direct object: Ich wasche mir die Hände.",
+				"Always reflexive verbs: sich beeilen, sich erkälten, sich treffen, sich setzen, sich erinnern, sich fühlen",
+				"In Perfekt: pronoun stays: Ich habe mich gewaschen."
+			],
+			"table": {
+				"headers": [
+					"Person",
+					"Accusative",
+					"Dative"
+				],
+				"rows": [
+					[
+						"ich",
+						"mich",
+						"mir"
+					],
+					[
+						"du",
+						"dich",
+						"dir"
+					],
+					[
+						"er/sie/es",
+						"sich",
+						"sich"
+					],
+					[
+						"wir",
+						"uns",
+						"uns"
+					],
+					[
+						"ihr",
+						"euch",
+						"euch"
+					],
+					[
+						"sie/Sie",
+						"sich",
+						"sich"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c9691a"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich wasche mich. (acc.)",
+					"en": "I wash myself. (no other object)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9691b"
+					}
+				},
+				{
+					"de": "Ich wasche mir die Hände. (dat.)",
+					"en": "I wash my hands. (die Hände = direct object)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9691c"
+					}
+				},
+				{
+					"de": "Wir treffen uns um 8 Uhr.",
+					"en": "We meet at 8 o'clock.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9691d"
+					}
+				},
+				{
+					"de": "Ich fühle mich gut.",
+					"en": "I feel good.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9691e"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich wasche ___. (mich/mir — no other object)",
+					"answer": "mich",
+					"hint": "no other direct object → accusative → mich",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9691f"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich wasche ___ die Hände. (mich/mir)",
+					"answer": "mir",
+					"hint": "Hände = direct object → reflexive is dative → mir",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96920"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er setzt ___. (sich/mich)",
+					"answer": "sich",
+					"hint": "er/sie/es always use 'sich'",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96921"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96919"
+			}
+		},
+		{
+			"id": "a2-g5",
+			"title": "Future Tense — Futur I",
+			"icon": "🔮",
+			"explanation": "German expresses the future in two main ways: werden + infinitive (formal/emphatic future), or present tense + time expression (very common in everyday speech). 'werden' alone without an infinitive means 'to become'.",
+			"rules": [
+				"Futur I: werden (conjugated) + infinitive at the END",
+				"werden conjugation: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden",
+				"Present tense + time word is MORE NATURAL in conversation: Ich gehe morgen ins Kino.",
+				"werden + infinitive for: formal statements, promises, predictions, assumptions",
+				"Assumption/probability: Er wird wohl krank sein. (He's probably ill.)",
+				"⚠️ 'werden' alone = to become: Er wird Arzt. (He is becoming a doctor.) — NO infinitive!"
+			],
+			"table": {
+				"headers": [
+					"Subject",
+					"werden",
+					"Full example"
+				],
+				"rows": [
+					[
+						"ich",
+						"werde",
+						"Ich werde lernen."
+					],
+					[
+						"du",
+						"wirst",
+						"Du wirst reisen."
+					],
+					[
+						"er/sie/es",
+						"wird",
+						"Er wird kommen."
+					],
+					[
+						"wir",
+						"werden",
+						"Wir werden gehen."
+					],
+					[
+						"ihr",
+						"werdet",
+						"Ihr werdet sehen."
+					],
+					[
+						"sie/Sie",
+						"werden",
+						"Sie werden ankommen."
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96923"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich werde Deutsch lernen.",
+					"en": "I will learn German. (werden + infinitive)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96924"
+					}
+				},
+				{
+					"de": "Nächste Woche fliege ich nach Berlin.",
+					"en": "Next week I'm flying to Berlin. (present + time word)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96925"
+					}
+				},
+				{
+					"de": "Er wird wohl krank sein.",
+					"en": "He's probably ill. (assumption)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96926"
+					}
+				},
+				{
+					"de": "Er wird Arzt.",
+					"en": "He is becoming a doctor. (werden alone = to become)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96927"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Morgen ___ ich nach Hamburg fahren. (werden — ich)",
+					"answer": "werde",
+					"hint": "ich + werden = werde",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96928"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Sie ___ wohl zu Hause sein. (werden — assumption)",
+					"answer": "wird",
+					"hint": "er/sie/es + werden = wird",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96929"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er ___ Ingenieur. (werden alone = to become)",
+					"answer": "wird",
+					"hint": "wird alone = becomes",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9692a"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96922"
+			}
+		},
+		{
+			"id": "a2-g6",
+			"title": "Imperatives — Commands & Requests",
+			"icon": "❗",
+			"explanation": "Imperatives give commands, instructions or requests. The form changes for du (informal), ihr (plural informal) and Sie (formal). Polite commands add 'bitte'.",
+			"rules": [
+				"du-form: remove du + verb ending → bare stem (± -e): Komm! Lern! Mach!",
+				"Some add -e for pronunciation: Warte! Atme! (stems ending -t, -d, -m, -n)",
+				"Irregular du-forms: sein→Sei!, haben→Hab!, fahren→Fahr!, nehmen→Nimm!",
+				"ihr-form: same as regular ihr conjugation: Kommt! Lernt! Geht!",
+				"Sie-form: infinitive + Sie: Kommen Sie! Lernen Sie! Gehen Sie bitte!",
+				"Negative: add 'nicht': Mach das nicht! Seid nicht so laut!",
+				"⚠️ Separable verbs split: Ruf mich an! (anrufen); Steh auf! (aufstehen)"
+			],
+			"table": {
+				"headers": [
+					"Form",
+					"Regular",
+					"Irregular"
+				],
+				"rows": [
+					[
+						"du",
+						"Komm! Lern! Mach!",
+						"Sei ruhig! Hab Geduld! Nimm das!"
+					],
+					[
+						"ihr",
+						"Kommt! Lernt!",
+						"Seid leise! Habt Spaß!"
+					],
+					[
+						"Sie (formal)",
+						"Kommen Sie! Lernen Sie!",
+						"Seien Sie vorsichtig!"
+					],
+					[
+						"Negative du",
+						"Mach das nicht!",
+						"Sei nicht so laut!"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c9692c"
+				}
+			},
+			"examples": [
+				{
+					"de": "Komm her!",
+					"en": "Come here! (du)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9692d"
+					}
+				},
+				{
+					"de": "Gehen Sie bitte nach links.",
+					"en": "Please go left. (Sie)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9692e"
+					}
+				},
+				{
+					"de": "Seid leise!",
+					"en": "Be quiet! (ihr)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9692f"
+					}
+				},
+				{
+					"de": "Ruf mich an!",
+					"en": "Call me! (anrufen — separable)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96930"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "___ bitte Platz! (nehmen — du, irregular)",
+					"answer": "Nimm",
+					"hint": "nehmen → irregular: Nimm!",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96931"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ Sie bitte langsam. (sprechen — Sie-form)",
+					"answer": "Sprechen",
+					"hint": "Sie-form: infinitive + Sie",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96932"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ nicht so laut! (sein — du)",
+					"answer": "Sei",
+					"hint": "sein → Sei!",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96933"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c9692b"
+			}
+		},
+		{
+			"id": "a2-g7",
+			"title": "Word Order — Advanced Rules",
+			"icon": "🌐",
+			"explanation": "Beyond the basic V2 rule, German word order follows the TeKaMoLo principle for ordering adverbials: Temporal (when), Kausal (why), Modal (how), Lokal (where). Object ordering and position of 'nicht' also follow consistent rules.",
+			"rules": [
+				"V2 rule: conjugated verb ALWAYS in position 2 in main clauses",
+				"TeKaMoLo: Time → Cause → Manner → Location (order of adverbials)",
+				"Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin.",
+				"Pronoun objects before noun objects: Ich gebe es ihm. (not: Ich gebe ihm es.)",
+				"'nicht' before the element it negates; at end if negating whole predicate",
+				"Infinitives and Partizip II always at the very end",
+				"Separable verb prefix: always at the very end of main clause",
+				"Subordinate clauses: ALL verbs go to end; modal + infinitive → infinitive last, modal before"
+			],
+			"table": {
+				"headers": [
+					"Rule",
+					"Example"
+				],
+				"rows": [
+					[
+						"TeKaMoLo",
+						"Ich fahre [morgen] [wegen Arbeit] [mit dem Zug] [nach Berlin]."
+					],
+					[
+						"Pronoun before noun object",
+						"Ich gebe es ihm. (not: Ich gebe ihm das Buch → both noun: Ich gebe dem Mann das Buch.)"
+					],
+					[
+						"'nicht' at end",
+						"Ich schlafe nicht. / Ich gehe nicht ins Kino."
+					],
+					[
+						"Separable prefix at end",
+						"Ich stehe um 7 Uhr auf."
+					],
+					[
+						"Infinitive at end",
+						"Ich kann morgen nicht kommen."
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96935"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich fahre morgen mit dem Bus in die Stadt.",
+					"en": "I'm going to the city by bus tomorrow. (TeKaMoLo)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96936"
+					}
+				},
+				{
+					"de": "Ich gebe es ihr.",
+					"en": "I give it to her. (pronouns: accusative before dative)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96937"
+					}
+				},
+				{
+					"de": "Er stellt das Buch morgen zurück.",
+					"en": "He will return the book tomorrow. (separable: zurück at end)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96938"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "TeKaMoLo: T=time, e=cause, K=manner, a=location OR T=___, e=___, K=___, a=___?",
+					"answer": "Temporal, Kausal, Modal, Lokal",
+					"hint": "TeKaMoLo = Temporal, Kausal, Modal, Lokal",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96939"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich gebe ___ ihm. (es — pronoun object)",
+					"answer": "es",
+					"hint": "pronoun object comes before: Ich gebe es ihm.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9693a"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96934"
+			}
+		},
+		{
+			"id": "a2-g8",
+			"title": "Question Words — W-Fragen",
+			"icon": "❓",
+			"explanation": "Question words (W-Fragen) ask for specific information. They all begin with W and the verb comes in second position right after the question word.",
+			"rules": [
+				"Wer? = Who? (nominative): Wer ist das?",
+				"Wen? = Whom? (accusative): Wen siehst du?",
+				"Wem? = To whom? (dative): Wem gibst du das?",
+				"Wessen? = Whose? (genitive): Wessen Buch ist das?",
+				"Was? = What?: Was machst du?",
+				"Wo? = Where? (location), Wohin? = Where to? (movement), Woher? = Where from?",
+				"Wann? = When?, Warum? = Why?, Wie? = How?",
+				"Wie viel? = How much?, Wie viele? = How many?, Welcher/Welche/Welches? = Which?"
+			],
+			"table": {
+				"headers": [
+					"Question word",
+					"English",
+					"Example"
+				],
+				"rows": [
+					[
+						"Wer?",
+						"Who? (nom.)",
+						"Wer ist das?"
+					],
+					[
+						"Wen?",
+						"Whom? (acc.)",
+						"Wen siehst du?"
+					],
+					[
+						"Was?",
+						"What?",
+						"Was machst du?"
+					],
+					[
+						"Wo? / Wohin? / Woher?",
+						"Where? / To? / From?",
+						"Wo bist du? / Wohin gehst du?"
+					],
+					[
+						"Wann?",
+						"When?",
+						"Wann kommst du?"
+					],
+					[
+						"Warum?",
+						"Why?",
+						"Warum bist du traurig?"
+					],
+					[
+						"Wie?",
+						"How?",
+						"Wie geht es dir?"
+					],
+					[
+						"Wie viel/viele?",
+						"How much/many?",
+						"Wie viel kostet das?"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c9693c"
+				}
+			},
+			"examples": [
+				{
+					"de": "Wer ist dieser Mann?",
+					"en": "Who is this man?",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9693d"
+					}
+				},
+				{
+					"de": "Wohin fährst du im Urlaub?",
+					"en": "Where are you going on holiday?",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9693e"
+					}
+				},
+				{
+					"de": "Welches Buch liest du?",
+					"en": "Which book are you reading?",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9693f"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "___ ist dein Name? (What)",
+					"answer": "Was",
+					"hint": "What = Was",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96940"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ kommst du? (Where from)",
+					"answer": "Woher",
+					"hint": "Where from = Woher",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96941"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ fährt der Zug? (Where to — movement)",
+					"answer": "Wohin",
+					"hint": "direction/movement = Wohin",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96942"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ gehört dieses Buch? (Whose)",
+					"answer": "Wem / Wessen",
+					"hint": "Wessen = whose (genitive) or Wem gehört = dative of belonging",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96943"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c9693b"
+			}
+		},
+		{
+			"id": "a2-g9",
+			"title": "Possessive Adjectives",
+			"icon": "👥",
+			"explanation": "Possessive adjectives (mein, dein, sein, ihr...) show ownership. They agree with the noun they describe in gender, case and number — they follow the same pattern as the indefinite article ein/eine.",
+			"rules": [
+				"mein (my), dein (your-informal), sein (his/its-masc/neut), ihr (her/its-fem)",
+				"unser (our), euer (your-plural), ihr (their), Ihr (your-formal)",
+				"All follow ein-pattern: mein(m), meine(f), mein(n), meine(pl)",
+				"Accusative masc: meinen, deinen, seinen, ihren...",
+				"Dative: meinem(m/n), meiner(f), meinen(pl)",
+				"⚠️ 'euer' drops the e before endings: euer→eure, eurem, euren"
+			],
+			"table": {
+				"headers": [
+					"Possessive",
+					"English",
+					"Masc. nom.",
+					"Fem. nom.",
+					"Neut. nom."
+				],
+				"rows": [
+					[
+						"mein",
+						"my",
+						"mein",
+						"meine",
+						"mein"
+					],
+					[
+						"dein",
+						"your (inf.)",
+						"dein",
+						"deine",
+						"dein"
+					],
+					[
+						"sein",
+						"his/its",
+						"sein",
+						"seine",
+						"sein"
+					],
+					[
+						"ihr",
+						"her/their",
+						"ihr",
+						"ihre",
+						"ihr"
+					],
+					[
+						"unser",
+						"our",
+						"unser",
+						"unsere",
+						"unser"
+					],
+					[
+						"Ihr",
+						"your (formal)",
+						"Ihr",
+						"Ihre",
+						"Ihr"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96945"
+				}
+			},
+			"examples": [
+				{
+					"de": "Das ist mein Buch.",
+					"en": "That is my book. (neuter)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96946"
+					}
+				},
+				{
+					"de": "Wo ist deine Katze?",
+					"en": "Where is your cat? (feminine)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96947"
+					}
+				},
+				{
+					"de": "Ich sehe seinen Hund.",
+					"en": "I see his dog. (masculine accusative → seinen)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96948"
+					}
+				},
+				{
+					"de": "Wir besuchen unsere Freunde.",
+					"en": "We visit our friends. (plural)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96949"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Das ist ___ Buch. (my — neuter)",
+					"answer": "mein",
+					"hint": "neuter nom. → mein",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9694a"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich sehe ___ Hund. (his — masc. accusative)",
+					"answer": "seinen",
+					"hint": "masc. acc. → seinen",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9694b"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Wo sind ___ Schlüssel? (your plural informal — pl.)",
+					"answer": "eure",
+					"hint": "euer + plural → eure",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9694c"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96944"
+			}
+		}
+	],
+	"updatedAt": {
+		"$date": "2026-05-30T13:48:04.284Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03f5"
+	},
+	"level": "C1",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.508Z"
+	},
+	"lessons": [
+		{
+			"id": "c1-g1",
+			"title": "Konjunktiv I — Reported Speech",
+			"icon": "💬",
+			"explanation": "Konjunktiv I (KI) is the standard form for reported speech in formal written German — journalism, official reports, academic writing. It signals neutral reporting of someone else's words. When KI is identical to the indicative, use KII instead.",
+			"rules": [
+				"KI formation: infinitive stem + -e endings: er habe, sie sei, er komme, er fahre",
+				"sein: ich sei, er sei, wir seien, sie seien",
+				"haben: er habe, sie habe (wir hätten if wir haben = indicative)",
+				"Most distinctive: 3rd person singular where KI ≠ indicative: er komme (≠ er kommt)",
+				"If KI = indicative: use KII or würde-form: wir würden sagen (not: wir sagen)",
+				"With/without 'dass': Er sagte, er sei krank. / Er sagte, dass er krank sei.",
+				"KI is NEUTRAL — reports without endorsing. Not doubt (that's KII).",
+				"⚠️ Tense shift: present direct → KI present. Past direct → KI Perfekt (er habe gesagt)"
+			],
+			"table": {
+				"headers": [
+					"Verb",
+					"3rd sg. Indicative",
+					"3rd sg. KI",
+					"Distinctive?"
+				],
+				"rows": [
+					[
+						"sein",
+						"ist",
+						"sei",
+						"✓ Yes"
+					],
+					[
+						"haben",
+						"hat",
+						"habe",
+						"✓ Yes"
+					],
+					[
+						"kommen",
+						"kommt",
+						"komme",
+						"✓ Yes"
+					],
+					[
+						"gehen",
+						"geht",
+						"gehe",
+						"✓ Yes"
+					],
+					[
+						"machen (wir)",
+						"machen",
+						"machen",
+						"✗ → use KII"
+					],
+					[
+						"werden",
+						"wird",
+						"werde",
+						"✓ Yes"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96a4a"
+				}
+			},
+			"examples": [
+				{
+					"de": "Die Ministerin sagte, sie habe keine Kenntnis davon.",
+					"en": "The minister said she had no knowledge of it.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a4b"
+					}
+				},
+				{
+					"de": "Er behauptete, er sei unschuldig.",
+					"en": "He claimed he was innocent.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a4c"
+					}
+				},
+				{
+					"de": "Die Zeitung berichtete, der Verdächtige sei geflohen.",
+					"en": "The paper reported the suspect had fled.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a4d"
+					}
+				},
+				{
+					"de": "Sie erklärte, sie werde das Problem lösen.",
+					"en": "She stated she would solve the problem.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a4e"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Er sagte, er ___ krank. (sein — KI, 3rd sg.)",
+					"answer": "sei",
+					"hint": "KI of sein for er = sei",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a4f"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Sie behauptete, sie ___ die Wahrheit gesagt. (haben — KI Perfekt)",
+					"answer": "habe",
+					"hint": "KI of haben = habe + gesagt",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a50"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Die Zeitung schrieb, die Preise ___ gestiegen. (sein — KI, plural)",
+					"answer": "seien",
+					"hint": "KI of sein, plural = seien",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a51"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96a49"
+			}
+		},
+		{
+			"id": "c1-g2",
+			"title": "Complex Passive Constructions",
+			"icon": "🏗️",
+			"explanation": "At C1 level, passive constructions combine with modals, multiple tenses, Konjunktiv and infinitive constructions. The Rezipientenpassiv (bekommen-passive) and impersonal passive are also important.",
+			"rules": [
+				"Passive + modal: Das Problem muss gelöst werden.",
+				"Passive + KII: Das müsste sofort erledigt werden. (should be done)",
+				"Passive KI (reported): Es werde davon ausgegangen, dass…",
+				"Futur II Passiv: Das wird erledigt worden sein. (will have been done)",
+				"Rezipientenpassiv: bekommen/kriegen + PP: Sie bekommt das Buch geschenkt.",
+				"Impersonal passive: es wird + PP: Hier wird nicht geraucht. / Es wird gefeiert.",
+				"sein + zu + Infinitiv: Das ist zu bedenken. (must be considered — formal, written)",
+				"⚠️ sein + zu + inf. = obligation or possibility: Das ist nicht zu leugnen."
+			],
+			"table": {
+				"headers": [
+					"Construction",
+					"Formula",
+					"Example"
+				],
+				"rows": [
+					[
+						"Passive + modal",
+						"muss/kann + PP + werden",
+						"Das muss sofort erledigt werden."
+					],
+					[
+						"Passive + KII",
+						"müsste/könnte + PP + werden",
+						"Das müsste erklärt werden."
+					],
+					[
+						"Rezipientenpassiv",
+						"bekommt/kriegt + PP",
+						"Er bekommt ein Buch geschenkt."
+					],
+					[
+						"Impersonal passive",
+						"es wird + PP (no subject)",
+						"Es wird hier nicht geraucht."
+					],
+					[
+						"sein + zu + inf.",
+						"ist/war + zu + inf.",
+						"Das ist zu bedenken."
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96a53"
+				}
+			},
+			"examples": [
+				{
+					"de": "Das Problem muss dringend gelöst werden.",
+					"en": "The problem must be solved urgently.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a54"
+					}
+				},
+				{
+					"de": "Es wird davon ausgegangen, dass die Zahlen stimmen.",
+					"en": "It is assumed that the figures are correct.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a55"
+					}
+				},
+				{
+					"de": "Sie bekommt jeden Monat ein Gehalt überwiesen.",
+					"en": "She has a salary transferred each month.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a56"
+					}
+				},
+				{
+					"de": "Das ist nicht zu leugnen.",
+					"en": "That cannot be denied.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a57"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Das Problem ___ sofort gelöst werden. (must — modal passive)",
+					"answer": "muss",
+					"hint": "passive + modal: muss + PP + werden",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a58"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Es ___ nicht geraucht. (impersonal passive)",
+					"answer": "wird",
+					"hint": "impersonal passive: es wird + PP",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a59"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Das ___ zu bedenken. (sein + zu — obligation)",
+					"answer": "ist",
+					"hint": "sein + zu + inf: ist zu bedenken",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a5a"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96a52"
+			}
+		},
+		{
+			"id": "c1-g3",
+			"title": "Nominalisation — Nominalstil",
+			"icon": "📚",
+			"explanation": "Academic, legal and business German uses nouns derived from verbs and adjectives (Nominalstil) to write formally and concisely. Understanding nominalisation is crucial for C1 writing tasks and reading comprehension.",
+			"rules": [
+				"Verb → noun: lösen→die Lösung, entwickeln→die Entwicklung, einführen→die Einführung",
+				"Adjective → noun: wichtig→die Wichtigkeit, schön→die Schönheit, klar→die Klarheit",
+				"Infinitive as neuter noun: das Lernen, das Schreiben, das Verstehen",
+				"Noun gender: -ung (f), -heit/-keit (f), -schaft (f), -nis (n/f), -tum (n)",
+				"Verb phrase → noun phrase: Man löste das Problem → Die Lösung des Problems",
+				"Nomen-Verb-Verbindungen: eine Entscheidung treffen, in Frage stellen, zur Verfügung stellen",
+				"⚠️ Avoid personal pronouns and active verbs in formal writing — use nouns instead",
+				"⚠️ Nominalstil makes text denser and more formal — overuse sounds unnatural in speech"
+			],
+			"table": {
+				"headers": [
+					"Verb/Adj.",
+					"Noun",
+					"Gender",
+					"Example"
+				],
+				"rows": [
+					[
+						"entwickeln",
+						"die Entwicklung",
+						"f (-ung)",
+						"die technologische Entwicklung"
+					],
+					[
+						"verbessern",
+						"die Verbesserung",
+						"f (-ung)",
+						"eine Verbesserung der Situation"
+					],
+					[
+						"wichtig",
+						"die Wichtigkeit",
+						"f (-keit)",
+						"die Wichtigkeit des Themas"
+					],
+					[
+						"einführen",
+						"die Einführung",
+						"f (-ung)",
+						"die Einführung neuer Maßnahmen"
+					],
+					[
+						"lernen",
+						"das Lernen",
+						"n (inf.)",
+						"Das Lernen macht Spaß."
+					],
+					[
+						"forschen",
+						"die Forschung",
+						"f",
+						"neue Forschungsergebnisse"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96a5c"
+				}
+			},
+			"examples": [
+				{
+					"de": "Die Einführung neuer Maßnahmen führte zu Verbesserungen.",
+					"en": "The introduction of new measures led to improvements.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a5d"
+					}
+				},
+				{
+					"de": "Man hat entschieden → Die Entscheidung wurde getroffen.",
+					"en": "A decision was made.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a5e"
+					}
+				},
+				{
+					"de": "Das Problem wurde gelöst → Die Lösung des Problems war erfolgreich.",
+					"en": "The solution to the problem was successful.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a5f"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "'entwickeln' → nominalisiert: ___",
+					"answer": "die Entwicklung",
+					"hint": "entwickeln → die Entwicklung (-ung → feminine)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a60"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "'eine Entscheidung ___' (to make a decision — Nomen-Verb-Verbindung)",
+					"answer": "treffen",
+					"hint": "fixed collocation: eine Entscheidung treffen",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a61"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Verb → Nomen: 'Man verbesserte das System' → '___ des Systems'",
+					"answer": "Die Verbesserung",
+					"hint": "verbessern → die Verbesserung",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a62"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96a5b"
+			}
+		},
+		{
+			"id": "c1-g4",
+			"title": "Modalpartikeln — Nuance Particles",
+			"icon": "🎭",
+			"explanation": "Modal particles add subtle emotional nuance that makes German sound natural rather than textbook-formal. They are untranslatable but essential for authentic communication. Never stressed, always in the middle field of the sentence.",
+			"rules": [
+				"doch: contradiction, reminder, mild reproach: Das weißt du doch!",
+				"ja: shared knowledge, discovery, mild surprise: Das ist ja interessant!",
+				"mal: softening requests, encouraging: Komm mal her! Schau mal!",
+				"eigentlich: actually, redirecting, slightly challenging: Was meinen Sie eigentlich?",
+				"wohl: probability, assumption: Er ist wohl krank. Das wird wohl so sein.",
+				"halt/eben: resignation, 'that's just how it is': Das ist halt so. Das geht eben nicht.",
+				"schon: confidence, concession: Das wird schon klappen. (It'll work out.)",
+				"bloß/nur: warning, pleading, restriction: Mach das bloß nicht! Wenn er bloß käme!",
+				"⚠️ Position: middle field only (after verb, before end), NEVER in first position, NEVER stressed"
+			],
+			"table": {
+				"headers": [
+					"Particle",
+					"Nuance",
+					"Example"
+				],
+				"rows": [
+					[
+						"doch",
+						"contradiction / reminder",
+						"Das weißt du doch!"
+					],
+					[
+						"ja",
+						"shared knowledge / discovery",
+						"Das ist ja interessant!"
+					],
+					[
+						"mal",
+						"softening / encouraging",
+						"Komm mal her!"
+					],
+					[
+						"wohl",
+						"probability / assumption",
+						"Er ist wohl krank."
+					],
+					[
+						"eben/halt",
+						"resignation / inevitability",
+						"Das ist eben so."
+					],
+					[
+						"schon",
+						"confidence / reassurance",
+						"Das wird schon klappen."
+					],
+					[
+						"eigentlich",
+						"actually / redirecting",
+						"Was meinst du eigentlich?"
+					],
+					[
+						"bloß",
+						"warning / pleading",
+						"Mach das bloß nicht!"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96a64"
+				}
+			},
+			"examples": [
+				{
+					"de": "Das weißt du doch!",
+					"en": "You know that (surely)! (reminder/reproach)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a65"
+					}
+				},
+				{
+					"de": "Das ist ja unglaublich!",
+					"en": "That is actually unbelievable! (discovery)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a66"
+					}
+				},
+				{
+					"de": "Er ist wohl zu Hause.",
+					"en": "He's probably at home. (assumption)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a67"
+					}
+				},
+				{
+					"de": "Das ist halt so.",
+					"en": "That's just how it is. (resignation)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a68"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Das ist ___ unglaublich! (shared surprise/discovery)",
+					"answer": "ja",
+					"hint": "'ja' = shared knowledge or discovery",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a69"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er ist ___ krank — er fehlt schon drei Tage. (probability)",
+					"answer": "wohl",
+					"hint": "'wohl' = assumption/probability",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a6a"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Das ist ___ so. Man kann nichts machen. (resignation)",
+					"answer": "halt / eben",
+					"hint": "'halt' or 'eben' = resignation",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a6b"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Mach das ___ nicht! (strong warning)",
+					"answer": "bloß",
+					"hint": "'bloß' = strong warning or plea",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a6c"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96a63"
+			}
+		},
+		{
+			"id": "c1-g5",
+			"title": "Extended Participial Phrases",
+			"icon": "📐",
+			"explanation": "Extended participial phrases are a hallmark of formal written German — they replace relative clauses with compact pre-noun structures. Partizip I (ongoing action) and Partizip II (completed/passive) both function as adjectives with full declension.",
+			"rules": [
+				"Partizip I = infinitive + d: schlafend, weinend, wachsend, steigend",
+				"Partizip II = completed/passive: gebaut, geschrieben, renoviert, entwickelt",
+				"Both decline as adjectives with full endings",
+				"Extended structure: article + (adverb/modifier) + participle + noun",
+				"Replaces relative clause: das Kind, das weint → das weinende Kind",
+				"Extended P.II: das von Goethe geschriebene Stück (the play written by Goethe)",
+				"Freie Partizipialgruppe: Verwirrt von der Frage, schwieg er. (absolute participial)",
+				"⚠️ Common in newspapers, academic/legal texts — rare in speech. Vary with relative clauses."
+			],
+			"table": {
+				"headers": [
+					"Type",
+					"Formation",
+					"Replaces",
+					"Example"
+				],
+				"rows": [
+					[
+						"Partizip I",
+						"inf. + d",
+						"der/die/das + Verb",
+						"das schlafende Baby"
+					],
+					[
+						"Partizip II",
+						"ge- + stem",
+						"der/die/das + passive",
+						"das renovierte Gebäude"
+					],
+					[
+						"Extended P.I",
+						"adv. + P.I + noun",
+						"die stetig wächst",
+						"die stetig wachsende Wirtschaft"
+					],
+					[
+						"Extended P.II",
+						"adv. + P.II + noun",
+						"die bereits fertiggestellt",
+						"die bereits fertiggestellte Anlage"
+					],
+					[
+						"Free participial",
+						"PP + comma + clause",
+						"Weil er verwirrt war...",
+						"Verwirrt, schwieg er."
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96a6e"
+				}
+			},
+			"examples": [
+				{
+					"de": "Das schlafende Baby liegt im Bett.",
+					"en": "The sleeping baby lies in the bed.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a6f"
+					}
+				},
+				{
+					"de": "Das von Goethe geschriebene Werk ist weltberühmt.",
+					"en": "The work written by Goethe is world-famous.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a70"
+					}
+				},
+				{
+					"de": "Die stetig wachsende Bevölkerung stellt Städte vor Herausforderungen.",
+					"en": "The constantly growing population poses challenges for cities.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a71"
+					}
+				},
+				{
+					"de": "Erschöpft von der Arbeit, schlief er sofort ein.",
+					"en": "Exhausted by the work, he fell asleep immediately.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a72"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "das ___ Kind (weinen — Partizip I, neuter nom.)",
+					"answer": "weinende",
+					"hint": "weinen + d → weinend + -e (neuter nom. after das)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a73"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "das ___ Haus (renovieren — Partizip II, neuter nom.)",
+					"answer": "renovierte",
+					"hint": "renoviert + -e (neuter nom. after das)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a74"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "die stetig ___ Wirtschaft (wachsen — extended P.I, fem. nom.)",
+					"answer": "wachsende",
+					"hint": "wachsen → wachsend + -e (fem. nom.)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a75"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96a6d"
+			}
+		},
+		{
+			"id": "c1-g6",
+			"title": "Advanced Connectors & Concessive Structures",
+			"icon": "⚖️",
+			"explanation": "C1 writing demands a sophisticated range of connectors beyond 'aber' and 'weil'. Concessive, adversative, causal and conditional structures are expected in all exam writing tasks.",
+			"rules": [
+				"Concessive: zwar…aber, wenngleich, obschon, auch wenn, selbst wenn",
+				"zwar…aber = admittedly…but: Das ist zwar teuer, aber es lohnt sich.",
+				"wenngleich (formal) = although: Wenngleich die Ergebnisse positiv sind, bleiben Risiken.",
+				"Adversative: jedoch, allerdings, dennoch, nichtsdestotrotz, gleichwohl → cause inversion",
+				"Causal adverbs: daher, deshalb, infolgedessen, demzufolge, aufgrund dessen → inversion",
+				"Conditional: sofern, falls, vorausgesetzt dass, es sei denn",
+				"Adding points: darüber hinaus, überdies, zudem, ferner, des Weiteren",
+				"Conclusion: zusammenfassend, abschließend, insgesamt, letztendlich, alles in allem",
+				"⚠️ Adverbial connectors ALWAYS cause inversion: Dennoch bleibt das Problem. (not: Dennoch das Problem bleibt.)"
+			],
+			"table": {
+				"headers": [
+					"Function",
+					"Connectors",
+					"Example"
+				],
+				"rows": [
+					[
+						"Concession",
+						"zwar…aber, wenngleich, dennoch",
+						"Wenngleich es schwierig ist, …"
+					],
+					[
+						"Contrast",
+						"jedoch, allerdings, gleichwohl",
+						"Das war teuer. Allerdings lohnte es sich."
+					],
+					[
+						"Result",
+						"daher, infolgedessen, demzufolge",
+						"Die Kosten stiegen. Infolgedessen sparten wir."
+					],
+					[
+						"Condition",
+						"sofern, falls, vorausgesetzt dass",
+						"Sofern die Lage sich verbessert, …"
+					],
+					[
+						"Addition",
+						"darüber hinaus, zudem, ferner",
+						"Darüber hinaus ist zu bedenken, dass …"
+					],
+					[
+						"Conclusion",
+						"zusammenfassend, abschließend",
+						"Zusammenfassend lässt sich sagen, dass …"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96a77"
+				}
+			},
+			"examples": [
+				{
+					"de": "Das Projekt ist zwar teuer, aber notwendig.",
+					"en": "The project is admittedly expensive but necessary.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a78"
+					}
+				},
+				{
+					"de": "Wenngleich die Ergebnisse positiv sind, bleiben Herausforderungen.",
+					"en": "Although the results are positive, challenges remain.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a79"
+					}
+				},
+				{
+					"de": "Die Nachfrage stieg. Infolgedessen wurden die Preise erhöht.",
+					"en": "Demand rose. As a result, prices were raised.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a7a"
+					}
+				},
+				{
+					"de": "Sofern die Bedingungen erfüllt werden, ist eine Einigung möglich.",
+					"en": "Provided the conditions are met, an agreement is possible.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a7b"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Das ist ___ schwierig, ___ lösbar. (admittedly…but)",
+					"answer": "zwar / aber",
+					"hint": "zwar...aber = admittedly...but",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a7c"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Die Kosten stiegen. ___ mussten wir sparen. (as a result)",
+					"answer": "Infolgedessen",
+					"hint": "infolgedessen = as a result (causes inversion)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a7d"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ lässt sich sagen, dass das Ziel erreicht wurde. (in summary)",
+					"answer": "Zusammenfassend",
+					"hint": "zusammenfassend = in summary",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a7e"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ die Situation sich ändert, reagieren wir sofort. (provided that)",
+					"answer": "Sofern",
+					"hint": "sofern = provided that",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a7f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96a76"
+			}
+		}
+	],
+	"updatedAt": {
+		"$date": "2026-05-30T13:48:04.421Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03f4"
+	},
+	"level": "B2",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.465Z"
+	},
+	"lessons": [
+		{
+			"id": "b2-g1",
+			"title": "Past Perfect — Plusquamperfekt",
+			"icon": "🧬",
+			"explanation": "The Plusquamperfekt expresses an action that occurred BEFORE another past action. Formed with hatte (Präteritum of haben) or war (Präteritum of sein) + Partizip II. Most common after 'nachdem', 'als', 'bevor', 'sobald'.",
+			"rules": [
+				"Formula: hatte/war (Präteritum of aux.) + Partizip II",
+				"Same haben/sein rules as Perfekt",
+				"hatte: ich hatte, du hattest, er hatte, wir hatten...",
+				"war: ich war, du warst, er war, wir waren...",
+				"Most common with 'nachdem': Nachdem er gegessen hatte, schlief er ein.",
+				"Sequence: Plusquamperfekt = happened FIRST. Präteritum/Perfekt = happened SECOND.",
+				"⚠️ Don't use Plusquamperfekt without a clear time sequence — it would be unusual"
+			],
+			"table": {
+				"headers": [
+					"Auxiliary",
+					"Conjugation (3rd sg.)",
+					"Example"
+				],
+				"rows": [
+					[
+						"haben → hatte",
+						"er hatte",
+						"Er hatte das Buch gelesen."
+					],
+					[
+						"sein → war",
+						"er war",
+						"Sie war nach Hause gegangen."
+					],
+					[
+						"sein → waren (plural)",
+						"sie waren",
+						"Sie waren um 10 angekommen."
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c969fa"
+				}
+			},
+			"examples": [
+				{
+					"de": "Nachdem er gegessen hatte, schlief er ein.",
+					"en": "After he had eaten, he fell asleep.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969fb"
+					}
+				},
+				{
+					"de": "Als ich ankam, war sie schon gegangen.",
+					"en": "When I arrived, she had already left.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969fc"
+					}
+				},
+				{
+					"de": "Ich hatte das Buch schon gelesen, als der Film erschien.",
+					"en": "I had already read the book when the film came out.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969fd"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Nachdem er das Buch gelesen ___, schaute er fern.",
+					"answer": "hatte",
+					"hint": "haben-verb → hatte + PP",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969fe"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Als ich ankam, ___ sie schon gegangen.",
+					"answer": "war",
+					"hint": "gehen = sein → war",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969ff"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Wir ___ bereits gegessen, als er ankam.",
+					"answer": "hatten",
+					"hint": "essen = haben → hatten",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a00"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c969f9"
+			}
+		},
+		{
+			"id": "b2-g2",
+			"title": "Gerunds & Infinitive Constructions",
+			"icon": "🔧",
+			"explanation": "Three key infinitive constructions: um...zu (purpose), ohne...zu (without), anstatt...zu (instead of). All require the SAME subject in both clauses. If subjects differ, use damit/ohne dass/anstatt dass + subordinate clause.",
+			"rules": [
+				"um...zu + infinitive: purpose/goal (in order to): Ich lerne, um die Prüfung zu bestehen.",
+				"ohne...zu + infinitive: without -ing: Er fuhr, ohne zu grüßen.",
+				"anstatt...zu + infinitive: instead of -ing: Anstatt zu lernen, spielt er.",
+				"Same subject required in both clauses",
+				"Separable verbs: prefix + zu + stem → aufzustehen, anzurufen, einzuladen",
+				"Gerunds: infinitive used as noun (neuter): Das Lernen macht Spaß.",
+				"Different subjects → damit / ohne dass / anstatt dass + subordinate clause"
+			],
+			"table": {
+				"headers": [
+					"Construction",
+					"Meaning",
+					"Example"
+				],
+				"rows": [
+					[
+						"um...zu",
+						"in order to",
+						"Ich lerne, um zu bestehen."
+					],
+					[
+						"ohne...zu",
+						"without -ing",
+						"Er ging, ohne zu grüßen."
+					],
+					[
+						"anstatt...zu",
+						"instead of -ing",
+						"Anstatt zu lernen, spielt er."
+					],
+					[
+						"Gerund (das...)",
+						"verb as noun",
+						"Das Lernen macht Spaß."
+					],
+					[
+						"damit (diff. subj.)",
+						"so that",
+						"Ich lerne, damit sie stolz ist."
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96a02"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+					"en": "I learn German in order to work in Germany.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a03"
+					}
+				},
+				{
+					"de": "Er fuhr, ohne sich zu verabschieden.",
+					"en": "He left without saying goodbye.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a04"
+					}
+				},
+				{
+					"de": "Anstatt zu schlafen, arbeitet sie noch.",
+					"en": "Instead of sleeping, she is still working.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a05"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich gehe ins Fitnessstudio, ___ fit zu bleiben.",
+					"answer": "um",
+					"hint": "purpose = um...zu",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a06"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er fuhr, ___ sich zu verabschieden.",
+					"answer": "ohne",
+					"hint": "without = ohne...zu",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a07"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ zu lernen, geht er spazieren.",
+					"answer": "Anstatt",
+					"hint": "instead of = anstatt...zu",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a08"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Separable: um ___ (aufstehen)",
+					"answer": "aufzustehen",
+					"hint": "prefix + zu + stem: auf+zu+stehen",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a09"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96a01"
+			}
+		},
+		{
+			"id": "b2-g3",
+			"title": "Indirect Questions",
+			"icon": "📌",
+			"explanation": "Indirect questions embed a question within another sentence — more polite and formal than direct questions. Yes/no questions use 'ob'; content questions use the question word. Verb always goes to the END.",
+			"rules": [
+				"Indirect yes/no question: ob + ... + verb at end",
+				"Indirect content question: question word + ... + verb at end",
+				"Common intro phrases: Ich weiß nicht, / Kannst du mir sagen, / Er fragt, / Weißt du,",
+				"No question mark if the introducing sentence is not a question",
+				"Word order: same as subordinate clause — verb to end",
+				"⚠️ Direct → indirect: verb moves to end, question mark may disappear"
+			],
+			"table": {
+				"headers": [
+					"Direct Question",
+					"Indirect Question"
+				],
+				"rows": [
+					[
+						"Wann kommst du?",
+						"Er fragt, wann du kommst."
+					],
+					[
+						"Wie geht es Ihnen?",
+						"Er fragt, wie es Ihnen geht."
+					],
+					[
+						"Kommt sie?",
+						"Ich weiß nicht, ob sie kommt."
+					],
+					[
+						"Wo ist der Bahnhof?",
+						"Kannst du mir sagen, wo der Bahnhof ist?"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96a0b"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich weiß nicht, ob er heute kommt.",
+					"en": "I don't know whether he is coming today.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a0c"
+					}
+				},
+				{
+					"de": "Kannst du mir sagen, wo die Apotheke ist?",
+					"en": "Can you tell me where the pharmacy is?",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a0d"
+					}
+				},
+				{
+					"de": "Ich frage mich, wie das passiert ist.",
+					"en": "I wonder how that happened.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a0e"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich weiß nicht, ___ er kommt. (whether)",
+					"answer": "ob",
+					"hint": "yes/no indirect question → ob",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a0f"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Kannst du mir sagen, ___ der Zug abfährt? (when)",
+					"answer": "wann",
+					"hint": "content question → wann",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a10"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er fragt, ___ du wohnst. (where)",
+					"answer": "wo",
+					"hint": "where = wo",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a11"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96a0a"
+			}
+		},
+		{
+			"id": "b2-g4",
+			"title": "Causative Constructions — lassen",
+			"icon": "⚙️",
+			"explanation": "'lassen' has two main uses in causative constructions: (1) to allow/let someone do something; (2) to have something done (by someone else). 'sich lassen + infinitive' means 'can be done / is possible'.",
+			"rules": [
+				"lassen + person + infinitive: Ich lasse ihn schreiben. (I let him write.)",
+				"lassen + thing + infinitive: Ich lasse das Auto waschen. (I have the car washed.)",
+				"sich lassen + infinitive: Das lässt sich erklären. (That can be explained.)",
+				"Perfekt: hat lassen (not gelassen) in causative: Er hat das Auto reparieren lassen.",
+				"machen + adjective: Er macht sie glücklich. (He makes her happy.)",
+				"machen + verb: Die Musik macht mich tanzen. (The music makes me dance.)",
+				"⚠️ 'Das lässt sich nicht machen' = That cannot be done (very common expression)"
+			],
+			"table": {
+				"headers": [
+					"Construction",
+					"Meaning",
+					"Example"
+				],
+				"rows": [
+					[
+						"lassen + person + inf.",
+						"let sb. do",
+						"Ich lasse ihn reden."
+					],
+					[
+						"lassen + thing + inf.",
+						"have sth. done",
+						"Ich lasse das Auto reparieren."
+					],
+					[
+						"sich lassen + inf.",
+						"can be done",
+						"Das lässt sich nicht erklären."
+					],
+					[
+						"machen + adjective",
+						"make sb./sth.",
+						"Er macht sie glücklich."
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96a13"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich lasse das Auto reparieren.",
+					"en": "I'm having the car repaired.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a14"
+					}
+				},
+				{
+					"de": "Das lässt sich nicht beweisen.",
+					"en": "That cannot be proven.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a15"
+					}
+				},
+				{
+					"de": "Er hat das Haus renovieren lassen.",
+					"en": "He had the house renovated.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a16"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich ___ mein Fahrrad reparieren. (lassen — ich)",
+					"answer": "lasse",
+					"hint": "ich + lassen = lasse",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a17"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Das ___ sich leicht erklären. (sich lassen)",
+					"answer": "lässt",
+					"hint": "sich lassen + inf = can be done; er/sie/es lässt",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a18"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er hat das Auto waschen ___. (Perfekt of causative lassen)",
+					"answer": "lassen",
+					"hint": "causative Perfekt: hat + inf + lassen",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a19"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96a12"
+			}
+		},
+		{
+			"id": "b2-g5",
+			"title": "Conjunctions — Coordinating & Subordinating",
+			"icon": "🔗",
+			"explanation": "Coordinating conjunctions (und, aber, oder...) connect clauses without changing word order. Subordinating conjunctions (weil, obwohl...) send the verb to the end. Adverbial conjunctions (deshalb, trotzdem...) cause inversion in the following clause.",
+			"rules": [
+				"Coordinating (no word order change): und, oder, aber, denn, sondern",
+				"'denn' = because (coordinating): Ich bleibe, denn ich bin krank. (V2 stays)",
+				"'weil' = because (subordinating): Ich bleibe, weil ich krank bin. (verb to end)",
+				"'sondern' = but rather (after negative first clause): nicht A, sondern B",
+				"Adverbial: deshalb, trotzdem, dennoch, außerdem, daher → INVERSION in next clause",
+				"Correlative: entweder…oder, weder…noch, sowohl…als auch, nicht nur…sondern auch",
+				"Two-part: zwar…aber, einerseits…andererseits",
+				"⚠️ denn vs. weil: same meaning, different word order!"
+			],
+			"table": {
+				"headers": [
+					"Type",
+					"Examples",
+					"Word order"
+				],
+				"rows": [
+					[
+						"Coordinating",
+						"und, oder, aber, denn, sondern",
+						"No change (V2 stays)"
+					],
+					[
+						"Subordinating",
+						"weil, obwohl, dass, wenn, als, ob",
+						"Verb to END"
+					],
+					[
+						"Adverbial",
+						"deshalb, trotzdem, dennoch, außerdem",
+						"Inversion: V before subject"
+					],
+					[
+						"Correlative",
+						"entweder…oder, sowohl…als auch",
+						"No change"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96a1b"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich bleibe, denn ich bin krank. (coordinating)",
+					"en": "I'm staying because I am ill.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a1c"
+					}
+				},
+				{
+					"de": "Ich bleibe, weil ich krank bin. (subordinating)",
+					"en": "I'm staying because I am ill.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a1d"
+					}
+				},
+				{
+					"de": "Er ist müde. Trotzdem arbeitet er weiter.",
+					"en": "He is tired. Nevertheless, he keeps working. (inversion after trotzdem)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a1e"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich bleibe zu Hause, ___ ich krank bin. (subordinating because)",
+					"answer": "weil",
+					"hint": "weil = subordinating, verb to end",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a1f"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich bleibe zu Hause, ___ ich bin krank. (coordinating because)",
+					"answer": "denn",
+					"hint": "denn = coordinating, V2 stays",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a20"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er ist krank. ___ kommt er nicht. (therefore — inversion)",
+					"answer": "Deshalb",
+					"hint": "deshalb = therefore — causes inversion",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a21"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Nicht nur Kinder, ___ auch Erwachsene lernen das.",
+					"answer": "sondern",
+					"hint": "nicht nur...sondern auch",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96a22"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96a1a"
+			}
+		}
+	],
+	"updatedAt": {
+		"$date": "2026-05-30T13:48:04.381Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03f3"
+	},
+	"level": "B1",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.421Z"
+	},
+	"lessons": [
+		{
+			"id": "b1-g1",
+			"title": "Present Perfect — Perfekt",
+			"icon": "⏰",
+			"explanation": "The Perfekt is the standard past tense in spoken German. It uses haben or sein (auxiliary) + Partizip II at the END. Most verbs use haben; movement/change-of-state verbs use sein. Mastering this is essential for the B1 exam.",
+			"rules": [
+				"Formula: haben/sein (pos. 2) + Partizip II (end of clause)",
+				"Regular Partizip II: ge- + stem + -t: machen→gemacht, lernen→gelernt",
+				"Strong Partizip II: ge- + changed stem + -en: schreiben→geschrieben, gehen→gegangen",
+				"USE SEIN: movement (gehen, fahren, laufen, fliegen), change of state (aufwachen, einschlafen, sterben), bleiben, sein, werden",
+				"USE HABEN: transitive verbs + most others",
+				"Separable verbs: ge- BETWEEN prefix and stem: auf+ge+standen = aufgestanden",
+				"Inseparable verbs (be-, er-, ge-, ver-, zer-): NO ge- prefix: besucht, erklärt, vergessen",
+				"⚠️ Mixed verbs: irregular stem change + -t ending: bringen→gebracht, denken→gedacht"
+			],
+			"table": {
+				"headers": [
+					"Verb",
+					"Partizip II",
+					"Auxiliary",
+					"Example"
+				],
+				"rows": [
+					[
+						"machen",
+						"gemacht",
+						"haben",
+						"Ich habe gemacht."
+					],
+					[
+						"schreiben",
+						"geschrieben",
+						"haben",
+						"Er hat geschrieben."
+					],
+					[
+						"gehen",
+						"gegangen",
+						"sein",
+						"Ich bin gegangen."
+					],
+					[
+						"fahren",
+						"gefahren",
+						"sein",
+						"Sie ist gefahren."
+					],
+					[
+						"aufstehen",
+						"aufgestanden",
+						"sein",
+						"Ich bin aufgestanden."
+					],
+					[
+						"besuchen",
+						"besucht",
+						"haben",
+						"Wir haben besucht. (no ge-)"
+					],
+					[
+						"bringen",
+						"gebracht",
+						"haben",
+						"Er hat gebracht. (mixed)"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96997"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich habe heute Pizza gegessen.",
+					"en": "I ate pizza today.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96998"
+					}
+				},
+				{
+					"de": "Er ist nach Berlin gefahren.",
+					"en": "He went to Berlin.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96999"
+					}
+				},
+				{
+					"de": "Wir sind früh aufgestanden.",
+					"en": "We got up early.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9699a"
+					}
+				},
+				{
+					"de": "Sie hat das Hotel besucht.",
+					"en": "She visited the hotel. (no ge- — inseparable)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9699b"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich ___ heute Fußball gespielt. (haben/sein)",
+					"answer": "habe",
+					"hint": "spielen = no movement → haben",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9699c"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er ___ nach Hamburg gefahren.",
+					"answer": "ist",
+					"hint": "fahren = movement → sein",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9699d"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Partizip II of 'kaufen':",
+					"answer": "gekauft",
+					"hint": "ge- + kauf + t",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9699e"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Partizip II of 'besuchen' (inseparable be-):",
+					"answer": "besucht",
+					"hint": "inseparable → NO ge- prefix",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9699f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96996"
+			}
+		},
+		{
+			"id": "b1-g2",
+			"title": "Relative Pronouns",
+			"icon": "🔗",
+			"explanation": "Relative pronouns introduce relative clauses giving more information about a noun. The pronoun matches the gender/number of the noun it refers to, but its CASE depends on its role within the relative clause. Verb goes to the END.",
+			"rules": [
+				"Match the GENDER and NUMBER of the noun being described",
+				"Case = role IN the relative clause (subject=nom, object=acc, indirect obj=dat, possession=gen)",
+				"Nominative: der(m), die(f), das(n), die(pl)",
+				"Accusative: den(m), die(f), das(n), die(pl)",
+				"Dative: dem(m), der(f), dem(n), denen(pl)",
+				"Genitive: dessen(m/n), deren(f/pl) = 'whose'",
+				"Verb ALWAYS to end of relative clause",
+				"Relative clause set off by commas on both sides"
+			],
+			"table": {
+				"headers": [
+					"Case",
+					"Masculine",
+					"Feminine",
+					"Neuter",
+					"Plural"
+				],
+				"rows": [
+					[
+						"Nominative",
+						"der",
+						"die",
+						"das",
+						"die"
+					],
+					[
+						"Accusative",
+						"den",
+						"die",
+						"das",
+						"die"
+					],
+					[
+						"Dative",
+						"dem",
+						"der",
+						"dem",
+						"denen"
+					],
+					[
+						"Genitive",
+						"dessen",
+						"deren",
+						"dessen",
+						"deren"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c969a1"
+				}
+			},
+			"examples": [
+				{
+					"de": "Der Mann, der dort wohnt, ist mein Vater. (nom.)",
+					"en": "The man who lives there is my father.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969a2"
+					}
+				},
+				{
+					"de": "Die Frau, die ich kenne, ist Ärztin. (acc.)",
+					"en": "The woman I know is a doctor.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969a3"
+					}
+				},
+				{
+					"de": "Das Kind, dem ich helfe, ist nett. (dat.)",
+					"en": "The child I'm helping is nice.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969a4"
+					}
+				},
+				{
+					"de": "Der Mann, dessen Frau krank ist, bleibt zu Hause. (gen.)",
+					"en": "The man whose wife is ill stays home.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969a5"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Der Mann, ___ dort sitzt, ist mein Bruder. (nom., masc.)",
+					"answer": "der",
+					"hint": "masc. subject in rel. clause → der",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969a6"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Die Frau, ___ ich kenne, heißt Anna. (acc., fem.)",
+					"answer": "die",
+					"hint": "fem. object → accusative → die",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969a7"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Das Kind, ___ ich helfe, lacht. (dat., neuter)",
+					"answer": "dem",
+					"hint": "helfen = dative; neuter dative = dem",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969a8"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c969a0"
+			}
+		},
+		{
+			"id": "b1-g3",
+			"title": "Passive Voice",
+			"icon": "🔄",
+			"explanation": "The passive voice shifts focus from who does the action to the action or its result. German has two passives: Vorgangspassiv (the action happening — werden + PP) and Zustandspassiv (the resulting state — sein + PP).",
+			"rules": [
+				"Vorgangspassiv (process): werden + Partizip II",
+				"Present: Das Buch wird gelesen. Past (Präteritum): Das Buch wurde gelesen.",
+				"Perfekt passive: Das Buch ist gelesen worden. (worden NOT geworden)",
+				"Zustandspassiv (state): sein + Partizip II: Die Tür ist geschlossen.",
+				"Agent: von + dative: Das Buch wurde von Schiller geschrieben.",
+				"Active → Passive: object becomes subject; verb → werden+PP; agent → von+dat (optional)",
+				"Man-sentences → passive: Man baut das Haus → Das Haus wird gebaut."
+			],
+			"table": {
+				"headers": [
+					"Tense",
+					"Formula",
+					"Example"
+				],
+				"rows": [
+					[
+						"Present",
+						"wird + PP",
+						"Das Buch wird gelesen."
+					],
+					[
+						"Präteritum",
+						"wurde + PP",
+						"Das Buch wurde gelesen."
+					],
+					[
+						"Perfekt",
+						"ist + PP + worden",
+						"Das Buch ist gelesen worden."
+					],
+					[
+						"Zustandspassiv",
+						"ist + PP",
+						"Das Fenster ist geöffnet."
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c969aa"
+				}
+			},
+			"examples": [
+				{
+					"de": "Das Haus wird gebaut.",
+					"en": "The house is being built.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969ab"
+					}
+				},
+				{
+					"de": "Das Auto wurde von einem Mechaniker repariert.",
+					"en": "The car was repaired by a mechanic.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969ac"
+					}
+				},
+				{
+					"de": "Die Tür ist geschlossen.",
+					"en": "The door is closed. (state)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969ad"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Das Haus ___ gerade gebaut. (present passive)",
+					"answer": "wird",
+					"hint": "present passive = wird + PP",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969ae"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Der Brief ___ gestern geschrieben. (past passive)",
+					"answer": "wurde",
+					"hint": "past passive = wurde + PP",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969af"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Das Buch ist gelesen ___. (Perfekt passive)",
+					"answer": "worden",
+					"hint": "Perfekt passive: ist + PP + worden (NOT geworden)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969b0"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c969a9"
+			}
+		},
+		{
+			"id": "b1-g4",
+			"title": "Reported Speech — Indirekte Rede",
+			"icon": "💬",
+			"explanation": "Reported speech conveys what someone said without quoting them directly. In formal/written German, Konjunktiv I is used. In spoken German, Konjunktiv II or würde-form is used when KI looks identical to indicative.",
+			"rules": [
+				"Formal/written: use Konjunktiv I (KI)",
+				"KI formation: verb stem + -e endings: er habe, sie sei, er komme, er fahre",
+				"sein: ich sei, du seist, er sei, wir seien, ihr seiet, sie seien",
+				"haben: er habe, sie habe",
+				"If KI = indicative (e.g. wir machen = wir machen) → use KII: würden machen",
+				"With 'dass': verb to end. Without 'dass': V2 word order with KI/KII",
+				"Pronouns and time expressions shift: ich→er/sie, heute→an dem Tag",
+				"⚠️ KI is NEUTRAL — it reports without judging truth. It is NOT doubt."
+			],
+			"table": {
+				"headers": [
+					"Direct Speech",
+					"Reported Speech",
+					"Translation"
+				],
+				"rows": [
+					[
+						"'Ich bin krank.'",
+						"Er sagte, er sei krank.",
+						"He said he was ill."
+					],
+					[
+						"'Ich habe keine Zeit.'",
+						"Sie sagte, sie habe keine Zeit.",
+						"She said she had no time."
+					],
+					[
+						"'Ich werde kommen.'",
+						"Er sagte, er werde kommen.",
+						"He said he would come."
+					],
+					[
+						"'Wir spielen.' (wir spielen = indicative)",
+						"Sie sagten, sie würden spielen.",
+						"They said they were playing. (KII used)"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c969b2"
+				}
+			},
+			"examples": [
+				{
+					"de": "Er sagte, er sei müde.",
+					"en": "He said he was tired. (KI: sei)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969b3"
+					}
+				},
+				{
+					"de": "Sie behauptete, sie habe das nicht getan.",
+					"en": "She claimed she hadn't done it.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969b4"
+					}
+				},
+				{
+					"de": "Die Zeitung berichtete, der Verdächtige sei geflohen.",
+					"en": "The paper reported the suspect had fled.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969b5"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Er sagte, er ___ krank. (sein — KI, 3rd person)",
+					"answer": "sei",
+					"hint": "KI of sein for er = sei",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969b6"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Sie sagte, sie ___ keine Zeit. (haben — KI)",
+					"answer": "habe",
+					"hint": "KI of haben for sie = habe",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969b7"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Die Zeitung meldete, die Preise ___ gestiegen. (sein — KI, plural)",
+					"answer": "seien",
+					"hint": "KI of sein plural = seien",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969b8"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c969b1"
+			}
+		},
+		{
+			"id": "b1-g5",
+			"title": "Conditional Sentences — Konjunktiv II",
+			"icon": "🔀",
+			"explanation": "Konjunktiv II expresses hypothetical/unreal conditions, wishes and polite requests. Key forms: wäre (sein), hätte (haben), würde + infinitive (most verbs). Modal KII: könnte, müsste, dürfte, sollte.",
+			"rules": [
+				"Real condition: Wenn es regnet, bleibe ich zu Hause. (present/future — possible)",
+				"Unreal condition: Wenn ich Zeit hätte, würde ich reisen. (KII — not real)",
+				"KII of sein = wäre, KII of haben = hätte",
+				"KII of most other verbs = würde + infinitive",
+				"KII of modals: könnte (können), müsste (müssen), dürfte (dürfen), sollte (sollen), wollte (wollen)",
+				"Polite requests: Könnten Sie mir helfen? Würden Sie bitte…?",
+				"Wenn-clause: verb to END. Result clause: KII form in pos. 2",
+				"⚠️ Common set phrases: Ich wäre gern…, Das wäre schön., Ich an deiner Stelle würde…"
+			],
+			"table": {
+				"headers": [
+					"Person",
+					"sein → wäre",
+					"haben → hätte",
+					"werden → würde"
+				],
+				"rows": [
+					[
+						"ich",
+						"wäre",
+						"hätte",
+						"würde"
+					],
+					[
+						"du",
+						"wärst",
+						"hättest",
+						"würdest"
+					],
+					[
+						"er/sie/es",
+						"wäre",
+						"hätte",
+						"würde"
+					],
+					[
+						"wir",
+						"wären",
+						"hätten",
+						"würden"
+					],
+					[
+						"ihr",
+						"wärt",
+						"hättet",
+						"würdet"
+					],
+					[
+						"sie/Sie",
+						"wären",
+						"hätten",
+						"würden"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c969ba"
+				}
+			},
+			"examples": [
+				{
+					"de": "Wenn ich Zeit hätte, würde ich reisen.",
+					"en": "If I had time, I would travel.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969bb"
+					}
+				},
+				{
+					"de": "Das wäre schön!",
+					"en": "That would be nice!",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969bc"
+					}
+				},
+				{
+					"de": "Könnten Sie mir bitte helfen?",
+					"en": "Could you please help me? (polite)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969bd"
+					}
+				},
+				{
+					"de": "Ich an deiner Stelle würde das nicht tun.",
+					"en": "In your position I wouldn't do that.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969be"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Wenn ich mehr Geld ___, würde ich ein Auto kaufen.",
+					"answer": "hätte",
+					"hint": "KII of haben = hätte",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969bf"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Das ___ wirklich toll! (sein — KII)",
+					"answer": "wäre",
+					"hint": "KII of sein = wäre",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969c0"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ Sie mir bitte helfen? (können — polite KII)",
+					"answer": "Könnten",
+					"hint": "KII of können = könnte",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969c1"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c969b9"
+			}
+		},
+		{
+			"id": "b1-g6",
+			"title": "Subordinate Clauses",
+			"icon": "🧩",
+			"explanation": "Subordinating conjunctions introduce dependent clauses where the verb goes to the END. They express reasons, time, contrast, conditions and purpose. Essential for the B1 Goethe exam writing tasks.",
+			"rules": [
+				"Verb ALWAYS to end of subordinate clause",
+				"weil (because): Ich bleibe, weil ich krank bin.",
+				"dass (that): Ich glaube, dass er kommt.",
+				"ob (whether — indirect yes/no): Ich weiß nicht, ob er kommt.",
+				"wenn (if/when — present/repeated): Wenn ich Zeit habe, lese ich.",
+				"als (when — single past event): Als ich jung war, spielte ich Klavier.",
+				"obwohl (although): Obwohl es regnet, gehe ich raus.",
+				"damit (so that — usually different subjects): Ich lerne, damit ich bestehe.",
+				"bevor (before), nachdem (after), sobald (as soon as), seit(dem) (since)",
+				"⚠️ Modal in sub-clause: infinitive last, modal just before: …weil er kommen kann"
+			],
+			"table": {
+				"headers": [
+					"Conjunction",
+					"Meaning",
+					"Example"
+				],
+				"rows": [
+					[
+						"weil",
+						"because",
+						"Ich bleibe, weil ich müde bin."
+					],
+					[
+						"dass",
+						"that",
+						"Ich denke, dass er recht hat."
+					],
+					[
+						"ob",
+						"whether",
+						"Ich weiß nicht, ob er kommt."
+					],
+					[
+						"als",
+						"when (past once)",
+						"Als ich jung war, lebte ich in Wien."
+					],
+					[
+						"wenn",
+						"when/if (present/repeated)",
+						"Wenn es regnet, bleibe ich zu Hause."
+					],
+					[
+						"obwohl",
+						"although",
+						"Obwohl es kalt ist, geht er raus."
+					],
+					[
+						"damit",
+						"so that",
+						"Ich lerne, damit ich bestehe."
+					],
+					[
+						"bevor",
+						"before",
+						"Bevor er kommt, räume ich auf."
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c969c3"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+					"en": "I learn German because I want to work in Germany.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969c4"
+					}
+				},
+				{
+					"de": "Ich weiß nicht, ob er heute kommt.",
+					"en": "I don't know whether he's coming today.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969c5"
+					}
+				},
+				{
+					"de": "Obwohl es kalt ist, trägt er keine Jacke.",
+					"en": "Although it's cold, he doesn't wear a jacket.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969c6"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich bleibe zu Hause, weil ich krank ___.",
+					"answer": "bin",
+					"hint": "weil-clause: verb to end",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969c7"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich weiß nicht, ob er morgen ___.",
+					"answer": "kommt",
+					"hint": "ob-clause: verb to end",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969c8"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ ich jung war, lebte ich in München.",
+					"answer": "Als",
+					"hint": "single past event = als",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c969c9"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c969c2"
+			}
+		}
+	],
+	"updatedAt": {
+		"$date": "2026-05-30T13:48:04.338Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03f1"
+	},
+	"level": "A1",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.337Z"
+	},
+	"lessons": [
+		{
+			"id": "a1-g1",
+			"title": "German Alphabet & Pronunciation",
+			"icon": "🔤",
+			"explanation": "The German alphabet has 26 standard letters plus 3 umlauts (Ä, Ö, Ü) and the ß. Correct pronunciation is the foundation — pay special attention to umlauts and letters that sound very different from English.",
+			"rules": [
+				"A='ah', B='beh', C='tseh', D='deh', E='eh', F='ef', G='geh', H='ha'",
+				"I='ee', J='yot', K='kah', L='ell', M='em', N='en', O='oh', P='peh'",
+				"Q='kuh', R='err', S='ess', T='teh', U='oo', V='fow', W='veh', X='iks'",
+				"Y='üpsylon', Z='tsett'",
+				"Ä = 'eh' (like in bed), Ö = round lips + say 'eh', Ü = round lips + say 'ee'",
+				"⚠️ W sounds like English V: Wasser = 'Vasser'",
+				"⚠️ V sounds like English F: Vater = 'Fater'",
+				"⚠️ Z sounds like 'ts': Zeit = 'tsait'",
+				"⚠️ J sounds like English Y: ja = 'yah'",
+				"⚠️ ß (Eszett) = sharp 'ss' sound, used after long vowels: Straße, heißen"
+			],
+			"table": {
+				"headers": [
+					"Letter",
+					"Sound",
+					"Key tip"
+				],
+				"rows": [
+					[
+						"Ä",
+						"eh (as in 'bed')",
+						"Hat with umlaut on top"
+					],
+					[
+						"Ö",
+						"eu (round lips + 'eh')",
+						"Imagine a UFO shape"
+					],
+					[
+						"Ü",
+						"ü (round lips + 'ee')",
+						"Two dots = modified U"
+					],
+					[
+						"W",
+						"like English V",
+						"Wasser sounds like 'Vasser'"
+					],
+					[
+						"V",
+						"like English F",
+						"Vater sounds like 'Fater'"
+					],
+					[
+						"Z",
+						"like 'ts'",
+						"Zeit sounds like 'tsait'"
+					],
+					[
+						"J",
+						"like English Y",
+						"ja sounds like 'yah'"
+					],
+					[
+						"ß",
+						"sharp ss",
+						"only after long vowels: Straße"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96827"
+				}
+			},
+			"examples": [
+				{
+					"de": "Wie buchstabiert man das?",
+					"en": "How do you spell that?",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96828"
+					}
+				},
+				{
+					"de": "Mein Name ist Müller.",
+					"en": "My name is Müller.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96829"
+					}
+				},
+				{
+					"de": "Die Straße heißt Hauptstraße.",
+					"en": "The street is called Hauptstraße.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9682a"
+					}
+				},
+				{
+					"de": "Ja, das stimmt!",
+					"en": "Yes, that's right! (J = 'Y' sound)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9682b"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "'Wasser' — the W is pronounced like English ___.",
+					"answer": "V",
+					"hint": "German W = English V sound",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9682c"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "'Zeit' — the Z sounds like ___.",
+					"answer": "ts",
+					"hint": "German Z = 'ts' sound",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9682d"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "The three German umlauts are ___.",
+					"answer": "Ä, Ö, Ü",
+					"hint": "letters with two dots above",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9682e"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "'ja' — the J sounds like English ___.",
+					"answer": "Y",
+					"hint": "German J = English Y",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9682f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96826"
+			}
+		},
+		{
+			"id": "a1-g2",
+			"title": "Articles with Nouns — Definite & Indefinite",
+			"icon": "🏷️",
+			"explanation": "Every German noun has a grammatical gender: masculine (der), feminine (die), or neuter (das). The indefinite articles are ein (m/n) and eine (f). Always learn the article WITH the noun — gender usually cannot be predicted from the word alone.",
+			"rules": [
+				"Masculine (der): der Mann, der Tisch, der Hund",
+				"Feminine (die): die Frau, die Lampe, die Schule",
+				"Neuter (das): das Kind, das Buch, das Haus",
+				"Plural: always 'die' — die Männer, die Frauen, die Kinder",
+				"Indefinite: ein Mann (m), eine Frau (f), ein Kind (n), no plural form",
+				"⚠️ Words ending in -ung, -heit, -keit, -schaft, -tion → ALWAYS feminine (die)",
+				"⚠️ Words ending in -chen, -lein → ALWAYS neuter (das): das Mädchen",
+				"⚠️ -er occupation nouns → often masculine: der Lehrer, der Bäcker"
+			],
+			"table": {
+				"headers": [
+					"Gender",
+					"Definite (the)",
+					"Indefinite (a/an)",
+					"Example"
+				],
+				"rows": [
+					[
+						"Masculine",
+						"der",
+						"ein",
+						"der/ein Mann"
+					],
+					[
+						"Feminine",
+						"die",
+						"eine",
+						"die/eine Frau"
+					],
+					[
+						"Neuter",
+						"das",
+						"ein",
+						"das/ein Kind"
+					],
+					[
+						"Plural",
+						"die",
+						"— (none)",
+						"die Kinder"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96831"
+				}
+			},
+			"examples": [
+				{
+					"de": "Der Mann heißt Thomas.",
+					"en": "The man is called Thomas.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96832"
+					}
+				},
+				{
+					"de": "Eine Frau liest ein Buch.",
+					"en": "A woman is reading a book.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96833"
+					}
+				},
+				{
+					"de": "Das Mädchen singt.",
+					"en": "The girl sings. (always neuter — -chen ending)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96834"
+					}
+				},
+				{
+					"de": "Die Kinder spielen.",
+					"en": "The children play. (plural → always die)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96835"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "___ Mann ist groß. (definite, masculine)",
+					"answer": "Der",
+					"hint": "masculine definite = der",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96836"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Das ist ___ Buch. (indefinite, neuter)",
+					"answer": "ein",
+					"hint": "neuter indefinite = ein",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96837"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich habe ___ Katze. (indefinite, feminine)",
+					"answer": "eine",
+					"hint": "feminine indefinite = eine",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96838"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ Kinder spielen im Park. (plural)",
+					"answer": "Die",
+					"hint": "all plurals → die",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96839"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "'die Zeitung' — words ending in -ung are always ___.",
+					"answer": "feminine",
+					"hint": "-ung endings always feminine",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9683a"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96830"
+			}
+		},
+		{
+			"id": "a1-g3",
+			"title": "Noun Gender",
+			"icon": "👥",
+			"explanation": "German has three genders for nouns: masculine (der), feminine (die), and neuter (das). While some patterns help predict gender, most nouns must be memorised with their article. Gender affects articles, adjective endings, and pronouns throughout the sentence.",
+			"rules": [
+				"Learn every noun WITH its article: der Hund, die Katze, das Tier",
+				"Masculine patterns: days, months, seasons, male people, -er (agent nouns)",
+				"Feminine patterns: -ung, -heit, -keit, -schaft, -tion, -tät, -ität, female people",
+				"Neuter patterns: -chen, -lein, -ment, -um, -tum, most metals, most countries",
+				"Mixed: some must just be memorised — das Mädchen (girl) is neuter despite meaning!",
+				"⚠️ ALWAYS learn: article + noun + plural form together: der Hund, die Hunde"
+			],
+			"table": {
+				"headers": [
+					"Gender",
+					"Examples",
+					"Definite",
+					"Indefinite"
+				],
+				"rows": [
+					[
+						"Masculine (der)",
+						"Mann, Hund, Tisch, Tag, Winter",
+						"der",
+						"ein"
+					],
+					[
+						"Feminine (die)",
+						"Frau, Katze, Schule, Zeitung, Freiheit",
+						"die",
+						"eine"
+					],
+					[
+						"Neuter (das)",
+						"Kind, Buch, Haus, Mädchen, Metall",
+						"das",
+						"ein"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c9683c"
+				}
+			},
+			"examples": [
+				{
+					"de": "Der Hund bellt. Die Katze schläft. Das Kind spielt.",
+					"en": "The dog barks. The cat sleeps. The child plays.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9683d"
+					}
+				},
+				{
+					"de": "Ein Mann und eine Frau sitzen im Park.",
+					"en": "A man and a woman are sitting in the park.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9683e"
+					}
+				},
+				{
+					"de": "Das Mädchen ist nett. (neuter!)",
+					"en": "The girl is nice. (-chen = always neuter)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9683f"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "What article does 'die Zeitung' have? Answer: ___ (gender)",
+					"answer": "feminine",
+					"hint": "-ung endings are always feminine",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96840"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "'das Mädchen' — it ends in -chen so it is always ___.",
+					"answer": "neuter",
+					"hint": "-chen and -lein endings → always neuter",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96841"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Article for 'Hund' (dog, masculine): ___",
+					"answer": "der",
+					"hint": "masculine = der",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96842"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c9683b"
+			}
+		},
+		{
+			"id": "a1-g4",
+			"title": "Plural Forms of Nouns",
+			"icon": "📝",
+			"explanation": "German nouns form their plurals in several different ways — adding endings, adding umlauts, or both. Unlike English where most plurals just add -s, German has many patterns. Always learn the plural when you learn a new noun.",
+			"rules": [
+				"No ending (sometimes umlaut): der Vater → die Väter, das Zimmer → die Zimmer",
+				"-e ending (often masc/neut): der Hund → die Hunde, das Jahr → die Jahre",
+				"-e + umlaut: der Sohn → die Söhne, die Nacht → die Nächte",
+				"-er ending (often neuter): das Kind → die Kinder, das Haus → die Häuser",
+				"-n / -en ending (often feminine): die Frau → die Frauen, die Schule → die Schulen",
+				"-s ending (foreign words): das Auto → die Autos, das Café → die Cafés",
+				"⚠️ Plural ALWAYS uses 'die' as article regardless of gender",
+				"⚠️ Dative plural always adds -n: mit den Kindern, mit den Männern"
+			],
+			"table": {
+				"headers": [
+					"Singular",
+					"Plural",
+					"Pattern"
+				],
+				"rows": [
+					[
+						"der Mann",
+						"die Männer",
+						"-er + umlaut"
+					],
+					[
+						"die Frau",
+						"die Frauen",
+						"-en"
+					],
+					[
+						"das Kind",
+						"die Kinder",
+						"-er"
+					],
+					[
+						"der Tisch",
+						"die Tische",
+						"-e"
+					],
+					[
+						"das Buch",
+						"die Bücher",
+						"-er + umlaut"
+					],
+					[
+						"die Lampe",
+						"die Lampen",
+						"-n"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96844"
+				}
+			},
+			"examples": [
+				{
+					"de": "Das Kind → die Kinder",
+					"en": "The child → the children",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96845"
+					}
+				},
+				{
+					"de": "Die Frau → die Frauen",
+					"en": "The woman → the women",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96846"
+					}
+				},
+				{
+					"de": "Das Auto → die Autos",
+					"en": "The car → the cars (-s for foreign words)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96847"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Plural of 'das Kind': die ___",
+					"answer": "Kinder",
+					"hint": "Kind → Kinder (-er ending)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96848"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Plural of 'die Frau': die ___",
+					"answer": "Frauen",
+					"hint": "Frau → Frauen (-en ending)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96849"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Plural of 'der Hund': die ___",
+					"answer": "Hunde",
+					"hint": "Hund → Hunde (-e ending)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9684a"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "All plural nouns use the article ___.",
+					"answer": "die",
+					"hint": "all plurals → always die",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9684b"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96843"
+			}
+		},
+		{
+			"id": "a1-g5",
+			"title": "Present Tense of Regular Verbs",
+			"icon": "⚡",
+			"explanation": "Regular German verbs follow a predictable pattern. Remove -en from the infinitive to get the stem, then add the correct ending. Two key irregular verbs — sein (to be) and haben (to have) — must be memorised separately.",
+			"rules": [
+				"Formula: remove -en from infinitive → add ending",
+				"ich → -e (ich mache), du → -st (du machst), er/sie/es → -t (er macht)",
+				"wir → -en (wir machen), ihr → -t (ihr macht), sie/Sie → -en (sie machen)",
+				"⚠️ Stem ends in -t or -d → insert -e- before ending: arbeit → er arbeitet, du arbeitest",
+				"⚠️ Stem ends in -s, -ß, -z → du form only adds -t: heißen → du heißt",
+				"sein and haben are completely irregular — must be memorised"
+			],
+			"table": {
+				"headers": [
+					"Person",
+					"sein (to be)",
+					"haben (to have)",
+					"machen (to do)"
+				],
+				"rows": [
+					[
+						"ich",
+						"bin",
+						"habe",
+						"mache"
+					],
+					[
+						"du",
+						"bist",
+						"hast",
+						"machst"
+					],
+					[
+						"er/sie/es",
+						"ist",
+						"hat",
+						"macht"
+					],
+					[
+						"wir",
+						"sind",
+						"haben",
+						"machen"
+					],
+					[
+						"ihr",
+						"seid",
+						"habt",
+						"macht"
+					],
+					[
+						"sie/Sie",
+						"sind",
+						"haben",
+						"machen"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c9684d"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich bin Lehrerin.",
+					"en": "I am a teacher.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9684e"
+					}
+				},
+				{
+					"de": "Du hast Hunger.",
+					"en": "You are hungry.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9684f"
+					}
+				},
+				{
+					"de": "Er arbeitet viel.",
+					"en": "He works a lot. (stem -t → extra e: arbeitet)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96850"
+					}
+				},
+				{
+					"de": "Wir lernen Deutsch.",
+					"en": "We are learning German.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96851"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich ___ Student. (sein)",
+					"answer": "bin",
+					"hint": "ich + sein = bin",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96852"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Du ___ einen Hund. (haben)",
+					"answer": "hast",
+					"hint": "du + haben = hast",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96853"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er ___ in Berlin. (wohnen)",
+					"answer": "wohnt",
+					"hint": "wohn + t",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96854"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Sie ___ im Büro. (arbeiten)",
+					"answer": "arbeitet",
+					"hint": "stem ends in -t → add -et",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96855"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Wir ___ Deutsch. (sprechen)",
+					"answer": "sprechen",
+					"hint": "wir + stem + en",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96856"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c9684c"
+			}
+		},
+		{
+			"id": "a1-g6",
+			"title": "Subject Pronouns",
+			"icon": "👤",
+			"explanation": "Subject pronouns replace nouns as the doer of the action. German has formal (Sie) and informal (du/ihr) 'you' forms — choosing correctly is socially important. 'sie' (lowercase) = she or they; 'Sie' (capital) = formal you.",
+			"rules": [
+				"ich = I, du = you (informal singular)",
+				"er = he, sie = she, es = it",
+				"wir = we, ihr = you (informal plural), sie = they",
+				"Sie (capital) = you formal — same for singular AND plural",
+				"⚠️ 'sie' (lowercase) = she OR they — context determines which",
+				"⚠️ 'Sie' (capital) = always formal address — always takes plural verb form",
+				"du for: friends, family, children, animals. Sie for: strangers, officials, teachers (until invited otherwise)"
+			],
+			"table": {
+				"headers": [
+					"German",
+					"English",
+					"Usage"
+				],
+				"rows": [
+					[
+						"ich",
+						"I",
+						"always lowercase (except sentence start)"
+					],
+					[
+						"du",
+						"you (informal sg.)",
+						"friends, family, children"
+					],
+					[
+						"er / sie / es",
+						"he / she / it",
+						"lowercase sie = she or they"
+					],
+					[
+						"wir",
+						"we",
+						""
+					],
+					[
+						"ihr",
+						"you (informal pl.)",
+						"group of friends/family"
+					],
+					[
+						"sie / Sie",
+						"they / you (formal)",
+						"Sie is CAPITALISED"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96858"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich spreche Deutsch.",
+					"en": "I speak German.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96859"
+					}
+				},
+				{
+					"de": "Du bist mein Freund.",
+					"en": "You are my friend. (informal)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9685a"
+					}
+				},
+				{
+					"de": "Sie ist Lehrerin.",
+					"en": "She is a teacher.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9685b"
+					}
+				},
+				{
+					"de": "Sind Sie Herr Müller?",
+					"en": "Are you Mr Müller? (formal)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9685c"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "___ spreche Deutsch. (I)",
+					"answer": "Ich",
+					"hint": "I = ich",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9685d"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Formal 'you' (singular or plural) in German: ___",
+					"answer": "Sie",
+					"hint": "always capitalised",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9685e"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "'sie kommen' — sie here means ___ (two options)",
+					"answer": "she / they",
+					"hint": "lowercase sie = she or they",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9685f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96857"
+			}
+		},
+		{
+			"id": "a1-g7",
+			"title": "Possessive Pronouns",
+			"icon": "🔑",
+			"explanation": "Possessive pronouns (my, your, his...) indicate ownership. In German they must agree with the gender, number and case of the noun they describe — similar to how ein/eine/ein works.",
+			"rules": [
+				"mein (my), dein (your-informal), sein (his/its), ihr (her/its), unser (our), euer (your-pl.), ihr (their), Ihr (your-formal)",
+				"They decline like ein/eine/ein: mein Hund (m), meine Frau (f), mein Kind (n)",
+				"Accusative masculine: meinen, deinen, seinen… (same as einen)",
+				"Plural: meine, deine, seine…",
+				"⚠️ 'ihr' (lowercase) = her OR their — same word, context decides",
+				"⚠️ 'Ihr' (capital) = formal your — same as formal Sie"
+			],
+			"table": {
+				"headers": [
+					"Pronoun",
+					"English",
+					"Masc.",
+					"Fem.",
+					"Neuter",
+					"Plural"
+				],
+				"rows": [
+					[
+						"mein",
+						"my",
+						"mein",
+						"meine",
+						"mein",
+						"meine"
+					],
+					[
+						"dein",
+						"your (inf.)",
+						"dein",
+						"deine",
+						"dein",
+						"deine"
+					],
+					[
+						"sein",
+						"his/its",
+						"sein",
+						"seine",
+						"sein",
+						"seine"
+					],
+					[
+						"ihr",
+						"her/their",
+						"ihr",
+						"ihre",
+						"ihr",
+						"ihre"
+					],
+					[
+						"unser",
+						"our",
+						"unser",
+						"unsere",
+						"unser",
+						"unsere"
+					],
+					[
+						"Ihr",
+						"your (formal)",
+						"Ihr",
+						"Ihre",
+						"Ihr",
+						"Ihre"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96861"
+				}
+			},
+			"examples": [
+				{
+					"de": "Das ist mein Buch.",
+					"en": "That is my book.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96862"
+					}
+				},
+				{
+					"de": "Wo ist dein Hund?",
+					"en": "Where is your dog?",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96863"
+					}
+				},
+				{
+					"de": "Das sind unsere Kinder.",
+					"en": "Those are our children.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96864"
+					}
+				},
+				{
+					"de": "Das ist ihr Haus.",
+					"en": "That is her house.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96865"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Das ist ___ Buch. (my, neuter)",
+					"answer": "mein",
+					"hint": "neuter → mein",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96866"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Wo ist ___ Hund? (your informal, masc.)",
+					"answer": "dein",
+					"hint": "masc. → dein",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96867"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich sehe ___ Freund. (my, masc. accusative)",
+					"answer": "meinen",
+					"hint": "masc. accusative → meinen",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96868"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96860"
+			}
+		},
+		{
+			"id": "a1-g8",
+			"title": "Noun Cases — All Four Cases",
+			"icon": "📐",
+			"explanation": "German has 4 cases showing the role of a noun: Nominative (subject), Accusative (direct object), Dative (indirect object), Genitive (possession). The main changes affect articles. Focus first on Nominative and Accusative.",
+			"rules": [
+				"Nominative = subject: Der Hund bellt.",
+				"Accusative = direct object: Ich sehe den Ball.",
+				"Dative = indirect object / after dative prepositions: Er gibt dem Kind einen Apfel.",
+				"Genitive = possession: Das ist das Buch des Lehrers.",
+				"ONLY masculine changes in accusative: der→den, ein→einen",
+				"Feminine and neuter: NO change nominative→accusative",
+				"Dative articles: dem (m/n), der (f), den+n (pl)",
+				"⚠️ Dative prepositions: mit, nach, bei, von, zu, aus, seit, gegenüber — always dative!"
+			],
+			"table": {
+				"headers": [
+					"Case",
+					"Masculine",
+					"Feminine",
+					"Neuter",
+					"Plural"
+				],
+				"rows": [
+					[
+						"Nominative",
+						"der/ein",
+						"die/eine",
+						"das/ein",
+						"die/—"
+					],
+					[
+						"Accusative",
+						"den/einen",
+						"die/eine",
+						"das/ein",
+						"die/—"
+					],
+					[
+						"Dative",
+						"dem/einem",
+						"der/einer",
+						"dem/einem",
+						"den+n/—"
+					],
+					[
+						"Genitive",
+						"des+s/eines+s",
+						"der/einer",
+						"des+s/eines+s",
+						"der/—"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c9686a"
+				}
+			},
+			"examples": [
+				{
+					"de": "Der Mann sieht einen Film.",
+					"en": "The man watches a film. (Mann=nom, Film=acc masc)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9686b"
+					}
+				},
+				{
+					"de": "Ich kaufe eine Tasche.",
+					"en": "I buy a bag. (Tasche=acc fem — no change)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9686c"
+					}
+				},
+				{
+					"de": "Er gibt dem Kind einen Apfel.",
+					"en": "He gives the child an apple. (Kind=dative)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9686d"
+					}
+				},
+				{
+					"de": "Das ist das Buch des Lehrers.",
+					"en": "That is the teacher's book. (genitive)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9686e"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich sehe ___ Mann. (definite, masc. accusative)",
+					"answer": "den",
+					"hint": "masc. accusative → den",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9686f"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er kauft ___ Buch. (definite, neuter acc.)",
+					"answer": "das",
+					"hint": "neuter accusative → no change = das",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96870"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich fahre mit ___ Bus. (masc., dative after 'mit')",
+					"answer": "dem",
+					"hint": "mit + dative; masc. dative = dem",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96871"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96869"
+			}
+		},
+		{
+			"id": "a1-g9",
+			"title": "Prepositions of Place",
+			"icon": "📍",
+			"explanation": "Prepositions of place describe where something is. German has two-way prepositions (in, auf, an, vor, hinter, neben, zwischen, über, unter) that use accusative for movement (wohin?) and dative for location (wo?).",
+			"rules": [
+				"Location (wo?): use dative — Das Buch liegt auf dem Tisch.",
+				"Movement (wohin?): use accusative — Ich lege das Buch auf den Tisch.",
+				"Two-way prepositions: in, auf, an, vor, hinter, neben, zwischen, über, unter",
+				"Always dative: mit, nach, bei, von, zu, aus, seit, gegenüber",
+				"Always accusative: durch, ohne, für, gegen, um",
+				"in + dem = im (im Haus, im Park), an + dem = am (am Bahnhof)",
+				"in + das = ins (ins Kino gehen), an + das = ans",
+				"Key question: Wo? (dative) vs. Wohin? (accusative)"
+			],
+			"table": {
+				"headers": [
+					"Preposition",
+					"English",
+					"Location (dat.)",
+					"Movement (acc.)"
+				],
+				"rows": [
+					[
+						"in",
+						"in/into",
+						"Ich bin in der Schule.",
+						"Ich gehe in die Schule."
+					],
+					[
+						"auf",
+						"on/onto",
+						"Das Buch liegt auf dem Tisch.",
+						"Leg das Buch auf den Tisch."
+					],
+					[
+						"an",
+						"at/on/to",
+						"Das Bild hängt an der Wand.",
+						"Ich hänge das Bild an die Wand."
+					],
+					[
+						"vor",
+						"in front of",
+						"Er sitzt vor dem Haus.",
+						"Er geht vor das Haus."
+					],
+					[
+						"neben",
+						"next to",
+						"Sie sitzt neben der Tür.",
+						"Sie stellt sich neben die Tür."
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96873"
+				}
+			},
+			"examples": [
+				{
+					"de": "Das Buch liegt auf dem Tisch. (wo? = dative)",
+					"en": "The book is on the table. (location)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96874"
+					}
+				},
+				{
+					"de": "Ich gehe in die Schule. (wohin? = accusative)",
+					"en": "I go to school. (movement)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96875"
+					}
+				},
+				{
+					"de": "Wir treffen uns am Bahnhof.",
+					"en": "We meet at the train station. (an + dem = am)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96876"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Das Buch liegt ___ dem Tisch. (auf — location, dative)",
+					"answer": "auf",
+					"hint": "location + auf = auf + dative",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96877"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich gehe ___ die Schule. (in — movement, accusative)",
+					"answer": "in",
+					"hint": "movement → in + accusative → die Schule",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96878"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich bin ___ Hause. (at home — in+dative contracted)",
+					"answer": "zu",
+					"hint": "zu Hause = at home (fixed expression)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96879"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96872"
+			}
+		},
+		{
+			"id": "a1-g10",
+			"title": "Basic Sentence Structure & V2 Rule",
+			"icon": "🔢",
+			"explanation": "In German main clauses, the conjugated verb ALWAYS comes in second position. This is called the V2 rule. If something other than the subject comes first (time, place, adverb), the subject and verb swap positions (inversion).",
+			"rules": [
+				"Normal: Subject (1) — Verb (2) — Rest: Ich lerne heute Deutsch.",
+				"Inversion: Time/Adverb (1) — Verb (2) — Subject (3): Heute lerne ich Deutsch.",
+				"Verb ALWAYS in position 2 — never first, never third in main clauses",
+				"Questions (yes/no): Verb (1) — Subject (2): Lernst du Deutsch?",
+				"Questions (W-Fragen): W-word (1) — Verb (2) — Subject (3): Was lernst du?",
+				"Negation: 'nicht' usually at end or before what it negates",
+				"⚠️ In subordinate clauses (after weil, dass, ob...): verb goes to the END"
+			],
+			"table": null,
+			"examples": [
+				{
+					"de": "Ich lerne heute Deutsch. (normal SVO)",
+					"en": "I learn German today.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9687b"
+					}
+				},
+				{
+					"de": "Heute lerne ich Deutsch. (inversion)",
+					"en": "Today I learn German.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9687c"
+					}
+				},
+				{
+					"de": "Lernst du Deutsch? (yes/no question)",
+					"en": "Are you learning German?",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9687d"
+					}
+				},
+				{
+					"de": "Was lernst du? (W-question)",
+					"en": "What are you learning?",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9687e"
+					}
+				},
+				{
+					"de": "Ich bleibe, weil ich krank bin. (subordinate: verb to end)",
+					"en": "I'm staying because I am ill.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9687f"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Morgen ___ ich nach Berlin. (fahren — inversion)",
+					"answer": "fahre",
+					"hint": "Morgen(1) + verb(2) + ich(3)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96880"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "___ du Deutsch? (lernen — yes/no question)",
+					"answer": "Lernst",
+					"hint": "question: verb first",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96881"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich bleibe, weil ich krank ___. (verb to end of weil-clause)",
+					"answer": "bin",
+					"hint": "weil-clause: verb to the very end",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96882"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c9687a"
+			}
+		},
+		{
+			"id": "a1-g11",
+			"title": "Adjective Endings",
+			"icon": "🎨",
+			"explanation": "Adjectives before a noun must add endings that agree with the noun's gender, case and number (attributive). Adjectives after 'sein/werden/bleiben' don't change (predicative). This is one of the most complex areas of German grammar — learn it step by step.",
+			"rules": [
+				"Predicative (after sein): no change: Der Hund ist groß. Die Blume ist schön.",
+				"Attributive (before noun): must add ending",
+				"After der/die/das (strong info already given): -e (nom.) or -en (other cases/plural)",
+				"After ein/eine (weak info): -er (masc. nom.), -e (fem. nom.), -es (neut. nom.), -en (other)",
+				"No article (unpreceded): strong endings — groß-er Mann, schön-e Frau, klein-es Kind",
+				"Dative: ALWAYS -en after any article",
+				"⚠️ Learn this pattern: definite → mostly -e/-en; indefinite → needs strong ending where article doesn't show gender"
+			],
+			"table": {
+				"headers": [
+					"Case",
+					"Masc. (def/indef)",
+					"Fem. (def/indef)",
+					"Neut. (def/indef)"
+				],
+				"rows": [
+					[
+						"Nominative",
+						"-e / -er",
+						"-e / -e",
+						"-e / -es"
+					],
+					[
+						"Accusative",
+						"-en / -en",
+						"-e / -e",
+						"-e / -es"
+					],
+					[
+						"Dative",
+						"-en / -en",
+						"-en / -en",
+						"-en / -en"
+					],
+					[
+						"Genitive",
+						"-en / -en",
+						"-en / -en",
+						"-en / -en"
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c96884"
+				}
+			},
+			"examples": [
+				{
+					"de": "Der alte Mann sitzt im Park.",
+					"en": "The old man sits in the park. (def. masc. nom. → -e)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96885"
+					}
+				},
+				{
+					"de": "Ich kaufe einen warmen Pullover.",
+					"en": "I buy a warm jumper. (indef. masc. acc. → -en)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96886"
+					}
+				},
+				{
+					"de": "Das ist eine schöne Stadt.",
+					"en": "That is a beautiful city. (indef. fem. nom. → -e)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96887"
+					}
+				},
+				{
+					"de": "Der Hund ist groß.",
+					"en": "The dog is big. (predicative → no ending)",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96888"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Der ___ Hund bellt. (alt — def. masc. nom.)",
+					"answer": "alte",
+					"hint": "definite masc. nom. → -e",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96889"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich sehe einen ___ Film. (gut — indef. masc. acc.)",
+					"answer": "guten",
+					"hint": "indefinite masc. acc. → -en",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9688a"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Das ist ein ___ Buch. (interessant — indef. neut. nom.)",
+					"answer": "interessantes",
+					"hint": "indefinite neut. nom. → -es",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9688b"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96883"
+			}
+		},
+		{
+			"id": "a1-g12",
+			"title": "Negation — nicht & kein",
+			"icon": "🚫",
+			"explanation": "German negation uses 'nicht' (not) for verbs, adjectives, adverbs and specific elements, and 'kein/keine' (no/not a) for nouns. The placement of 'nicht' is rule-governed. Double negation doesn't exist in German.",
+			"rules": [
+				"'nicht' negates verbs, adjectives, adverbs",
+				"'kein' = not a / no — replaces ein/eine before nouns",
+				"Position of 'nicht' with verbs: usually at the END: Ich schlafe nicht.",
+				"Position of 'nicht' before adjectives/adverbs: Ich bin nicht krank. Sie kommt nicht oft.",
+				"Before specific nouns with definite article: Das ist nicht das Buch. (not before indef. → use kein)",
+				"kein declines like ein: kein Hund (m), keine Frau (f), kein Kind (n), keine Kinder (pl)",
+				"⚠️ NEVER 'nicht kein' — double negation is grammatically wrong in German"
+			],
+			"table": {
+				"headers": [
+					"What to negate",
+					"Use",
+					"Example"
+				],
+				"rows": [
+					[
+						"Verb",
+						"nicht (usually end)",
+						"Ich schlafe nicht."
+					],
+					[
+						"Adjective/adverb",
+						"nicht before it",
+						"Er ist nicht groß. / Sie kommt nicht oft."
+					],
+					[
+						"Noun with ein/eine",
+						"kein instead of ein",
+						"Ich habe kein Geld. / keine Katze"
+					],
+					[
+						"Noun with definite article",
+						"nicht before the noun phrase",
+						"Das ist nicht das Buch."
+					]
+				],
+				"_id": {
+					"$oid": "6a1aea948cd5f6cb19c9688d"
+				}
+			},
+			"examples": [
+				{
+					"de": "Ich spreche nicht Deutsch.",
+					"en": "I don't speak German.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9688e"
+					}
+				},
+				{
+					"de": "Er ist nicht groß.",
+					"en": "He is not tall.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9688f"
+					}
+				},
+				{
+					"de": "Ich habe kein Buch.",
+					"en": "I have no book / I don't have a book.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96890"
+					}
+				},
+				{
+					"de": "Sie geht nicht oft ins Kino.",
+					"en": "She doesn't often go to the cinema.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96891"
+					}
+				}
+			],
+			"exercises": [
+				{
+					"type": "fill",
+					"sentence": "Ich spreche ___ Deutsch.",
+					"answer": "nicht",
+					"hint": "negating a verb → nicht",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96892"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Er hat ___ Auto. (no car — noun with ein)",
+					"answer": "kein",
+					"hint": "negating ein + noun → kein",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96893"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Sie ist ___ müde. (not tired)",
+					"answer": "nicht",
+					"hint": "negating adjective → nicht",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96894"
+					}
+				},
+				{
+					"type": "fill",
+					"sentence": "Ich habe ___ Geld. (no money)",
+					"answer": "kein",
+					"hint": "Geld has no article → kein",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96895"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c9688c"
+			}
+		}
+	],
+	"updatedAt": {
+		"$date": "2026-05-30T13:48:04.224Z"
+	}
+}]
+
