@@ -1,0 +1,1813 @@
+[{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03f9"
+	},
+	"level": "B2",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.693Z"
+	},
+	"hoeren": {
+		"title": "Hören",
+		"icon": "🎧",
+		"description": "Complex dialogues, radio discussions and lectures on abstract topics.",
+		"examInfo": "Goethe B2 Hören: extended recordings, complex content, multiple tasks per recording. Focus on identifying main ideas, detail and speaker attitudes.",
+		"tasks": [
+			{
+				"id": "b2-h1",
+				"title": "Radiosendung — Diskussion (Richtig/Falsch/Nicht im Text)",
+				"type": "hoeren",
+				"dwLink": "https://www.dw.com/de/deutsch-lernen/top-thema/s-8031",
+				"dwLabel": "DW Top-Thema — B2 Artikel mit Audio",
+				"scenario": "🎧 Sie hören eine Radiosendung über soziale Medien und psychische Gesundheit. Nutzen Sie den DW-Link oben für authentisches B2-Audiomaterial.",
+				"transcript": "Moderator: Willkommen bei 'Gesellschaft heute'. Unser Thema: Soziale Medien und psychische Gesundheit. Frau Dr. Weber, Ihre Studien zeigen klare Ergebnisse?\n\nDr. Weber: Ja. Übermäßige Nutzung sozialer Medien — besonders bei Jugendlichen — korreliert eindeutig mit erhöhten Depressions- und Angstraten. Der ständige Vergleich mit idealisierten Lebensbildern führt zu Unzufriedenheit mit dem eigenen Leben.\n\nModerator: Herr König, Sie widersprechen?\n\nHerr König: Nicht generell. Ich würde differenzieren: Soziale Medien ermöglichen auch wichtige positive Verbindungen, besonders für isolierte Menschen. Das Problem liegt nicht in den Medien selbst, sondern in ihrer unkritischen Nutzung.\n\nModerator: Was empfehlen Sie?\n\nDr. Weber: Medienkompetenz muss Teil des Schulunterrichts werden. Kinder müssen lernen, Inhalte kritisch zu bewerten. Außerdem sollten Plattformen mehr Transparenz über ihre Algorithmen zeigen.\n\nHerr König: Da stimme ich zu. Regulierung allein reicht aber nicht — es braucht auch Aufklärung der Eltern.",
+				"questions": [
+					{
+						"q": "Laut Dr. Weber verursachen soziale Medien bei Jugendlichen mehr Angst.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Herr König hält soziale Medien grundsätzlich für schädlich.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Das Problem liegt laut Herrn König in der unkritischen Nutzung.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Dr. Weber fordert ein vollständiges Verbot sozialer Medien.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Beide Experten sind sich einig, dass Aufklärung wichtig ist.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Die Sendung wurde von einem öffentlich-rechtlichen Sender produziert.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "nicht im Text"
+					}
+				]
+			}
+		]
+	},
+	"lesen": {
+		"title": "Lesen",
+		"icon": "📖",
+		"description": "Complex texts — articles, essays, reports on abstract topics.",
+		"examInfo": "Goethe B2 Lesen: longer, more complex texts with nuanced comprehension questions. Identify main ideas, implicit meaning, author's perspective.",
+		"tasks": [
+			{
+				"id": "b2-r1",
+				"title": "Wissenschaftlicher Artikel",
+				"instruction": "Lesen Sie den Text und wählen Sie die richtige Antwort.",
+				"text": "KÜNSTLICHE INTELLIGENZ IM GESUNDHEITSWESEN\n\nDie Integration künstlicher Intelligenz in die Medizin schreitet rasant voran. KI-Systeme sind mittlerweile in der Lage, bestimmte Krebsarten auf Röntgenbildern mit höherer Präzision zu erkennen als erfahrene Radiologen. Dies verspricht eine Revolution in der Frühdiagnose und könnte Tausende von Leben retten.\n\nAllerdings werfen diese Entwicklungen grundlegende ethische Fragen auf. Wer trägt die Verantwortung, wenn ein KI-System eine falsche Diagnose stellt? Die rechtlichen Rahmenbedingungen hinken der technologischen Entwicklung weit hinterher.\n\nDatenschutz stellt eine weitere Herausforderung dar. Um KI-Systeme zu trainieren, werden enorme Mengen an Patientendaten benötigt — ein Spannungsfeld zwischen medizinischem Fortschritt und dem Recht auf informationelle Selbstbestimmung.\n\nExperten sind sich weitgehend einig: KI wird menschliche Ärzte nicht ersetzen, sondern als Unterstützungswerkzeug dienen. Die Kunst liegt darin, die Präzision der KI mit der Empathie und dem ganzheitlichen Blick des menschlichen Arztes zu verbinden.",
+				"questions": [
+					{
+						"q": "Was kann KI laut dem Text besser als Radiologen?",
+						"options": [
+							"Operationen durchführen",
+							"Krebsarten auf Röntgenbildern erkennen",
+							"Medikamente verschreiben",
+							"Patienten beraten"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Welche ethische Frage wirft der Text auf?",
+						"options": [
+							"Ob KI zu teuer ist",
+							"Wer haftet bei falscher KI-Diagnose",
+							"Ob Ärzte überflüssig werden",
+							"Wie viel KI kostet"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Was ist das Spannungsfeld beim Datenschutz?",
+						"options": [
+							"KI vs. menschliche Ärzte",
+							"Fortschritt vs. Datenschutzrecht",
+							"Kosten vs. Nutzen",
+							"Öffentlich vs. privat"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Wie sehen Experten die Rolle der KI?",
+						"options": [
+							"Als Ersatz für Ärzte",
+							"Als unnötig",
+							"Als Unterstützungswerkzeug",
+							"Als gefährlich"
+						],
+						"answer": 2
+					}
+				]
+			}
+		]
+	},
+	"schreiben": {
+		"title": "Schreiben",
+		"icon": "✏️",
+		"description": "Write formal correspondence, structured essays and reports. 200–250 words.",
+		"examInfo": "Goethe B2 Schreiben: formal register required. Structured argumentation, appropriate connectors, varied vocabulary.",
+		"tasks": [
+			{
+				"id": "b2-w1",
+				"title": "Erörterung (200–250 Wörter)",
+				"type": "essay",
+				"instruction": "Schreiben Sie eine strukturierte Erörterung zu folgendem Thema (200–250 Wörter).",
+				"topic": "Sollte das Autofahren in Innenstädten verboten werden?",
+				"structure": [
+					"Einleitung: Thema einführen und These aufstellen",
+					"Hauptteil 1: Argumente FÜR ein Verbot (2–3 Argumente)",
+					"Hauptteil 2: Argumente GEGEN ein Verbot / Gegenargumente",
+					"Abwägung: Ihre differenzierte Position",
+					"Schluss: Fazit und Ausblick"
+				],
+				"checklist": [
+					"✓ Klare Einleitung mit These",
+					"✓ Argumente pro (min. 2)",
+					"✓ Argumente contra (min. 2)",
+					"✓ Eigene differenzierte Position",
+					"✓ Schluss mit Fazit",
+					"✓ Niveau-B2-Konnektoren benutzt",
+					"✓ Formeller Stil durchgehend",
+					"✓ 200–250 Wörter"
+				],
+				"modelAnswer": "In vielen Großstädten wird intensiv diskutiert, ob private Fahrzeuge aus Innenstädten verbannt werden sollten. Diese Frage berührt fundamentale Interessen verschiedener gesellschaftlicher Gruppen.\n\nEinerseits gibt es gewichtige Argumente für ein Fahrverbot. Autos sind die Hauptquelle städtischer Luftverschmutzung und Lärmbelästigung. Ein Verbot würde die Lebensqualität der Bewohner erheblich verbessern und gleichzeitig den öffentlichen Nahverkehr aufwerten. Zudem würde gewonnener Straßenraum für Fußgänger und Radfahrer genutzt, was aktive Mobilität fördert.\n\nAndererseits sind Autos für viele Menschen unverzichtbar, insbesondere für Pendler aus dem Umland, ältere Menschen und Menschen mit Behinderungen. Ein pauschales Verbot könnte zudem den lokalen Handel schädigen, da Kunden schwerer erreichbar wären.\n\nMeiner Ansicht nach ist ein absolutes Verbot nicht die optimale Lösung. Sinnvoller wäre ein differenziertes Konzept: Fahrverbote für Hochemissionsfahrzeuge, massive Investitionen in den ÖPNV sowie gezielte Förderprogramme für Elektromobilität. So ließen sich Umweltziele erreichen, ohne bestimmte Bevölkerungsgruppen zu benachteiligen.\n\nLetztendlich erfordert die Mobilitätswende einen gesellschaftlichen Konsens, der verschiedene Interessen fair abwägt.",
+				"usefulConnectors": [
+					"Einerseits… andererseits…",
+					"Hinzu kommt, dass…",
+					"Dennoch / Trotzdem…",
+					"Meiner Ansicht nach…",
+					"Zusammenfassend lässt sich sagen…",
+					"Es wäre sinnvoller, …"
+				]
+			}
+		]
+	},
+	"sprechen": {
+		"title": "Sprechen",
+		"icon": "🗣️",
+		"description": "Present arguments, debate abstract topics and discuss complex issues fluently.",
+		"examInfo": "Goethe B2 Sprechen: structured presentation and debate. Show ability to argue both sides, use sophisticated language.",
+		"tasks": [
+			{
+				"id": "b2-s1",
+				"title": "Diskussion — Für und Wider",
+				"type": "debate",
+				"instruction": "Diskutieren Sie die folgende Aussage. Vertreten Sie eine klare Position mit Argumenten.",
+				"statement": "\"Soziale Medien tun der Gesellschaft mehr Schaden als Nutzen.\"",
+				"structure": [
+					"Einleitung: Position klar machen",
+					"Argument 1 mit konkretem Beispiel",
+					"Argument 2 mit Begründung",
+					"Gegenargument einräumen ('Man könnte einwenden, dass…')",
+					"Gegenargument entkräften",
+					"Schlussfolgerung"
+				],
+				"usefulPhrases": [
+					"Ich bin der Ansicht, dass…",
+					"Man könnte einwenden, dass…",
+					"Dem möchte ich entgegenhalten, dass…",
+					"Es ist nicht zu leugnen, dass…",
+					"Abschließend möchte ich sagen…",
+					"Das lässt sich damit erklären, dass…",
+					"Ich räume ein, dass…, aber trotzdem…"
+				],
+				"tip": "At B2, show you can handle complexity. Acknowledge the other perspective before countering it — this shows sophisticated argumentation.",
+				"timer": 240,
+				"selfAssessment": [
+					"Did I state my position clearly?",
+					"Did I give at least 2 arguments with reasons?",
+					"Did I acknowledge the counterargument?",
+					"Did I use B2-level vocabulary (nicht nur...sondern auch, wenngleich, infolgedessen...)?",
+					"Was my speech fluent and well-structured?"
+				]
+			}
+		]
+	},
+	"updatedAt": {
+		"$date": "2026-05-30T11:06:43.84Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03f7"
+	},
+	"level": "B1",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.589Z"
+	},
+	"hoeren": {
+		"title": "Hören",
+		"icon": "🎧",
+		"description": "Authentic Goethe B1 exam format: 4 tasks, ~40 minutes. Short dialogues, radio reports, announcements, longer interviews.",
+		"examInfo": "Goethe B1 Hören: 4 tasks, 40 min, 30 points. Task 1: 5 short dialogues (5 pts). Task 2: radio interview — richtig/falsch/nicht im Text (10 pts). Task 3: 5 short announcements (5 pts). Task 4: longer interview — multiple choice (10 pts).",
+		"tasks": [
+			{
+				"id": "b1-h1",
+				"title": "Teil 1 — Kurze Gespräche (5 Aufgaben)",
+				"type": "hoeren",
+				"dwLink": "https://www.dw.com/de/deutsch-lernen/top-thema/s-8031",
+				"dwLabel": "DW Top-Thema mit Vokabeln — B1",
+				"scenario": "🎧 Sie hören fünf kurze Gespräche. Lesen Sie die Aufgaben, hören Sie dann die Gespräche und wählen Sie die richtige Antwort.",
+				"transcript": "Gespräch 1:\nA: Schau mal — der Zug hat schon wieder Verspätung.\nB: Wie lange diesmal?\nA: Laut Anzeigetafel 25 Minuten.\nB: Das ist ja unglaublich. Ich ruf schnell beim Kunden an.\n\nGespräch 2:\nA: Entschuldigung, wie komme ich zum Rathaus?\nB: Gehen Sie diese Straße geradeaus, dann links an der Ampel. Das Rathaus ist dann auf der rechten Seite.\nA: Ist es weit?\nB: Nein, zu Fuß ungefähr zehn Minuten.\n\nGespräch 3:\nA: Ich brauche ein Rezept für Ibuprofen.\nB: Haben Sie zurzeit Schmerzen?\nA: Ja, starke Rückenschmerzen — schon seit drei Tagen.\nB: Ich mache Ihnen das Rezept. Ich empfehle Ihnen auch Physiotherapie.\n\nGespräch 4:\nA: Wann kommt eigentlich der Bericht fertig?\nB: Ich denke, morgen Nachmittag. Ich muss noch die Zahlen überprüfen.\nA: Okay, aber spätestens Donnerstagmorgen brauche ich ihn.\nB: Kein Problem, das schaffe ich.\n\nGespräch 5:\nA: Hast du schon gehört? Julia heiratet im Sommer.\nB: Wirklich? Das wusste ich gar nicht! Wen denn?\nA: Einen Kollegen von der Arbeit. Sie kennen sich seit zwei Jahren.\nB: Na, herzlichen Glückwunsch!",
+				"questions": [
+					{
+						"q": "Gespräch 1: Warum ruft der Mann den Kunden an?",
+						"options": [
+							"Der Zug ist ausgefallen",
+							"Der Zug hat Verspätung",
+							"Er ist krank",
+							"Er hat den Termin vergessen"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Gespräch 2: Wie lange dauert der Weg zum Rathaus?",
+						"options": [
+							"5 Minuten",
+							"10 Minuten",
+							"15 Minuten",
+							"20 Minuten"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Gespräch 3: Was empfiehlt der Arzt zusätzlich?",
+						"options": [
+							"Mehr Ruhe",
+							"Sport",
+							"Physiotherapie",
+							"Eine andere Medikation"
+						],
+						"answer": 2
+					},
+					{
+						"q": "Gespräch 4: Bis wann braucht die Kollegin den Bericht?",
+						"options": [
+							"Mittwochabend",
+							"Donnerstagmorgen",
+							"Donnerstagabend",
+							"Freitagmorgen"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Gespräch 5: Seit wann kennen Julia und ihr Partner sich?",
+						"options": [
+							"Seit einem Jahr",
+							"Seit zwei Jahren",
+							"Seit drei Jahren",
+							"Seit dem Sommer"
+						],
+						"answer": 1
+					}
+				]
+			},
+			{
+				"id": "b1-h2",
+				"title": "Teil 2 — Radiobericht (richtig/falsch/nicht im Text)",
+				"type": "hoeren",
+				"dwLink": "https://www.dw.com/de/langsam-gesprochene-nachrichten/s-7610",
+				"dwLabel": "DW Langsam gesprochene Nachrichten — täglich neu",
+				"scenario": "🎧 Sie hören einen Radiobericht. Hören Sie den Bericht von DW (Link oben) und lesen Sie die Aussagen. Sind sie richtig, falsch oder nicht im Text?",
+				"transcript": "Moderatorin: Guten Morgen. Unser heutiges Thema: Homeoffice in Deutschland.\n\nSeit der Pandemie arbeiten immer mehr Menschen von zu Hause. Eine aktuelle Studie zeigt: 42 Prozent der deutschen Arbeitnehmer arbeiten mindestens teilweise im Homeoffice.\n\nDie Vorteile sind klar: Man spart Zeit beim Pendeln, hat flexiblere Arbeitszeiten und ist oft produktiver. Viele Arbeitnehmer berichten aber auch von Nachteilen: Die Grenze zwischen Arbeit und Freizeit verschwimmt, und es fehlt der Kontakt zu Kollegen.\n\nInteressant: Jüngere Arbeitnehmer zwischen 25 und 35 Jahren schätzen Homeoffice besonders. Ältere Arbeitnehmer dagegen bevorzugen das Büro.\n\nViele Unternehmen setzen jetzt auf hybride Modelle — teilweise Büro, teilweise zu Hause. Experten sagen, das sei die beste Lösung für die Zukunft.",
+				"questions": [
+					{
+						"q": "Mehr als 40% der deutschen Arbeitnehmer arbeiten im Homeoffice.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Im Homeoffice sind Mitarbeiter immer weniger produktiv.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Manche Arbeitnehmer fühlen sich im Homeoffice einsam.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Die Studie wurde von einer deutschen Universität durchgeführt.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "nicht im Text"
+					},
+					{
+						"q": "Ältere Arbeitnehmer arbeiten lieber im Büro.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Das hybride Modell gilt als gute Lösung für die Zukunft.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "richtig"
+					}
+				]
+			},
+			{
+				"id": "b1-h3",
+				"title": "Teil 3 — Durchsagen (5 Aufgaben)",
+				"type": "hoeren",
+				"dwLink": "https://www.dw.com/de/deutsch-lernen/nicos-weg/b1/s-55770",
+				"dwLabel": "DW Nicos Weg B1",
+				"scenario": "🎧 Sie hören fünf kurze Durchsagen. Welche Aussage ist richtig: a, b oder c?",
+				"transcript": "Durchsage 1 — Flughafen:\nAchtung, Achtung! Passagiere des Fluges LH 204 nach Wien werden gebeten, sofort zum Gate B14 zu kommen. Der Flug boarding beginnt jetzt.\n\nDurchsage 2 — Supermarkt:\nLiebe Kunden, heute bis Ladenschluss: Alle Weine 20% reduziert. Außerdem: frisches Brot aus unserer Bäckerei noch bis 19 Uhr erhältlich.\n\nDurchsage 3 — Arztpraxis:\nWillkommen in der Praxis Dr. Weber. Unsere Sprechzeiten sind montags bis freitags von 8 bis 12 Uhr und dienstags und donnerstags auch von 15 bis 18 Uhr. Termine bitte unter 089-234567.\n\nDurchsage 4 — Bahnhof:\nWegen Gleisbauarbeiten fährt der RegionalExpress 42 nach Augsburg heute nur bis München Hauptbahnhof. Bitte nutzen Sie den Schienenersatzverkehr (Bus) für die Weiterfahrt.\n\nDurchsage 5 — Hotel:\nGuten Abend, liebe Hotelgäste. Das Frühstücksbuffet ist morgen von 7 bis 10 Uhr. Das Restaurant ist heute Abend bis 23 Uhr geöffnet. Das Hallenbad schließt um 22 Uhr.",
+				"questions": [
+					{
+						"q": "Durchsage 1: Passagiere nach Wien sollen…",
+						"options": [
+							"zum Gate B4 gehen",
+							"zum Gate B14 gehen",
+							"warten",
+							"einchecken"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Durchsage 2: Was ist heute im Angebot?",
+						"options": [
+							"Bier",
+							"Wein",
+							"Käse",
+							"Obst"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Durchsage 3: Wann hat die Praxis dienstags nachmittags geöffnet?",
+						"options": [
+							"13–16 Uhr",
+							"14–17 Uhr",
+							"15–18 Uhr",
+							"16–19 Uhr"
+						],
+						"answer": 2
+					},
+					{
+						"q": "Durchsage 4: Womit fährt man nach Augsburg weiter?",
+						"options": [
+							"Mit dem Zug",
+							"Mit dem Bus",
+							"Mit dem Taxi",
+							"Mit der U-Bahn"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Durchsage 5: Bis wann hat das Hallenbad geöffnet?",
+						"options": [
+							"21 Uhr",
+							"22 Uhr",
+							"23 Uhr",
+							"Mitternacht"
+						],
+						"answer": 1
+					}
+				]
+			},
+			{
+				"id": "b1-h4",
+				"title": "Teil 4 — Longer Interview (Multiple Choice)",
+				"type": "hoeren",
+				"dwLink": "https://www.dw.com/de/deutsch-lernen/top-thema/s-8031",
+				"dwLabel": "DW Top-Thema — B1/B2 Interview",
+				"scenario": "🎧 Sie hören ein längeres Interview. Hören Sie aufmerksam zu und wählen Sie die richtige Antwort.",
+				"transcript": "Moderatorin: Willkommen zurück. Heute im Studio: Fatima Yildiz, die über ihre Erfahrungen als Lehrerin berichtet. Frau Yildiz, seit wann arbeiten Sie als Lehrerin?\n\nFatima: Ich unterrichte seit zwölf Jahren, davon die letzten fünf an einer Gesamtschule in Köln.\n\nModeratorin: Was hat sich in dieser Zeit verändert?\n\nFatima: Sehr viel. Früher hatten wir kaum digitale Hilfsmittel. Heute nutzen wir Tablets und interaktive Software. Das macht den Unterricht abwechslungsreicher — aber es bedeutet auch mehr Vorbereitung.\n\nModeratorin: Wie war die Umstellung auf Online-Unterricht während der Pandemie?\n\nFatima: Das war eine große Herausforderung — für Schüler und Lehrer. Besonders schwierig war es für Kinder ohne eigenen Computer oder schlechte Internetverbindung. Da haben wir wirklich gemerkt, wie wichtig gleiche Chancen für alle sind.\n\nModeratorin: Was ist das Schönste an Ihrem Beruf?\n\nFatima: Der Moment, wenn ein Kind plötzlich versteht. Dieses Aufleuchten in den Augen — das ist unbezahlbar. Dafür mache ich diesen Job.",
+				"questions": [
+					{
+						"q": "Seit wie vielen Jahren ist Fatima Lehrerin?",
+						"options": [
+							"5 Jahren",
+							"8 Jahren",
+							"12 Jahren",
+							"15 Jahren"
+						],
+						"answer": 2
+					},
+					{
+						"q": "Was hat den Unterricht abwechslungsreicher gemacht?",
+						"options": [
+							"Kleinere Klassen",
+							"Mehr Sport",
+							"Digitale Hilfsmittel",
+							"Neue Lehrbücher"
+						],
+						"answer": 2
+					},
+					{
+						"q": "Was war während der Pandemie besonders schwierig?",
+						"options": [
+							"Lehrerausfall",
+							"Kinder ohne Computer oder Internet",
+							"Zu viele Hausaufgaben",
+							"Keine Schulbücher"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Was findet Fatima am schönsten an ihrem Beruf?",
+						"options": [
+							"Die Ferien",
+							"Wenn Kinder verstehen",
+							"Die Kolleginnen",
+							"Das Gehalt"
+						],
+						"answer": 1
+					}
+				]
+			}
+		]
+	},
+	"lesen": {
+		"title": "Lesen",
+		"icon": "📖",
+		"description": "Authentic Goethe B1 reading format: 5 tasks, ~65 minutes. Ads, articles, emails, instructions.",
+		"examInfo": "Goethe B1 Lesen: 5 tasks, 65 min, 30 points. Richtig/falsch, multiple choice, matching, gap fill.",
+		"tasks": [
+			{
+				"id": "b1-r1",
+				"title": "Teil 2 — Zeitungsartikel (richtig/falsch/nicht im Text)",
+				"instruction": "Lesen Sie den Artikel. Sind die Aussagen richtig, falsch oder nicht im Text?",
+				"text": "HOMEOFFICE — FLUCH ODER SEGEN?\n\nSeit einigen Jahren arbeiten Millionen Deutsche regelmäßig von zu Hause. Laut einer Studie des Instituts für Arbeitsmarkt- und Berufsforschung (IAB) ist die Produktivität im Homeoffice bei den meisten Beschäftigten gleichwertig oder sogar höher als im Büro.\n\nAllerdings hat die Arbeit von zu Hause auch klare Nachteile. Viele Arbeitnehmer berichten, dass die Grenze zwischen Arbeit und Freizeit verschwimmt. Man arbeitet oft länger, als man sollte. Außerdem fehlt der tägliche Austausch mit Kollegen — etwas, das langfristig zu Isolation führen kann.\n\nBesonders junge Berufsstarter haben es schwer: Ohne direkten Kontakt zu erfahrenen Kollegen lernt man weniger und der Einstieg in den Beruf wird schwieriger.\n\nExperten empfehlen deshalb ein hybrides Modell: zwei bis drei Tage im Büro, der Rest zu Hause. So verbinde man die Vorteile beider Welten, ohne die Nachteile zu verstärken.",
+				"questions": [
+					{
+						"q": "Im Homeoffice sind Arbeitnehmer meistens weniger produktiv.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Viele Arbeitnehmer arbeiten zu Hause länger als geplant.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Junge Berufsstarter profitieren besonders vom Homeoffice.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Das hybride Modell soll die Vorteile beider Welten verbinden.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Die Bundesregierung hat das Homeoffice gesetzlich geregelt.",
+						"options": [
+							"richtig",
+							"falsch",
+							"nicht im Text"
+						],
+						"answer": "nicht im Text"
+					}
+				]
+			},
+			{
+				"id": "b1-r2",
+				"title": "Teil 4 — Formeller Brief",
+				"instruction": "Lesen Sie den Brief und wählen Sie die richtige Antwort.",
+				"text": "Sehr geehrte Damen und Herren,\n\nhiermit bewerbe ich mich auf die in Ihrer Anzeige ausgeschriebene Stelle als Bürokauffrau.\n\nIch habe eine abgeschlossene Ausbildung als Bürokauffrau und verfüge über drei Jahre Berufserfahrung in einem mittelständischen Handelsunternehmen. In dieser Zeit habe ich umfangreiche Kenntnisse in der Buchhaltung, in der Kundenkommunikation sowie in der Arbeit mit gängigen Office-Programmen erworben.\n\nBesondere Stärken von mir sind meine Zuverlässigkeit, meine Teamfähigkeit und meine Fähigkeit, auch unter Druck strukturiert zu arbeiten. Ich spreche Deutsch als Muttersprache und verfüge über sehr gute Englischkenntnisse.\n\nIch freue mich auf ein persönliches Gespräch und stehe ab sofort zur Verfügung.\n\nMit freundlichen Grüßen,\nAyşe Demir",
+				"questions": [
+					{
+						"q": "Worum handelt es sich bei diesem Brief?",
+						"options": [
+							"Eine Kündigung",
+							"Eine Bewerbung",
+							"Eine Reklamation",
+							"Eine Anfrage"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Wie viele Jahre Berufserfahrung hat die Bewerberin?",
+						"options": [
+							"Ein Jahr",
+							"Zwei Jahre",
+							"Drei Jahre",
+							"Fünf Jahre"
+						],
+						"answer": 2
+					},
+					{
+						"q": "Was ist eine Stärke der Bewerberin?",
+						"options": [
+							"Sie spricht Chinesisch",
+							"Sie ist Teamfähig",
+							"Sie hat ein Masterstudium",
+							"Sie kennt viele Programme"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Wann kann sie anfangen?",
+						"options": [
+							"In einem Monat",
+							"Nach dem Gespräch",
+							"Ab sofort",
+							"Nach dem Sommer"
+						],
+						"answer": 2
+					}
+				]
+			},
+			{
+				"id": "b1-r3",
+				"title": "Teil 5 — Kleinanzeigen zuordnen",
+				"instruction": "Lesen Sie die Kleinanzeigen A–E und die Aufgaben 1–4. Welche Anzeige passt zu welcher Person?",
+				"texts": [
+					{
+						"id": "A",
+						"text": "NACHHILFELEHRER GESUCHT\nMathematik und Physik, Gymnasium Klasse 10–12.\n2x pro Woche, 90 Min., faire Bezahlung.\nKontakt: familie.klein@example.com"
+					},
+					{
+						"id": "B",
+						"text": "SPRACHKURS ENGLISCH\nKleingruppen (max. 6 Personen), alle Niveaus.\nStarttermin flexibel. Online oder vor Ort.\nInfo: www.englisch-jetzt.de"
+					},
+					{
+						"id": "C",
+						"text": "FAHRRAD ZU VERKAUFEN\nStadtrad, 28 Zoll, guter Zustand.\nNur 80 Euro. Tel: 0176-345678"
+					},
+					{
+						"id": "D",
+						"text": "WOHNUNG GESUCHT\n2–3 Zimmer, bis 900 € warm, ruhige Lage.\nNicht mehr als 30 Min. vom Zentrum.\nAngebote an: mieter2024@example.com"
+					},
+					{
+						"id": "E",
+						"text": "BABYSITTER GESUCHT\nFür zwei Kinder (3 und 6 Jahre).\nFreitagnachmittag, 14–18 Uhr.\nErfahrung erwünscht. VB 15 €/Std.\nTel: 089-567890"
+					}
+				],
+				"questions": [
+					{
+						"q": "Claudia sucht jemanden, der ihrem Sohn beim Lernen für das Abitur hilft.",
+						"options": [
+							"A",
+							"B",
+							"C",
+							"D",
+							"E"
+						],
+						"answer": 0
+					},
+					{
+						"q": "Ahmed möchte günstig mit dem Fahrrad durch die Stadt fahren.",
+						"options": [
+							"A",
+							"B",
+							"C",
+							"D",
+							"E"
+						],
+						"answer": 2
+					},
+					{
+						"q": "Petra sucht eine neue Wohnung, die nicht zu teuer ist.",
+						"options": [
+							"A",
+							"B",
+							"C",
+							"D",
+							"E"
+						],
+						"answer": 3
+					},
+					{
+						"q": "Familie Müller braucht freitagsnachmittags jemanden für ihre Kinder.",
+						"options": [
+							"A",
+							"B",
+							"C",
+							"D",
+							"E"
+						],
+						"answer": 4
+					}
+				]
+			}
+		]
+	},
+	"schreiben": {
+		"title": "Schreiben",
+		"icon": "✏️",
+		"description": "Authentic Goethe B1 writing: 2 tasks, 60 minutes, 30 points. Task 1: email/letter. Task 2: opinion text.",
+		"examInfo": "Goethe B1 Schreiben: Task 1 — write an email/letter responding to a given text (80–100 words). Task 2 — write an opinion text on a given topic (80–100 words). Each task /15 points.",
+		"tasks": [
+			{
+				"id": "b1-w1",
+				"title": "Teil 1 — E-Mail schreiben (80–100 Wörter)",
+				"type": "guided-writing",
+				"instruction": "Sie haben diese Nachricht von Ihrer Sprachschule bekommen. Schreiben Sie eine Antwort (80–100 Wörter).",
+				"inputText": "Betreff: Änderung der Kurszeiten\n\nSehr geehrte Kursteilnehmer,\n\nab nächstem Monat ändern sich die Kurszeiten. Der Kurs findet jetzt dienstags und donnerstags von 18:00–20:00 Uhr statt.\n\nBisher war der Kurs montags und mittwochs.\n\nBitte teilen Sie uns mit, ob die neuen Zeiten für Sie passen.\n\nMit freundlichen Grüßen,\nDas Kursteam",
+				"points": [
+					"Formale Anrede (Sehr geehrtes Kursteam / Sehr geehrte Damen und Herren)",
+					"Antwort auf die Zeitänderung — passen die neuen Zeiten oder nicht?",
+					"Begründung angeben",
+					"Vorschlag oder Frage",
+					"Formaler Abschluss"
+				],
+				"checklist": [
+					"✓ Formale Anrede",
+					"✓ Bezug auf die Nachricht",
+					"✓ Klar gesagt ob Zeiten passen oder nicht",
+					"✓ Begründung genannt",
+					"✓ Vorschlag/Frage formuliert",
+					"✓ Formaler Abschluss",
+					"✓ 80–100 Wörter"
+				],
+				"modelAnswer": "Sehr geehrtes Kursteam,\n\nvielen Dank für Ihre Nachricht. Leider passen mir die neuen Kurszeiten nicht, da ich dienstags und donnerstags bis 20:00 Uhr arbeite.\n\nWäre es möglich, den Kurs samstags anzubieten? Ich hätte samstags von 10 bis 14 Uhr Zeit. Falls das nicht möglich ist, würde ich gerne wissen, ob es andere Kursgruppen gibt.\n\nIch freue mich auf Ihre Antwort.\n\nMit freundlichen Grüßen,\n[Name]",
+				"keyPhrases": [
+					"Vielen Dank für Ihre Nachricht.",
+					"Leider passen mir die Zeiten nicht, da…",
+					"Wäre es möglich, …?",
+					"Ich freue mich auf Ihre Antwort.",
+					"Mit freundlichen Grüßen"
+				]
+			},
+			{
+				"id": "b1-w2",
+				"title": "Teil 2 — Meinungstext (80–100 Wörter)",
+				"type": "opinion-writing",
+				"instruction": "Schreiben Sie einen kurzen Meinungstext zu folgendem Thema (80–100 Wörter).",
+				"topic": "Sollen Handys in der Schule verboten werden?",
+				"structure": [
+					"Einleitung: Thema kurz vorstellen (1–2 Sätze)",
+					"Ihre Meinung klar nennen",
+					"Argument 1 mit Beispiel oder Begründung",
+					"Argument 2 oder Gegenargument",
+					"Kurzes Fazit / Schluss"
+				],
+				"checklist": [
+					"✓ Klare Meinung",
+					"✓ Mindestens 2 Argumente",
+					"✓ Logisch aufgebaut",
+					"✓ Konnektoren benutzt (deshalb, außerdem, jedoch...)",
+					"✓ Korrekte Grammatik und Orthografie",
+					"✓ 80–100 Wörter"
+				],
+				"modelAnswer": "Das Thema Handynutzung in der Schule wird viel diskutiert.\n\nMeiner Meinung nach sollten Handys im Unterricht verboten werden. Erstens lenken sie Schüler vom Lernen ab. Viele schauen heimlich auf das Handy, statt dem Unterricht zu folgen. Zweitens führt ständige Erreichbarkeit zu Stress und Konzentrationsproblemen.\n\nNatürlich kann das Handy auch nützlich sein — zum Beispiel für Recherchen. Dafür gibt es aber Schulcomputer.\n\nIch bin deshalb für ein Handyverbot im Unterricht, außerhalb des Unterrichts jedoch nicht.",
+				"usefulConnectors": [
+					"Meiner Meinung nach…",
+					"Erstens… Zweitens…",
+					"Außerdem…",
+					"Jedoch…",
+					"Ich bin deshalb für / gegen…",
+					"Zusammenfassend…"
+				]
+			}
+		]
+	},
+	"sprechen": {
+		"title": "Sprechen",
+		"icon": "🗣️",
+		"description": "Authentic Goethe B1 speaking: 3 parts, ~15 minutes in pairs. Picture description, joint planning, opinion.",
+		"examInfo": "Goethe B1 Sprechen: 3 parts, ~15 min, 30 points. Part 1: describe a picture (alone, ~2 min). Part 2: plan something together (~3 min). Part 3: give and discuss opinions (~3 min).",
+		"tasks": [
+			{
+				"id": "b1-s1",
+				"title": "Teil 1 — Bild beschreiben (~2 Minuten)",
+				"type": "picture-description",
+				"instruction": "Beschreiben Sie das Bild und sagen Sie, was Sie darüber denken. Sprechen Sie alleine ca. 2 Minuten.",
+				"imageDescription": "[Bild: Eine belebte Straße in einer deutschen Stadt. Menschen fahren Fahrrad, fahren mit der Straßenbahn und gehen zu Fuß. Links ist ein Supermarkt, rechts ein Park. Die Sonne scheint.]",
+				"structure": [
+					"Was sehen Sie? (Ort, Personen, Aktivitäten)",
+					"Was passiert im Vordergrund / Hintergrund?",
+					"Wie finden Sie die Situation? (positiv/negativ/interessant)",
+					"Verbindung zu Ihrem eigenen Leben (Kennen Sie solche Orte?)"
+				],
+				"usefulPhrases": [
+					"Auf dem Bild sehe ich eine Stadtstraße.",
+					"Im Vordergrund / Hintergrund sieht man…",
+					"Die Menschen scheinen… zu sein.",
+					"Ich finde es interessant/typisch, dass…",
+					"In meiner Stadt / In meinem Land ist das anders, weil…",
+					"Das Bild erinnert mich an…"
+				],
+				"tip": "Don't just describe — also interpret and give your opinion. Use connecting words: außerdem, jedoch, meiner Meinung nach.",
+				"timer": 120
+			},
+			{
+				"id": "b1-s2",
+				"title": "Teil 2 — Gemeinsam planen (~3 Minuten)",
+				"type": "planning",
+				"instruction": "Planen Sie zusammen mit Ihrem Partner / Ihrer Partnerin eine Abschiedsfeier für Ihren Kollegen Thomas.",
+				"task": "Thomas verlässt nächsten Monat die Firma. Sie möchten ihm eine Abschiedsfeier organisieren.",
+				"points": [
+					"Wann und wo? (Wochentag, Uhrzeit, Ort)",
+					"Wie viele Personen werden eingeladen?",
+					"Was gibt es zu essen und trinken?",
+					"Gibt es Musik oder andere Aktivitäten?",
+					"Wer organisiert was?"
+				],
+				"usefulPhrases": [
+					"Ich schlage vor, dass wir…",
+					"Was hältst du von…?",
+					"Das finde ich gut / nicht so gut, weil…",
+					"Wäre es möglich, …?",
+					"Ich bin damit einverstanden.",
+					"Ich sehe das etwas anders.",
+					"Lass uns … machen.",
+					"Wer kümmert sich um…?"
+				],
+				"tip": "React to your partner's ideas. Don't just monologue — this is a dialogue. Use phrases to agree, disagree and suggest alternatives.",
+				"timer": 180
+			},
+			{
+				"id": "b1-s3",
+				"title": "Teil 3 — Meinung äußern (~3 Minuten)",
+				"type": "opinion",
+				"instruction": "Kommentieren Sie die folgende Aussage und diskutieren Sie mit Ihrem Partner / Ihrer Partnerin.",
+				"statement": "\"Heutzutage ist das Internet wichtiger als Bücher.\"",
+				"structure": [
+					"Einleitung: Thema einführen",
+					"Ihre Position klar nennen (Ich stimme zu / Ich bin dagegen / Ich sehe es differenziert)",
+					"2–3 Argumente mit Begründung",
+					"Auf die Meinung des Partners eingehen",
+					"Kurzes Fazit"
+				],
+				"usefulPhrases": [
+					"Ich bin der Meinung, dass…",
+					"Einerseits…, andererseits…",
+					"Ein wichtiger Vorteil ist…",
+					"Man darf aber nicht vergessen, dass…",
+					"Das stimmt, aber…",
+					"Ich sehe das etwas anders.",
+					"Zusammenfassend kann ich sagen…"
+				],
+				"tip": "Show nuance — acknowledge the other side. At B1 level, examiners want to see you can handle both sides of an argument.",
+				"timer": 180,
+				"selfAssessment": [
+					"Did I give a clear opinion?",
+					"Did I support my opinion with reasons?",
+					"Did I react to my partner's points?",
+					"Did I use B1-level vocabulary and structures?",
+					"Did I speak fluently without too many pauses?"
+				]
+			}
+		]
+	},
+	"updatedAt": {
+		"$date": "2026-05-30T11:06:43.794Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03fa"
+	},
+	"level": "C1",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.728Z"
+	},
+	"hoeren": {
+		"title": "Hören",
+		"icon": "🎧",
+		"description": "Complex extended speech: lectures, academic discussions, implicit meaning and nuanced argumentation.",
+		"examInfo": "Goethe C1 Hören: extended recordings, lectures, complex dialogues. Understand implicit meaning, speaker attitudes, complex argumentation.",
+		"tasks": [
+			{
+				"id": "c1-h1",
+				"title": "Akademischer Vortrag",
+				"type": "hoeren",
+				"dwLink": "https://www.dw.com/de/deutsch-lernen/top-thema/s-8031",
+				"dwLabel": "DW Top-Thema mit Vokabeln — C1/B2",
+				"scenario": "🎧 Sie hören einen Ausschnitt aus einem akademischen Vortrag über Stadtsoziologie. Hören Sie aufmerksam und beantworten Sie die Fragen.",
+				"transcript": "...und wenn wir die Gentrifizierung als stadtsoziologisches Phänomen betrachten, stoßen wir unweigerlich auf das Paradox des urbanen Wandels: Eben jene Kreativschaffenden, die ein Viertel durch ihre Präsenz aufwerten, werden durch die daraus resultierenden Mietpreissteigerungen früher oder später verdrängt. Neil Smith bezeichnet dies als 'rent gap theory'.\n\nWas uns dabei besonders beschäftigen sollte, ist die Frage nach politischen Handlungsspielräumen. Rein marktbasierte Lösungsansätze haben sich als unzureichend erwiesen. Städte wie Wien und Singapur zeigen jedoch, dass staatliche Interventionen — Mietpreisbremsen, sozialer Wohnungsbau — durchaus wirksam sein können, wenn sie frühzeitig und konsequent eingesetzt werden.\n\nDas eigentliche Problem liegt jedoch tiefer: In einer Gesellschaft, in der Wohnraum primär als Investitionsgut betrachtet wird, gerät die Wohnfunktion zunehmend unter Druck. Solange dieser systemische Widerspruch nicht adressiert wird, werden Mietpreisbremsen allenfalls Symptome lindern, nicht aber die Ursachen bekämpfen.\n\nDie Frage ist also nicht ob, sondern wie wir intervenieren — und mit welchem gesellschaftlichen Konsens.",
+				"questions": [
+					{
+						"q": "Welches Paradox des urbanen Wandels beschreibt der Vortragende?",
+						"options": [
+							"Städte wachsen zu schnell",
+							"Kreative werten Viertel auf und werden dann selbst verdrängt",
+							"Mieten sinken durch Gentrifizierung",
+							"Staat verhindert Stadtentwicklung"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Welche Theorie wird erwähnt?",
+						"options": [
+							"Weber's Sozialtheorie",
+							"Smith's rent gap theory",
+							"Marx' Kapitaltheorie",
+							"Habermas' Diskurstheorie"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Welche Städte werden als positive Beispiele genannt?",
+						"options": [
+							"Berlin und Hamburg",
+							"London und Paris",
+							"Wien und Singapur",
+							"Amsterdam und Zürich"
+						],
+						"answer": 2
+					},
+					{
+						"q": "Was ist laut dem Vortragenden das tiefere Problem?",
+						"options": [
+							"Zu wenig Bauland",
+							"Wohnraum wird als Investitionsgut betrachtet",
+							"Schlechte Stadtplanung",
+							"Zu wenig staatliche Kontrolle"
+						],
+						"answer": 1
+					}
+				]
+			}
+		]
+	},
+	"lesen": {
+		"title": "Lesen",
+		"icon": "📖",
+		"description": "Understand complex texts with implicit meaning, irony, sophisticated argumentation and nuanced language.",
+		"examInfo": "Goethe C1 Lesen: literary, journalistic and academic texts. Questions test implicit understanding, author's tone and argumentation style.",
+		"tasks": [
+			{
+				"id": "c1-r1",
+				"title": "Feuilleton-Text — implizites Verstehen",
+				"instruction": "Lesen Sie den Text und beantworten Sie die Fragen — auch zu Ton und impliziten Aussagen.",
+				"text": "DIE TYRANNEI DER EFFIZIENZ\n\nMan muss kein Kulturpessimist sein, um festzustellen, dass die Optimierungslogik unserer Zeit zunehmend in Lebensbereiche vordringt, die ihr eigentlich verschlossen sein sollten. Wenn selbst Freundschaften anhand ihrer 'Nützlichkeit' bewertet werden und Muße als 'unproduktive Zeit' gilt, dann offenbart das eine tiefe Verwirrung darüber, was ein gutes Leben ausmacht.\n\nDie Ironie ist kaum zu übersehen: Wir sind produktiver als je zuvor — und unzufriedener. Burnout-Raten steigen, während die tatsächliche Freizeit sinkt. Man könnte einwenden, das sei ein individuelles Versagen. Doch es wäre naiv, strukturelle Probleme durch individuelle Lösungen — mehr Achtsamkeit, besseres Zeitmanagement — beheben zu wollen.\n\nWas fehlt, ist eine öffentliche Debatte über den Zweck von Arbeit und Zeit. Nicht als nostalgische Rückbesinnung auf eine bessere Vergangenheit, die es so nie gab, sondern als nüchterne Analyse dessen, was wir optimieren wollen — und was eben nicht.",
+				"questions": [
+					{
+						"q": "Was meint der Autor mit 'Tyrannei der Effizienz'?",
+						"options": [
+							"Diktatur von Chefs",
+							"Optimierungslogik dringt in alle Lebensbereiche ein",
+							"Technik macht Menschen faul",
+							"Wirtschaft wächst zu schnell"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Welche Ironie stellt der Autor fest?",
+						"options": [
+							"Wir arbeiten weniger, verdienen aber mehr",
+							"Wir sind produktiver als je zuvor, aber unzufriedener",
+							"Technik spart Zeit, erzeugt aber mehr Arbeit",
+							"Freizeit ist teurer geworden"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Was lehnt der Autor als Lösung ab?",
+						"options": [
+							"Staatliche Regelung",
+							"Individuelle Lösungen wie Achtsamkeit",
+							"Weniger Technologie",
+							"Mehr Urlaub"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Wie lässt sich der Ton des Textes am besten beschreiben?",
+						"options": [
+							"Nostalgisch und sentimental",
+							"Aggressiv und polemisch",
+							"Kritisch aber sachlich",
+							"Optimistisch und ermutigend"
+						],
+						"answer": 2
+					}
+				]
+			}
+		]
+	},
+	"schreiben": {
+		"title": "Schreiben",
+		"icon": "✏️",
+		"description": "Write sophisticated essays with nuanced argumentation, nominalstil and advanced connectors. 300–350 words.",
+		"examInfo": "Goethe C1 Schreiben: academic and formal register. Expected: complex sentence structures, nominalstil, sophisticated connectors, clear argumentation.",
+		"tasks": [
+			{
+				"id": "c1-w1",
+				"title": "Akademischer Essay (300–350 Wörter)",
+				"type": "essay",
+				"instruction": "Schreiben Sie einen wissenschaftlich argumentierenden Essay zu folgendem Thema (300–350 Wörter).",
+				"topic": "Inwieweit verändert künstliche Intelligenz die Arbeitswelt, und welche gesellschaftlichen Konsequenzen sind zu erwarten?",
+				"structure": [
+					"These aufstellen — Ihre Hauptaussage klar formulieren",
+					"Differenzierte Analyse — Chancen UND Risiken",
+					"Gegenargumente einbeziehen und entkräften",
+					"Eigene Position begründen mit Belegen/Beispielen",
+					"Ausblick — Was folgt daraus für Gesellschaft/Politik?"
+				],
+				"checklist": [
+					"✓ Klare These in der Einleitung",
+					"✓ Differenzierte Analyse (nicht einseitig)",
+					"✓ Gegenargumente aufgegriffen",
+					"✓ Nominalstil an mindestens 3 Stellen",
+					"✓ C1-Konnektoren (wenngleich, infolgedessen, nichtsdestotrotz...)",
+					"✓ Academischer Ton durchgehend",
+					"✓ Schluss mit Implikationen/Ausblick",
+					"✓ 300–350 Wörter"
+				],
+				"keyLanguage": [
+					"Es lässt sich argumentieren, dass…",
+					"Differenziert betrachtet…",
+					"Nichtsdestotrotz…",
+					"Im Hinblick auf… zeigt sich, dass…",
+					"Es bleibt abzuwarten, ob…",
+					"Zusammenfassend lässt sich festhalten…",
+					"Die Einführung von… führt zu…",
+					"Infolge dieser Entwicklung…"
+				]
+			}
+		]
+	},
+	"sprechen": {
+		"title": "Sprechen",
+		"icon": "🗣️",
+		"description": "Discuss complex abstract topics fluently and precisely, with sophisticated language and nuanced argumentation.",
+		"examInfo": "Goethe C1 Sprechen: complex topics, abstract discussion, academic vocabulary expected. Show ability to handle contradictions and nuance.",
+		"tasks": [
+			{
+				"id": "c1-s1",
+				"title": "Komplexes Thema diskutieren (3–5 Minuten)",
+				"type": "discussion",
+				"instruction": "Diskutieren Sie die folgende Frage ausführlich. Sprechen Sie 3–5 Minuten.",
+				"statement": "\"Ist die Demokratie in ihrer jetzigen Form noch in der Lage, die Herausforderungen des 21. Jahrhunderts zu bewältigen?\"",
+				"structure": [
+					"Thema einführen und eingrenzen (Was genau wird gefragt?)",
+					"Stärken der Demokratie — warum sie trotzdem wichtig ist",
+					"Kritische Bestandsaufnahme — wo versagt sie?",
+					"Reformvorschläge oder alternative Perspektiven",
+					"Differenziertes Fazit — keine einfachen Antworten"
+				],
+				"usefulPhrases": [
+					"Diese Frage berührt den Kern des politischen Denkens unserer Zeit.",
+					"Man muss dabei differenzieren zwischen…",
+					"Historisch betrachtet hat die Demokratie…",
+					"Es wäre zu kurz gegriffen zu sagen…",
+					"Eine differenzierte Betrachtung zeigt, dass…",
+					"Inwieweit… bleibt offen, aber…",
+					"Nichtsdestotrotz lässt sich argumentieren, dass…"
+				],
+				"tip": "At C1, avoid simplistic answers. Show you can hold complexity — acknowledge contradictions. Use Konjunktiv I for reporting others' views: 'Kritiker sagen, die Demokratie sei zu langsam.'",
+				"timer": 300,
+				"selfAssessment": [
+					"Did I introduce and structure the topic clearly?",
+					"Did I show nuance — not just one side?",
+					"Did I use C1-level vocabulary and structures?",
+					"Did I use Konjunktiv I for reported views?",
+					"Did I speak fluently for 3–5 minutes without long pauses?",
+					"Was my argumentation logical and well-connected?"
+				]
+			}
+		]
+	},
+	"updatedAt": {
+		"$date": "2026-05-30T11:06:43.882Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03f6"
+	},
+	"level": "A1",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.551Z"
+	},
+	"hoeren": {
+		"title": "Hören",
+		"icon": "🎧",
+		"description": "Listen to short, simple conversations and answer basic comprehension questions. Goethe A1 Hören: ~20 minutes, simple everyday dialogues.",
+		"examInfo": "Goethe A1 Hören: 4 tasks, ~20 min. Listen to short recordings of everyday situations and answer true/false or multiple choice questions.",
+		"tasks": [
+			{
+				"id": "a1-h1",
+				"title": "Teil 1 — Im Café",
+				"type": "hoeren",
+				"dwLink": "https://www.dw.com/de/deutsch-lernen/nicos-weg/s-50497",
+				"dwLabel": "DW Nicos Weg — A1 (Episode: Im Café)",
+				"scenario": "🎧 Listen to the conversation at a café. Use the DW link above to hear the audio, then answer the questions below.",
+				"transcript": "Kellner: Guten Tag! Was möchten Sie?\nKundin: Guten Tag. Ich möchte einen Kaffee und ein Stück Kuchen, bitte.\nKellner: Möchten Sie Milch und Zucker zum Kaffee?\nKundin: Milch, ja — aber keinen Zucker, danke.\nKellner: Und für Sie?\nGast: Ich nehme einen Orangensaft und ein belegtes Brötchen.\nKellner: Kommt sofort. Das macht zusammen neun Euro fünfzig.\nKundin: Kann ich mit Karte zahlen?\nKellner: Ja, natürlich.",
+				"questions": [
+					{
+						"q": "Die Kundin möchte einen Kaffee.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Sie möchte Milch und Zucker.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Der Gast bestellt ein belegtes Brötchen.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Es kostet zusammen acht Euro.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Man kann mit Karte zahlen.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					}
+				]
+			},
+			{
+				"id": "a1-h2",
+				"title": "Teil 2 — Am Telefon",
+				"type": "hoeren",
+				"dwLink": "https://www.dw.com/de/deutsch-lernen/nicos-weg/s-50497",
+				"dwLabel": "DW Nicos Weg — A1 (Episode: Am Telefon)",
+				"scenario": "🎧 Listen to a phone conversation about making a doctor's appointment.",
+				"transcript": "Rezeption: Arztpraxis Dr. Schmidt, guten Morgen!\nPatientin: Guten Morgen. Mein Name ist Becker, Maria Becker. Ich möchte einen Termin machen.\nRezeption: Wann haben Sie Zeit?\nPatientin: Am Dienstag, wenn möglich.\nRezeption: Dienstag um vierzehn Uhr — geht das?\nPatientin: Ja, das ist gut.\nRezeption: Wie ist Ihr Vorname?\nPatientin: Maria.\nRezeption: Gut, Frau Becker. Bis Dienstag!\nPatientin: Danke. Auf Wiederhören!",
+				"questions": [
+					{
+						"q": "Die Frau heißt Maria Becker.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Sie möchte einen Termin beim Zahnarzt.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Der Termin ist am Mittwoch.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Der Termin ist um 14 Uhr.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					}
+				]
+			},
+			{
+				"id": "a1-h3",
+				"title": "Teil 3 — Am Bahnhof",
+				"type": "hoeren",
+				"dwLink": "https://www.dw.com/de/deutsch-lernen/nicos-weg/s-50497",
+				"dwLabel": "DW Nicos Weg — A1 (Transport)",
+				"scenario": "🎧 Listen to station announcements and choose the correct answer.",
+				"transcript": "Ansage 1: Achtung auf Gleis 3! Der ICE nach München fährt um 14:32 Uhr ab. Bitte einsteigen!\n\nAnsage 2: Information für Reisende: Der RE 45 nach Hamburg hat heute zwanzig Minuten Verspätung. Neue Ankunftszeit: 15:15 Uhr.\n\nAnsage 3: Der Zug nach Frankfurt auf Gleis 7 fährt in fünf Minuten ab. Bitte alle einsteigen und Türen freihalten.",
+				"questions": [
+					{
+						"q": "Der ICE nach München fährt auf Gleis 3 ab.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Der RE 45 hat zehn Minuten Verspätung.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Der Zug nach Frankfurt fährt auf Gleis 7.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Der Frankfurter Zug fährt sofort ab.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "falsch"
+					}
+				]
+			}
+		]
+	},
+	"lesen": {
+		"title": "Lesen",
+		"icon": "📖",
+		"description": "Read short texts — signs, notices, adverts, short messages — and answer comprehension questions. Goethe A1 Lesen: ~25 minutes.",
+		"examInfo": "Goethe A1 Lesen: 3–4 tasks. Read short everyday texts and decide if statements are richtig or falsch, or choose the correct answer.",
+		"tasks": [
+			{
+				"id": "a1-r1",
+				"title": "Teil 1 — Anzeigen lesen",
+				"instruction": "Lesen Sie die Anzeigen. Sind die Aussagen richtig oder falsch?",
+				"texts": [
+					{
+						"id": "A",
+						"text": "REWE SUPERMARKT\nÖffnungszeiten:\nMontag–Samstag: 7:00–22:00 Uhr\nSonntag: GESCHLOSSEN\n\nSonderangebot diese Woche:\nÄpfel 1 kg = 0,99 €\nMilch 1 L = 0,79 €"
+					},
+					{
+						"id": "B",
+						"text": "DEUTSCHKURS — VOLKSHOCHSCHULE\nNiveau: A1 für Anfänger\nBeginn: 5. September\nKurszeiten: Dienstag + Donnerstag, 18–20 Uhr\nKosten: 120 € pro Monat\nAnmeldung: info@example.com"
+					},
+					{
+						"id": "C",
+						"text": "ZU VERMIETEN\n2-Zimmer-Wohnung, 55 m²\nRuhige Lage, 3. Etage\nMonatliche Miete: 750 € + Nebenkosten\nFrei ab sofort\nKontakt: Tel. 030-456789"
+					}
+				],
+				"questions": [
+					{
+						"text_id": "A",
+						"q": "Der Supermarkt ist sonntags geöffnet.",
+						"answer": false,
+						"options": [
+							"richtig",
+							"falsch"
+						]
+					},
+					{
+						"text_id": "A",
+						"q": "Ein Kilo Äpfel kostet weniger als einen Euro.",
+						"answer": true,
+						"options": [
+							"richtig",
+							"falsch"
+						]
+					},
+					{
+						"text_id": "B",
+						"q": "Der Kurs findet dreimal pro Woche statt.",
+						"answer": false,
+						"options": [
+							"richtig",
+							"falsch"
+						]
+					},
+					{
+						"text_id": "B",
+						"q": "Man kann sich per E-Mail anmelden.",
+						"answer": true,
+						"options": [
+							"richtig",
+							"falsch"
+						]
+					},
+					{
+						"text_id": "C",
+						"q": "Die Wohnung hat zwei Zimmer.",
+						"answer": true,
+						"options": [
+							"richtig",
+							"falsch"
+						]
+					},
+					{
+						"text_id": "C",
+						"q": "Die Wohnung ist erst in drei Monaten frei.",
+						"answer": false,
+						"options": [
+							"richtig",
+							"falsch"
+						]
+					}
+				]
+			},
+			{
+				"id": "a1-r2",
+				"title": "Teil 2 — Eine E-Mail lesen",
+				"instruction": "Lesen Sie die E-Mail und beantworten Sie die Fragen.",
+				"text": "Von: anna.schulz@example.com\nAn: petra.weber@example.com\nBetreff: Einladung zur Party!\n\nLiebe Petra!\n\nIch mache am Samstag eine kleine Party bei mir zu Hause.\nDie Party beginnt um 19 Uhr.\nMeine Adresse: Rosenstraße 7, 2. Etage, Berlin.\n\nBitte bring etwas zu trinken mit — ich mache Essen.\nKannst du kommen? Bitte schreib mir bis Freitag!\n\nLiebe Grüße,\nAnna",
+				"questions": [
+					{
+						"q": "Wann ist die Party?",
+						"options": [
+							"Freitag",
+							"Samstag",
+							"Sonntag",
+							"Montag"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Um wie viel Uhr beginnt die Party?",
+						"options": [
+							"17:00",
+							"18:00",
+							"19:00",
+							"20:00"
+						],
+						"answer": 2
+					},
+					{
+						"q": "Was soll Petra mitbringen?",
+						"options": [
+							"Essen",
+							"Etwas zu trinken",
+							"Musik",
+							"Blumen"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Bis wann soll Petra antworten?",
+						"options": [
+							"Mittwoch",
+							"Donnerstag",
+							"Freitag",
+							"Samstag"
+						],
+						"answer": 2
+					}
+				]
+			}
+		]
+	},
+	"schreiben": {
+		"title": "Schreiben",
+		"icon": "✏️",
+		"description": "Write short messages, fill in forms, and write simple sentences. Goethe A1 Schreiben: ~20 minutes.",
+		"examInfo": "Goethe A1 Schreiben: 2 tasks. Task 1: fill in a form. Task 2: write a short message (about 30 words) responding to a given situation.",
+		"tasks": [
+			{
+				"id": "a1-w1",
+				"title": "Teil 1 — Formular ausfüllen",
+				"type": "form",
+				"instruction": "Füllen Sie das Anmeldeformular für einen Deutschkurs aus. Benutzen Sie diese Informationen:",
+				"inputText": "Name: Julia Becker | Geburtsdatum: 15.03.1995 | Geburtsort: Hamburg | Adresse: Hauptstraße 12, 10115 Berlin | Telefon: 030-456789 | E-Mail: julia.becker@example.com | Muttersprache: Englisch",
+				"fields": [
+					{
+						"label": "Vorname",
+						"answer": "Julia"
+					},
+					{
+						"label": "Familienname",
+						"answer": "Becker"
+					},
+					{
+						"label": "Geburtsdatum",
+						"answer": "15.03.1995"
+					},
+					{
+						"label": "Geburtsort",
+						"answer": "Hamburg"
+					},
+					{
+						"label": "Straße und Hausnummer",
+						"answer": "Hauptstraße 12"
+					},
+					{
+						"label": "Postleitzahl und Wohnort",
+						"answer": "10115 Berlin"
+					},
+					{
+						"label": "Telefon",
+						"answer": "030-456789"
+					},
+					{
+						"label": "E-Mail",
+						"answer": "julia.becker@example.com"
+					}
+				],
+				"points": [
+					"Fill in all fields correctly",
+					"Use the given information exactly",
+					"Write clearly"
+				],
+				"modelAnswer": "Julia | Becker | 15.03.1995 | Hamburg | Hauptstraße 12 | 10115 Berlin | 030-456789 | julia.becker@example.com"
+			},
+			{
+				"id": "a1-w2",
+				"title": "Teil 2 — Kurze Nachricht",
+				"type": "guided-writing",
+				"instruction": "Sie können heute nicht zum Deutschkurs kommen. Schreiben Sie eine kurze Nachricht an Ihre Lehrerin Frau Müller. Schreiben Sie etwa 30 Wörter.",
+				"points": [
+					"Greeting (Anrede)",
+					"Say you cannot come today",
+					"Give a short reason",
+					"Short closing"
+				],
+				"checklist": [
+					"✓ Greeting used (Liebe Frau Müller / Hallo...)",
+					"✓ Says: cannot come today",
+					"✓ Gives a reason (ill / appointment / etc.)",
+					"✓ Appropriate closing",
+					"✓ Approx. 30 words"
+				],
+				"modelAnswer": "Liebe Frau Müller,\n\nich kann heute leider nicht zum Kurs kommen. Ich bin krank und habe Fieber. Morgen komme ich wieder.\n\nMit freundlichen Grüßen,\n[Ihr Name]",
+				"keyPhrases": [
+					"Ich kann leider nicht kommen.",
+					"Ich bin krank.",
+					"Ich habe einen Arzttermin.",
+					"Mit freundlichen Grüßen",
+					"Liebe Grüße"
+				]
+			}
+		]
+	},
+	"sprechen": {
+		"title": "Sprechen",
+		"icon": "🗣️",
+		"description": "Introduce yourself and answer simple questions. Goethe A1 Sprechen: ~15 minutes in pairs.",
+		"examInfo": "Goethe A1 Sprechen: 3 parts. Part 1: introduce yourself. Part 2: ask and answer questions about everyday topics. Part 3: ask for and give information using picture cards.",
+		"tasks": [
+			{
+				"id": "a1-s1",
+				"title": "Teil 1 — Sich vorstellen",
+				"type": "monologue",
+				"instruction": "Stellen Sie sich vor. Sprechen Sie ca. 1–2 Minuten über die folgenden Punkte.",
+				"prompts": [
+					"Ihr Name",
+					"Ihr Alter",
+					"Ihr Heimatland / Ihre Stadt",
+					"Ihre Muttersprache",
+					"Ihr Beruf oder Ihr Studium",
+					"Ihre Hobbys",
+					"Warum Sie Deutsch lernen"
+				],
+				"usefulPhrases": [
+					"Ich heiße … / Mein Name ist …",
+					"Ich bin … Jahre alt.",
+					"Ich komme aus … / Ich bin aus …",
+					"Ich wohne in …",
+					"Ich bin … von Beruf / Ich studiere …",
+					"Mein Hobby ist … / Ich mache gern …",
+					"Ich lerne Deutsch, weil …"
+				],
+				"tip": "Speak slowly and clearly. Complete sentences matter more than perfect grammar. If you make a mistake — continue!",
+				"selfAssessment": [
+					"Did I cover all the points?",
+					"Did I speak in complete sentences?",
+					"Was my pronunciation clear?",
+					"Did I speak for 1–2 minutes?"
+				],
+				"timer": 120
+			},
+			{
+				"id": "a1-s2",
+				"title": "Teil 2 — Fragen und Antworten",
+				"type": "qa",
+				"instruction": "Fragen Sie Ihren Partner / Ihre Partnerin und antworten Sie auf Fragen. Benutzen Sie die Stichwörter.",
+				"prompts": [
+					"Wohnen: Wo wohnen Sie? In einem Haus oder einer Wohnung?",
+					"Familie: Haben Sie Geschwister?",
+					"Freizeit: Was machen Sie in der Freizeit?",
+					"Essen: Was essen Sie gern?",
+					"Sprachen: Welche Sprachen sprechen Sie?"
+				],
+				"usefulPhrases": [
+					"Ich wohne in einer Wohnung / in einem Haus.",
+					"Ich habe … Geschwister / keine Geschwister.",
+					"In meiner Freizeit …",
+					"Ich esse gern …",
+					"Ich spreche …"
+				],
+				"tip": "Take turns asking and answering. Use 'Und Sie? / Und du?' to ask back.",
+				"timer": 180
+			},
+			{
+				"id": "a1-s3",
+				"title": "Teil 3 — Informationen erfragen",
+				"type": "information-gap",
+				"instruction": "Schauen Sie auf die Informationskarte. Fragen Sie nach den fehlenden Informationen und geben Sie Informationen.",
+				"imageDescription": "[Karte A: Sprachkurs in München\nPreis: ??? Euro\nStart: 3. Oktober\nZeit: Montag–Freitag, ???–12 Uhr\nKontakt: info@sprachschule-münchen.de]\n\n[Karte B: Sprachkurs in München\nPreis: 250 Euro\nStart: ??? Oktober\nZeit: Montag–Freitag, 9–??? Uhr\nKontakt: ???]",
+				"usefulPhrases": [
+					"Wie viel kostet der Kurs?",
+					"Wann beginnt der Kurs?",
+					"Wie sind die Kurszeiten?",
+					"Wie ist die E-Mail-Adresse?",
+					"Der Kurs kostet …",
+					"Der Kurs beginnt am …"
+				],
+				"tip": "Ask about information marked with ??? on your card. Answer questions about information you have.",
+				"timer": 180
+			}
+		]
+	},
+	"updatedAt": {
+		"$date": "2026-05-30T11:06:43.708Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03f8"
+	},
+	"level": "A2",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.653Z"
+	},
+	"hoeren": {
+		"title": "Hören",
+		"icon": "🎧",
+		"description": "Listen to short conversations about everyday topics and answer questions. Goethe A2 Hören: ~20 minutes.",
+		"examInfo": "Goethe A2 Hören: 4 tasks. Everyday conversations, announcements, short radio segments. Richtig/falsch and multiple choice.",
+		"tasks": [
+			{
+				"id": "a2-h1",
+				"title": "Teil 1 — Im Supermarkt",
+				"type": "hoeren",
+				"dwLink": "https://www.dw.com/de/deutsch-lernen/nicos-weg/a2/s-53399",
+				"dwLabel": "DW Nicos Weg A2 — Einkaufen",
+				"scenario": "🎧 Listen to a conversation at the supermarket checkout. Listen to the DW episode above, then answer the questions.",
+				"transcript": "Kassiererin: Guten Tag. Haben Sie unsere Kundenkarte?\nKundin: Nein, leider nicht. Kann ich eine bekommen?\nKassiererin: Ja, gerne! Füllen Sie bitte dieses Formular aus. Sie bekommen dann fünf Prozent Rabatt auf alle Einkäufe.\nKundin: Das klingt gut! Und wie lange ist die Karte gültig?\nKassiererin: Zwei Jahre. Dann schicken wir Ihnen automatisch eine neue.\nKundin: Gut, das mache ich. Kann ich heute noch mit Karte zahlen?\nKassiererin: Natürlich. Das macht dreiundzwanzig Euro vierzig.\nKundin: Bitte sehr.\nKassiererin: Vielen Dank und auf Wiedersehen!",
+				"questions": [
+					{
+						"q": "Die Kundin hat eine Kundenkarte.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Man bekommt fünf Prozent Rabatt mit der Kundenkarte.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Die Karte ist drei Jahre gültig.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Die Kundin zahlt mit Karte.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Die Kundin bezahlt mehr als zwanzig Euro.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					}
+				]
+			},
+			{
+				"id": "a2-h2",
+				"title": "Teil 2 — Radiodurchsage",
+				"type": "hoeren",
+				"dwLink": "https://www.dw.com/de/langsam-gesprochene-nachrichten/s-7610",
+				"dwLabel": "DW Langsam gesprochene Nachrichten — A2/B1",
+				"scenario": "🎧 Listen to a short radio announcement about a local event. Use the DW link for slow spoken news, then answer the questions below.",
+				"transcript": "Moderator: Und jetzt unsere Veranstaltungshinweise für das Wochenende in Berlin.\n\nAm Samstag findet im Stadtpark das große Sommerfest statt. Beginn ist um 14 Uhr, Ende gegen 22 Uhr. Der Eintritt ist frei. Es gibt Musik, Essen und ein Programm für Kinder.\n\nAm Sonntag ist der Flohmarkt am Mauerpark. Von 9 bis 17 Uhr können Sie dort alte Bücher, Kleidung und viele andere Dinge kaufen und verkaufen.\n\nBei schlechtem Wetter finden beide Veranstaltungen nicht statt.",
+				"questions": [
+					{
+						"q": "Das Sommerfest ist am Samstag.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Der Eintritt zum Sommerfest kostet fünf Euro.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Es gibt ein Programm für Kinder.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					},
+					{
+						"q": "Der Flohmarkt ist am Samstag.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "falsch"
+					},
+					{
+						"q": "Bei schlechtem Wetter finden die Veranstaltungen nicht statt.",
+						"options": [
+							"richtig",
+							"falsch"
+						],
+						"answer": "richtig"
+					}
+				]
+			}
+		]
+	},
+	"lesen": {
+		"title": "Lesen",
+		"icon": "📖",
+		"description": "Read notices, short articles and correspondence. Choose the correct answers.",
+		"examInfo": "Goethe A2 Lesen: 4 tasks. Everyday texts — notices, emails, short articles. Richtig/falsch and multiple choice.",
+		"tasks": [
+			{
+				"id": "a2-r1",
+				"title": "Teil 1 — Neue Öffnungszeiten",
+				"instruction": "Lesen Sie den Text. Sind die Aussagen richtig oder falsch?",
+				"text": "STADTBIBLIOTHEK HAMBURG — NEUE ÖFFNUNGSZEITEN AB 1. OKTOBER\n\nMontag bis Freitag: 10:00–20:00 Uhr\nSamstag: 10:00–18:00 Uhr  \nSonntag: GESCHLOSSEN\n\nNEU: Online-Ausleihe rund um die Uhr!\nEbooks und Hörbücher jetzt kostenlos herunterladen.\nVoraussetzung: gültiger Bibliotheksausweis\n\nFragen? Tel. 040-12345 oder www.buecherei-hamburg.de",
+				"questions": [
+					{
+						"q": "Die Bibliothek ist montags bis freitags bis 20 Uhr geöffnet.",
+						"answer": true,
+						"options": [
+							"richtig",
+							"falsch"
+						]
+					},
+					{
+						"q": "Am Sonntag ist die Bibliothek von 10 bis 14 Uhr geöffnet.",
+						"answer": false,
+						"options": [
+							"richtig",
+							"falsch"
+						]
+					},
+					{
+						"q": "Man kann Ebooks kostenlos herunterladen.",
+						"answer": true,
+						"options": [
+							"richtig",
+							"falsch"
+						]
+					},
+					{
+						"q": "Für die Online-Ausleihe braucht man keinen Ausweis.",
+						"answer": false,
+						"options": [
+							"richtig",
+							"falsch"
+						]
+					}
+				]
+			},
+			{
+				"id": "a2-r2",
+				"title": "Teil 2 — E-Mail vom Vermieter",
+				"instruction": "Lesen Sie die E-Mail und wählen Sie die richtige Antwort.",
+				"text": "Von: h.bauer@example.com\nAn: mieter@example.com\nBetreff: Renovierung im November\n\nSehr geehrte Mieter,\n\nwir möchten Sie informieren, dass im November das Treppenhaus renoviert wird. Die Arbeiten beginnen am 3. November und dauern voraussichtlich zwei Wochen.\n\nWährend der Renovierung ist der Eingang durch den Hintereingang erreichbar. Bitte benutzen Sie in dieser Zeit nicht den Haupteingang.\n\nWir bitten um Ihr Verständnis und entschuldigen uns für die Unannehmlichkeiten.\n\nMit freundlichen Grüßen,\nH. Bauer, Hausverwaltung",
+				"questions": [
+					{
+						"q": "Was wird im November renoviert?",
+						"options": [
+							"Die Wohnungen",
+							"Das Treppenhaus",
+							"Der Keller",
+							"Die Küchen"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Wie lange dauern die Arbeiten?",
+						"options": [
+							"Eine Woche",
+							"Zwei Wochen",
+							"Drei Wochen",
+							"Einen Monat"
+						],
+						"answer": 1
+					},
+					{
+						"q": "Welchen Eingang sollen die Mieter benutzen?",
+						"options": [
+							"Den Haupteingang",
+							"Den Hintereingang",
+							"Den Seiteneingang",
+							"Den Notausgang"
+						],
+						"answer": 1
+					}
+				]
+			}
+		]
+	},
+	"schreiben": {
+		"title": "Schreiben",
+		"icon": "✏️",
+		"description": "Write a short message or email about an everyday situation. About 30–50 words.",
+		"examInfo": "Goethe A2 Schreiben: 2 tasks. Task 1: short message reacting to a situation. Task 2: fill in a form or write a short note. Max. 60 words each.",
+		"tasks": [
+			{
+				"id": "a2-w1",
+				"title": "Teil 1 — E-Mail an den Vermieter",
+				"type": "guided-writing",
+				"instruction": "Schreiben Sie eine E-Mail an Ihren Vermieter Herrn Bauer. Schreiben Sie 30–50 Wörter.",
+				"inputText": "Die Heizung in Ihrer Wohnung funktioniert seit drei Tagen nicht. Es ist sehr kalt. Sie möchten, dass Herr Bauer einen Handwerker schickt.",
+				"points": [
+					"Formale Anrede (Sehr geehrter Herr Bauer)",
+					"Beschreiben Sie das Problem (Heizung funktioniert nicht)",
+					"Seit wann? (seit drei Tagen)",
+					"Bitten Sie um Hilfe (Können Sie...?)",
+					"Ihre Verfügbarkeit nennen (Ich bin ... zu Hause)",
+					"Formaler Abschluss (Mit freundlichen Grüßen)"
+				],
+				"checklist": [
+					"✓ Formale Anrede",
+					"✓ Problem klar beschrieben",
+					"✓ Zeitangabe (seit drei Tagen)",
+					"✓ Bitte um Handwerker",
+					"✓ Verfügbarkeit genannt",
+					"✓ Formaler Abschluss",
+					"✓ 30–50 Wörter"
+				],
+				"modelAnswer": "Sehr geehrter Herr Bauer,\n\nich schreibe Ihnen, weil die Heizung in meiner Wohnung seit drei Tagen nicht funktioniert. Es ist sehr kalt.\n\nKönnten Sie bitte einen Handwerker schicken? Ich bin werktags ab 17 Uhr zu Hause.\n\nMit freundlichen Grüßen,\n[Ihr Name]",
+				"keyPhrases": [
+					"Ich schreibe Ihnen, weil…",
+					"seit drei Tagen",
+					"Könnten Sie bitte…?",
+					"Mit freundlichen Grüßen"
+				]
+			},
+			{
+				"id": "a2-w2",
+				"title": "Teil 2 — Absage schreiben",
+				"type": "guided-writing",
+				"instruction": "Sie haben diese SMS von Ihrer Freundin bekommen: 'Hallo! Kommst du morgen zum Geburtstagsfest? Beginn 18 Uhr, bei mir zu Hause!' Sie können leider nicht kommen. Schreiben Sie eine Antwort (30–40 Wörter).",
+				"points": [
+					"Auf die Einladung antworten",
+					"Sagen Sie, dass Sie nicht kommen können",
+					"Geben Sie einen Grund an",
+					"Wünschen Sie alles Gute zum Geburtstag"
+				],
+				"checklist": [
+					"✓ Reagiert auf die Einladung",
+					"✓ Absage klar ausgedrückt",
+					"✓ Grund genannt",
+					"✓ Geburtstagswunsch",
+					"✓ 30–40 Wörter"
+				],
+				"modelAnswer": "Hallo!\n\nLeider kann ich morgen nicht kommen — ich muss arbeiten. Das tut mir wirklich leid!\n\nHerzlichen Glückwunsch zum Geburtstag! Ich hoffe, du feierst toll.\n\nLiebe Grüße, [Name]",
+				"keyPhrases": [
+					"Leider kann ich nicht kommen.",
+					"Das tut mir leid.",
+					"Herzlichen Glückwunsch!",
+					"Ich hoffe, ..."
+				]
+			}
+		]
+	},
+	"sprechen": {
+		"title": "Sprechen",
+		"icon": "🗣️",
+		"description": "Describe pictures, plan something together and give your opinion. Goethe A2 Sprechen: ~15 minutes in pairs.",
+		"examInfo": "Goethe A2 Sprechen: 3 parts. Part 1: describe a picture. Part 2: plan something with your partner. Part 3: express an opinion on a topic.",
+		"tasks": [
+			{
+				"id": "a2-s1",
+				"title": "Teil 1 — Bild beschreiben",
+				"type": "picture-description",
+				"instruction": "Beschreiben Sie das Bild. Was sehen Sie? Was passiert? Sprechen Sie ca. 1 Minute.",
+				"imageDescription": "[Bild: Eine Familie sitzt am Esstisch. Es gibt viele Gerichte auf dem Tisch. Die Familie lacht und redet miteinander. Im Hintergrund ist eine Küche zu sehen.]",
+				"structure": [
+					"Was sehen Sie? (Personen, Ort, Aktivität)",
+					"Was machen die Personen?",
+					"Wie finden Sie das Bild? (positiv/interessant/typisch...)"
+				],
+				"usefulPhrases": [
+					"Auf dem Bild sehe ich…",
+					"Es gibt … Personen.",
+					"Sie sitzen / essen / sprechen…",
+					"Im Vordergrund / Hintergrund ist…",
+					"Ich denke, das ist eine Familienfeier.",
+					"Das Bild zeigt…"
+				],
+				"tip": "Describe what you SEE, then say what you THINK is happening, then give your OPINION.",
+				"timer": 60
+			},
+			{
+				"id": "a2-s2",
+				"title": "Teil 2 — Etwas planen",
+				"type": "planning",
+				"instruction": "Sie und Ihr Partner / Ihre Partnerin möchten zusammen ein Geburtstagsgeschenk für einen Freund kaufen. Sprechen Sie zusammen und einigen Sie sich.",
+				"task": "Planen Sie: Was kaufen Sie? Wie viel Geld geben Sie aus? Wo kaufen Sie das Geschenk?",
+				"points": [
+					"Was schenken wir? (Buch, Konzerttickets, Restaurantgutschein...)",
+					"Wie viel geben wir aus? (Budget)",
+					"Wo kaufen wir es? (Online, Geschäft, Markt)",
+					"Wer kauft es?"
+				],
+				"usefulPhrases": [
+					"Was hältst du von…?",
+					"Ich schlage vor, wir kaufen…",
+					"Das finde ich gut / nicht so gut.",
+					"Einverstanden!",
+					"Unser Budget ist ca. … Euro.",
+					"Ich kaufe es dann."
+				],
+				"tip": "Make suggestions, agree and disagree politely, and reach a final decision together.",
+				"timer": 180
+			}
+		]
+	},
+	"updatedAt": {
+		"$date": "2026-05-30T11:06:43.752Z"
+	}
+}]
+

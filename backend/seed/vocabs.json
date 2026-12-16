@@ -1,0 +1,4378 @@
+[{
+	"_id": {
+		"$oid": "6a118adbbbebe8a453dc03ec"
+	},
+	"level": "A1",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:15.686Z"
+	},
+	"topics": [
+		{
+			"topic": "Personen & Familie",
+			"icon": "👨‍👩‍👧",
+			"words": [
+				{
+					"de": "der Mann",
+					"en": "man / husband",
+					"article": "",
+					"plural": "Männer",
+					"example": "Mein Mann arbeitet bei der Polizei.",
+					"tip": "Also means husband in context",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96507"
+					}
+				},
+				{
+					"de": "die Frau",
+					"en": "woman / wife",
+					"article": "",
+					"plural": "Frauen",
+					"example": "Das ist Frau Becker.",
+					"tip": "Also Mrs. / wife",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96508"
+					}
+				},
+				{
+					"de": "das Kind",
+					"en": "child",
+					"article": "",
+					"plural": "Kinder",
+					"example": "Wie viele Kinder haben Sie?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96509"
+					}
+				},
+				{
+					"de": "die Familie",
+					"en": "family",
+					"article": "",
+					"plural": "Familien",
+					"example": "Meine Familie lebt in Spanien.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9650a"
+					}
+				},
+				{
+					"de": "der Vater",
+					"en": "father",
+					"article": "",
+					"plural": "Väter",
+					"example": "Mein Vater ist Arzt.",
+					"tip": "Informal: der Papa / Opa",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9650b"
+					}
+				},
+				{
+					"de": "die Mutter",
+					"en": "mother",
+					"article": "",
+					"plural": "Mütter",
+					"example": "Die Mutter von Michaela.",
+					"tip": "Informal: die Mama / Oma",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9650c"
+					}
+				},
+				{
+					"de": "der Bruder",
+					"en": "brother",
+					"article": "",
+					"plural": "Brüder",
+					"example": "Sein Bruder arbeitet auch hier.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9650d"
+					}
+				},
+				{
+					"de": "die Schwester",
+					"en": "sister",
+					"article": "",
+					"plural": "Schwestern",
+					"example": "Meine Schwester kommt am Dienstag.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9650e"
+					}
+				},
+				{
+					"de": "der Sohn",
+					"en": "son",
+					"article": "",
+					"plural": "Söhne",
+					"example": "Das ist Hans, mein Sohn.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9650f"
+					}
+				},
+				{
+					"de": "die Tochter",
+					"en": "daughter",
+					"article": "",
+					"plural": "Töchter",
+					"example": "Das ist meine Tochter Katharina.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96510"
+					}
+				},
+				{
+					"de": "der Freund",
+					"en": "friend / boyfriend",
+					"article": "",
+					"plural": "Freunde",
+					"example": "Das ist ein Freund von mir.",
+					"tip": "Context determines meaning",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96511"
+					}
+				},
+				{
+					"de": "die Freundin",
+					"en": "friend / girlfriend",
+					"article": "",
+					"plural": "Freundinnen",
+					"example": "Das ist meine Freundin Susanne.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96512"
+					}
+				},
+				{
+					"de": "die Eltern",
+					"en": "parents",
+					"article": "",
+					"plural": "(Pl. only)",
+					"example": "Meine Eltern leben in Spanien.",
+					"tip": "Always plural",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96513"
+					}
+				},
+				{
+					"de": "die Großmutter",
+					"en": "grandmother",
+					"article": "",
+					"plural": "Großmütter",
+					"example": "Meine Großmutter heißt Eva.",
+					"tip": "Informal: die Oma",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96514"
+					}
+				},
+				{
+					"de": "der Großvater",
+					"en": "grandfather",
+					"article": "",
+					"plural": "Großväter",
+					"example": "Mein Großvater ist schon 80.",
+					"tip": "Informal: der Opa",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96515"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c96506"
+			}
+		},
+		{
+			"topic": "Wohnen",
+			"icon": "🏠",
+			"words": [
+				{
+					"de": "das Haus",
+					"en": "house",
+					"article": "",
+					"plural": "Häuser",
+					"example": "In welchem Haus wohnst du?",
+					"tip": "nach Hause = homeward; zu Hause = at home",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96517"
+					}
+				},
+				{
+					"de": "die Wohnung",
+					"en": "apartment / flat",
+					"article": "",
+					"plural": "Wohnungen",
+					"example": "Seit wann haben Sie diese Wohnung?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96518"
+					}
+				},
+				{
+					"de": "das Zimmer",
+					"en": "room",
+					"article": "",
+					"plural": "Zimmer",
+					"example": "Die Wohnung hat drei Zimmer.",
+					"tip": "Plural same as singular",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96519"
+					}
+				},
+				{
+					"de": "die Küche",
+					"en": "kitchen",
+					"article": "",
+					"plural": "Küchen",
+					"example": "Der neue Herd kommt in die Küche.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9651a"
+					}
+				},
+				{
+					"de": "das Bad",
+					"en": "bathroom",
+					"article": "",
+					"plural": "Bäder",
+					"example": "Wir haben kein großes Bad.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9651b"
+					}
+				},
+				{
+					"de": "der Tisch",
+					"en": "table",
+					"article": "",
+					"plural": "Tische",
+					"example": "Die Fotos liegen auf dem Tisch.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9651c"
+					}
+				},
+				{
+					"de": "der Stuhl",
+					"en": "chair",
+					"article": "",
+					"plural": "Stühle",
+					"example": "Ist der Stuhl frei?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9651d"
+					}
+				},
+				{
+					"de": "das Bett",
+					"en": "bed",
+					"article": "",
+					"plural": "Betten",
+					"example": "Wir brauchen noch ein Kinderbett.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9651e"
+					}
+				},
+				{
+					"de": "der Schrank",
+					"en": "cupboard / wardrobe",
+					"article": "",
+					"plural": "Schränke",
+					"example": "Die Gläser stehen im Schrank.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9651f"
+					}
+				},
+				{
+					"de": "die Miete",
+					"en": "rent",
+					"article": "",
+					"plural": "Mieten",
+					"example": "Die Miete für diese Wohnung ist 600 Euro.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96520"
+					}
+				},
+				{
+					"de": "der Schlüssel",
+					"en": "key",
+					"article": "",
+					"plural": "Schlüssel",
+					"example": "Ich gebe Ihnen noch den Zimmerschlüssel.",
+					"tip": "Plural same as singular",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96521"
+					}
+				},
+				{
+					"de": "der Stock",
+					"en": "floor / storey",
+					"article": "",
+					"plural": "Stockwerke",
+					"example": "Unsere Wohnung liegt im ersten Stock.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96522"
+					}
+				},
+				{
+					"de": "der Aufzug",
+					"en": "lift / elevator",
+					"article": "",
+					"plural": "Aufzüge",
+					"example": "In diesem Haus gibt es keinen Aufzug.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96523"
+					}
+				},
+				{
+					"de": "das Sofa",
+					"en": "sofa",
+					"article": "",
+					"plural": "Sofas",
+					"example": "Das Sofa ist neu.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96524"
+					}
+				},
+				{
+					"de": "die Möbel",
+					"en": "furniture",
+					"article": "",
+					"plural": "(Pl. only)",
+					"example": "Sind die Möbel neu?",
+					"tip": "Always plural",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96525"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c96516"
+			}
+		},
+		{
+			"topic": "Essen & Trinken",
+			"icon": "🍽️",
+			"words": [
+				{
+					"de": "das Brot",
+					"en": "bread",
+					"article": "",
+					"plural": "Brote",
+					"example": "Haben Sie auch Weißbrot?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96527"
+					}
+				},
+				{
+					"de": "das Brötchen",
+					"en": "bread roll",
+					"article": "",
+					"plural": "Brötchen",
+					"example": "Möchtest du Brötchen zum Frühstück?",
+					"tip": "Plural same as singular",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96528"
+					}
+				},
+				{
+					"de": "das Ei",
+					"en": "egg",
+					"article": "",
+					"plural": "Eier",
+					"example": "Möchtest du ein Ei zum Frühstück?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96529"
+					}
+				},
+				{
+					"de": "der Käse",
+					"en": "cheese",
+					"article": "",
+					"plural": "(no plural)",
+					"example": "Für mich bitte ein Brötchen mit Käse.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9652a"
+					}
+				},
+				{
+					"de": "das Fleisch",
+					"en": "meat",
+					"article": "",
+					"plural": "(no plural)",
+					"example": "Fleisch mag ich nicht.",
+					"tip": "Uncountable",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9652b"
+					}
+				},
+				{
+					"de": "das Gemüse",
+					"en": "vegetables",
+					"article": "",
+					"plural": "(no plural)",
+					"example": "Gemüse brauchen wir auch noch.",
+					"tip": "Always singular",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9652c"
+					}
+				},
+				{
+					"de": "das Obst",
+					"en": "fruit",
+					"article": "",
+					"plural": "(no plural)",
+					"example": "Im Sommer ist das Obst billig.",
+					"tip": "Always singular",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9652d"
+					}
+				},
+				{
+					"de": "das Wasser",
+					"en": "water",
+					"article": "",
+					"plural": "Wasser",
+					"example": "Ein Glas Wasser, bitte.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9652e"
+					}
+				},
+				{
+					"de": "der Kaffee",
+					"en": "coffee",
+					"article": "",
+					"plural": "Kaffees",
+					"example": "Zum Frühstück trinke ich immer Kaffee.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9652f"
+					}
+				},
+				{
+					"de": "der Saft",
+					"en": "juice",
+					"article": "",
+					"plural": "Säfte",
+					"example": "Möchtest du einen Apfelsaft?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96530"
+					}
+				},
+				{
+					"de": "die Milch",
+					"en": "milk",
+					"article": "",
+					"plural": "(no plural)",
+					"example": "Die Milch steht im Kühlschrank.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96531"
+					}
+				},
+				{
+					"de": "der Hunger",
+					"en": "hunger",
+					"article": "",
+					"plural": "(no plural)",
+					"example": "Ich habe Hunger! Wann ist das Essen fertig?",
+					"tip": "Hunger haben = to be hungry",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96532"
+					}
+				},
+				{
+					"de": "der Durst",
+					"en": "thirst",
+					"article": "",
+					"plural": "(no plural)",
+					"example": "Hast du etwas zu trinken? Ich habe großen Durst.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96533"
+					}
+				},
+				{
+					"de": "die Butter",
+					"en": "butter",
+					"article": "",
+					"plural": "(no plural)",
+					"example": "Für mich bitte ein Brötchen mit Butter.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96534"
+					}
+				},
+				{
+					"de": "die Kartoffel",
+					"en": "potato",
+					"article": "",
+					"plural": "Kartoffeln",
+					"example": "Für Pommes frites braucht man Kartoffeln.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96535"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c96526"
+			}
+		},
+		{
+			"topic": "Zahlen & Zeit",
+			"icon": "🔢",
+			"words": [
+				{
+					"de": "die Uhr",
+					"en": "clock / o'clock",
+					"article": "",
+					"plural": "Uhren",
+					"example": "Es ist vier Uhr.",
+					"tip": "Wie viel Uhr ist es?",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96537"
+					}
+				},
+				{
+					"de": "der Tag",
+					"en": "day",
+					"article": "",
+					"plural": "Tage",
+					"example": "Heute ist ein schöner Tag.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96538"
+					}
+				},
+				{
+					"de": "die Woche",
+					"en": "week",
+					"article": "",
+					"plural": "Wochen",
+					"example": "Die Woche hat 7 Tage.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96539"
+					}
+				},
+				{
+					"de": "der Monat",
+					"en": "month",
+					"article": "",
+					"plural": "Monate",
+					"example": "Januar ist ein Monat.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9653a"
+					}
+				},
+				{
+					"de": "das Jahr",
+					"en": "year",
+					"article": "",
+					"plural": "Jahre",
+					"example": "Ich bin dreiundzwanzig.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9653b"
+					}
+				},
+				{
+					"de": "heute",
+					"en": "today",
+					"article": "",
+					"plural": "-",
+					"example": "Heute ist ein schöner Tag.",
+					"tip": "Adverb — no plural",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9653c"
+					}
+				},
+				{
+					"de": "morgen",
+					"en": "tomorrow / morning",
+					"article": "",
+					"plural": "-",
+					"example": "Morgen beginnt die Schule um 10 Uhr.",
+					"tip": "Also: der Morgen = morning",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9653d"
+					}
+				},
+				{
+					"de": "gestern",
+					"en": "yesterday",
+					"article": "",
+					"plural": "-",
+					"example": "Gestern war ich krank.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9653e"
+					}
+				},
+				{
+					"de": "jetzt",
+					"en": "now",
+					"article": "",
+					"plural": "-",
+					"example": "Jetzt machen wir eine Pause.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9653f"
+					}
+				},
+				{
+					"de": "später",
+					"en": "later",
+					"article": "",
+					"plural": "-",
+					"example": "Das können wir später machen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96540"
+					}
+				},
+				{
+					"de": "die Stunde",
+					"en": "hour",
+					"article": "",
+					"plural": "Stunden",
+					"example": "Ich bin in einer Stunde zurück.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96541"
+					}
+				},
+				{
+					"de": "die Minute",
+					"en": "minute",
+					"article": "",
+					"plural": "Minuten",
+					"example": "Können Sie ein paar Minuten warten?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96542"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c96536"
+			}
+		},
+		{
+			"topic": "Verkehr & Orte",
+			"icon": "🚌",
+			"words": [
+				{
+					"de": "der Bahnhof",
+					"en": "train station",
+					"article": "",
+					"plural": "Bahnhöfe",
+					"example": "Komme ich hier zum Bahnhof?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96544"
+					}
+				},
+				{
+					"de": "die Straße",
+					"en": "street",
+					"article": "",
+					"plural": "Straßen",
+					"example": "In welcher Straße wohnen Sie?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96545"
+					}
+				},
+				{
+					"de": "der Bus",
+					"en": "bus",
+					"article": "",
+					"plural": "Busse",
+					"example": "Wann kommt der nächste Bus?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96546"
+					}
+				},
+				{
+					"de": "die Bahn",
+					"en": "train / rail",
+					"article": "",
+					"plural": "Bahnen",
+					"example": "Wir fahren lieber mit der Bahn.",
+					"tip": "Includes S-Bahn, U-Bahn etc.",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96547"
+					}
+				},
+				{
+					"de": "das Taxi",
+					"en": "taxi",
+					"article": "",
+					"plural": "Taxis",
+					"example": "Es gibt heute keinen Bus mehr. Er fährt mit dem Taxi.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96548"
+					}
+				},
+				{
+					"de": "das Fahrrad",
+					"en": "bicycle",
+					"article": "",
+					"plural": "Fahrräder",
+					"example": "Fährst du mit dem Fahrrad oder mit dem Auto?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96549"
+					}
+				},
+				{
+					"de": "das Auto",
+					"en": "car",
+					"article": "",
+					"plural": "Autos",
+					"example": "Er kommt mit dem Auto.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9654a"
+					}
+				},
+				{
+					"de": "das Flugzeug",
+					"en": "aeroplane",
+					"article": "",
+					"plural": "Flugzeuge",
+					"example": "Das Flugzeug aus Berlin kommt heute später an.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9654b"
+					}
+				},
+				{
+					"de": "links",
+					"en": "left",
+					"article": "",
+					"plural": "-",
+					"example": "Gehen Sie die nächste Straße links.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9654c"
+					}
+				},
+				{
+					"de": "rechts",
+					"en": "right",
+					"article": "",
+					"plural": "-",
+					"example": "Die Schillerstraße ist hier rechts.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9654d"
+					}
+				},
+				{
+					"de": "geradeaus",
+					"en": "straight ahead",
+					"article": "",
+					"plural": "-",
+					"example": "Gehen Sie immer geradeaus!",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9654e"
+					}
+				},
+				{
+					"de": "weit",
+					"en": "far",
+					"article": "",
+					"plural": "-",
+					"example": "Zum Bahnhof ist es nicht weit.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9654f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c96543"
+			}
+		},
+		{
+			"topic": "Alltag & Begrüßung",
+			"icon": "👋",
+			"words": [
+				{
+					"de": "hallo",
+					"en": "hello",
+					"article": "",
+					"plural": "-",
+					"example": "Hallo Inge! Wie geht's?",
+					"tip": "Informal",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96551"
+					}
+				},
+				{
+					"de": "guten Morgen",
+					"en": "good morning",
+					"article": "",
+					"plural": "-",
+					"example": "Guten Morgen!",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96552"
+					}
+				},
+				{
+					"de": "auf Wiedersehen",
+					"en": "goodbye",
+					"article": "",
+					"plural": "-",
+					"example": "Auf Wiedersehen!",
+					"tip": "Formal farewell",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96553"
+					}
+				},
+				{
+					"de": "tschüss",
+					"en": "bye",
+					"article": "",
+					"plural": "-",
+					"example": "Tschüss, bis morgen!",
+					"tip": "Informal",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96554"
+					}
+				},
+				{
+					"de": "danke",
+					"en": "thank you",
+					"article": "",
+					"plural": "-",
+					"example": "Nein, danke!",
+					"tip": "Vielen Dank = thank you very much",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96555"
+					}
+				},
+				{
+					"de": "bitte",
+					"en": "please / you're welcome",
+					"article": "",
+					"plural": "-",
+					"example": "Eine Tasse Kaffee, bitte!",
+					"tip": "Also: Bitte schön = you're welcome",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96556"
+					}
+				},
+				{
+					"de": "ja",
+					"en": "yes",
+					"article": "",
+					"plural": "-",
+					"example": "Sind Sie Herr Watanabe? – Ja.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96557"
+					}
+				},
+				{
+					"de": "nein",
+					"en": "no",
+					"article": "",
+					"plural": "-",
+					"example": "Fährst du auch nach München? – Nein.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96558"
+					}
+				},
+				{
+					"de": "entschuldigung",
+					"en": "excuse me / sorry",
+					"article": "",
+					"plural": "-",
+					"example": "Oh, Entschuldigung! – Macht nichts.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96559"
+					}
+				},
+				{
+					"de": "wie bitte?",
+					"en": "pardon? / sorry?",
+					"article": "",
+					"plural": "-",
+					"example": "Wie bitte? Können Sie das bitte wiederholen?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9655a"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c96550"
+			}
+		}
+	],
+	"updatedAt": {
+		"$date": "2026-05-30T13:48:03.854Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03f0"
+	},
+	"level": "C1",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.296Z"
+	},
+	"topics": [
+		{
+			"topic": "Philosophie & Ethik",
+			"icon": "🦉",
+			"words": [
+				{
+					"de": "die Gerechtigkeit",
+					"en": "justice",
+					"article": "",
+					"plural": "-",
+					"example": "Gerechtigkeit ist ein Grundwert.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967e4"
+					}
+				},
+				{
+					"de": "die Freiheit",
+					"en": "freedom / liberty",
+					"article": "",
+					"plural": "-",
+					"example": "Redefreiheit ist garantiert.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967e5"
+					}
+				},
+				{
+					"de": "die Würde",
+					"en": "dignity",
+					"article": "",
+					"plural": "-",
+					"example": "Die Menschenwürde ist unantastbar.",
+					"tip": "Art. 1 of German constitution",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967e6"
+					}
+				},
+				{
+					"de": "hinterfragen",
+					"en": "to question",
+					"article": "",
+					"plural": "-",
+					"example": "Wir müssen das hinterfragen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967e7"
+					}
+				},
+				{
+					"de": "das Paradox",
+					"en": "paradox",
+					"article": "",
+					"plural": "Paradoxe",
+					"example": "Das ist ein klassisches Paradox.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967e8"
+					}
+				},
+				{
+					"de": "die Ambivalenz",
+					"en": "ambivalence",
+					"article": "",
+					"plural": "Ambivalenzen",
+					"example": "Ich empfinde Ambivalenz.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967e9"
+					}
+				},
+				{
+					"de": "der Konsens",
+					"en": "consensus",
+					"article": "",
+					"plural": "Konsense",
+					"example": "Wir brauchen einen Konsens.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967ea"
+					}
+				},
+				{
+					"de": "abwägen",
+					"en": "to weigh up",
+					"article": "",
+					"plural": "-",
+					"example": "Man muss die Vor- und Nachteile abwägen.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967eb"
+					}
+				},
+				{
+					"de": "das Dilemma",
+					"en": "dilemma",
+					"article": "",
+					"plural": "Dilemmas",
+					"example": "Er steht vor einem Dilemma.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967ec"
+					}
+				},
+				{
+					"de": "die Integrität",
+					"en": "integrity",
+					"article": "",
+					"plural": "-",
+					"example": "Integrität ist unverzichtbar.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967ed"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c967e3"
+			}
+		},
+		{
+			"topic": "Akademische Sprache",
+			"icon": "📝",
+			"words": [
+				{
+					"de": "darlegen",
+					"en": "to set out / present",
+					"article": "",
+					"plural": "-",
+					"example": "Er legt seine These dar.",
+					"tip": "Separable — formal written",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967ef"
+					}
+				},
+				{
+					"de": "veranschaulichen",
+					"en": "to illustrate",
+					"article": "",
+					"plural": "-",
+					"example": "Das veranschaulicht das Problem.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967f0"
+					}
+				},
+				{
+					"de": "einräumen",
+					"en": "to concede / admit",
+					"article": "",
+					"plural": "-",
+					"example": "Man muss einräumen, dass ...",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967f1"
+					}
+				},
+				{
+					"de": "widerlegen",
+					"en": "to refute",
+					"article": "",
+					"plural": "-",
+					"example": "Die These wurde widerlegt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967f2"
+					}
+				},
+				{
+					"de": "differenzieren",
+					"en": "to differentiate",
+					"article": "",
+					"plural": "-",
+					"example": "Man muss stärker differenzieren.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967f3"
+					}
+				},
+				{
+					"de": "die Schlussfolgerung",
+					"en": "conclusion",
+					"article": "",
+					"plural": "Schlussfolgerungen",
+					"example": "Die Schlussfolgerung ist klar.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967f4"
+					}
+				},
+				{
+					"de": "das Phänomen",
+					"en": "phenomenon",
+					"article": "",
+					"plural": "Phänomene",
+					"example": "Das ist ein bekanntes Phänomen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967f5"
+					}
+				},
+				{
+					"de": "inwieweit",
+					"en": "to what extent",
+					"article": "",
+					"plural": "-",
+					"example": "Inwieweit ist das relevant?",
+					"tip": "Key essay word",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967f6"
+					}
+				},
+				{
+					"de": "nichtsdestotrotz",
+					"en": "nevertheless",
+					"article": "",
+					"plural": "-",
+					"example": "Nichtsdestotrotz bleibt das Problem.",
+					"tip": "Very formal connector",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967f7"
+					}
+				},
+				{
+					"de": "die Gerechtigkeit",
+					"en": "justice",
+					"article": "",
+					"plural": "-",
+					"example": "Gerechtigkeit ist ein Grundwert.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967f8"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c967ee"
+			}
+		},
+		{
+			"topic": "Kultur & Kunst",
+			"icon": "🎨",
+			"words": [
+				{
+					"de": "das Werk",
+					"en": "work (of art)",
+					"article": "",
+					"plural": "Werke",
+					"example": "Das ist ein bekanntes Werk.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967fa"
+					}
+				},
+				{
+					"de": "das Erbe",
+					"en": "heritage",
+					"article": "",
+					"plural": "Erbe",
+					"example": "Kulturelles Erbe schützen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967fb"
+					}
+				},
+				{
+					"de": "die Ästhetik",
+					"en": "aesthetics",
+					"article": "",
+					"plural": "-",
+					"example": "Die Ästhetik des Films ist einzigartig.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967fc"
+					}
+				},
+				{
+					"de": "interpretieren",
+					"en": "to interpret",
+					"article": "",
+					"plural": "-",
+					"example": "Wie interpretieren Sie das Bild?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967fd"
+					}
+				},
+				{
+					"de": "die Symbolik",
+					"en": "symbolism",
+					"article": "",
+					"plural": "-",
+					"example": "Die Symbolik ist vielschichtig.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967fe"
+					}
+				},
+				{
+					"de": "avantgardistisch",
+					"en": "avant-garde",
+					"article": "",
+					"plural": "-",
+					"example": "Ein avantgardistischer Stil.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c967ff"
+					}
+				},
+				{
+					"de": "das Narrativ",
+					"en": "narrative",
+					"article": "",
+					"plural": "Narrative",
+					"example": "Das Narrativ wird dekonstruiert.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96800"
+					}
+				},
+				{
+					"de": "geprägt von",
+					"en": "shaped by",
+					"article": "",
+					"plural": "-",
+					"example": "Das Werk ist von der Zeit geprägt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96801"
+					}
+				},
+				{
+					"de": "rezipieren",
+					"en": "to receive (art)",
+					"article": "",
+					"plural": "-",
+					"example": "Wie wird das Kunstwerk rezipiert?",
+					"tip": "Academic/formal",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96802"
+					}
+				},
+				{
+					"de": "vielschichtig",
+					"en": "multi-layered",
+					"article": "",
+					"plural": "-",
+					"example": "Der Roman ist vielschichtig.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96803"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c967f9"
+			}
+		}
+	],
+	"updatedAt": {
+		"$date": "2026-05-30T13:48:04.188Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03ed"
+	},
+	"level": "A2",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:15.824Z"
+	},
+	"topics": [
+		{
+			"topic": "Arbeit & Beruf",
+			"icon": "💼",
+			"words": [
+				{
+					"de": "der Beruf",
+					"en": "profession / job",
+					"article": "",
+					"plural": "Berufe",
+					"example": "Was sind Sie von Beruf?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965b3"
+					}
+				},
+				{
+					"de": "die Stelle",
+					"en": "position / job post",
+					"article": "",
+					"plural": "Stellen",
+					"example": "Ich habe eine neue Stelle.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965b4"
+					}
+				},
+				{
+					"de": "das Büro",
+					"en": "office",
+					"article": "",
+					"plural": "Büros",
+					"example": "Ich arbeite in einem Büro.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965b5"
+					}
+				},
+				{
+					"de": "der Chef",
+					"en": "boss",
+					"article": "",
+					"plural": "Chefs",
+					"example": "Wir haben eine neue Chefin.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965b6"
+					}
+				},
+				{
+					"de": "das Gehalt",
+					"en": "salary",
+					"article": "",
+					"plural": "Gehälter",
+					"example": "Sie ist mit ihrem Gehalt zufrieden.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965b7"
+					}
+				},
+				{
+					"de": "der Urlaub",
+					"en": "holiday / vacation",
+					"article": "",
+					"plural": "Urlaube",
+					"example": "Ich nehme im September Urlaub.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965b8"
+					}
+				},
+				{
+					"de": "die Ausbildung",
+					"en": "vocational training",
+					"article": "",
+					"plural": "Ausbildungen",
+					"example": "Sie macht eine Ausbildung zur Krankenpflegerin.",
+					"tip": "Key German concept",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965b9"
+					}
+				},
+				{
+					"de": "die Kündigung",
+					"en": "dismissal / notice",
+					"article": "",
+					"plural": "Kündigungen",
+					"example": "Meine Arbeit gefällt mir nicht mehr. Ich habe heute gekündigt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965ba"
+					}
+				},
+				{
+					"de": "die Besprechung",
+					"en": "meeting",
+					"article": "",
+					"plural": "Besprechungen",
+					"example": "Ich habe eine Besprechung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965bb"
+					}
+				},
+				{
+					"de": "die Arbeitszeit",
+					"en": "working hours",
+					"article": "",
+					"plural": "Arbeitszeiten",
+					"example": "Meine Arbeitszeit ist von 9–17 Uhr.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965bc"
+					}
+				},
+				{
+					"de": "der Kollege",
+					"en": "colleague",
+					"article": "",
+					"plural": "Kollegen",
+					"example": "Wie heißt die neue Kollegin?",
+					"tip": "f: die Kollegin",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965bd"
+					}
+				},
+				{
+					"de": "bewerben (sich)",
+					"en": "to apply (for a job)",
+					"article": "",
+					"plural": "-",
+					"example": "Ich möchte mich um diese Stelle bewerben.",
+					"tip": "Reflexive: sich bewerben um",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965be"
+					}
+				},
+				{
+					"de": "verdienen",
+					"en": "to earn",
+					"article": "",
+					"plural": "-",
+					"example": "Ich verdiene 1.500 Euro im Monat.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965bf"
+					}
+				},
+				{
+					"de": "die Erfahrung",
+					"en": "experience",
+					"article": "",
+					"plural": "Erfahrungen",
+					"example": "Ich habe zehn Jahre Erfahrung in diesem Beruf.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965c0"
+					}
+				},
+				{
+					"de": "arbeitslos",
+					"en": "unemployed",
+					"article": "",
+					"plural": "-",
+					"example": "Wie lange sind Sie schon arbeitslos?",
+					"tip": "die Arbeitslosigkeit = unemployment",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965c1"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c965b2"
+			}
+		},
+		{
+			"topic": "Gesundheit",
+			"icon": "🏥",
+			"words": [
+				{
+					"de": "der Schmerz",
+					"en": "pain",
+					"article": "",
+					"plural": "Schmerzen",
+					"example": "Haben Sie Schmerzen?",
+					"tip": "Usually used in plural: Schmerzen haben",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965c3"
+					}
+				},
+				{
+					"de": "die Erkältung",
+					"en": "cold (illness)",
+					"article": "",
+					"plural": "Erkältungen",
+					"example": "Ich bin stark erkältet.",
+					"tip": "erkältet = to have a cold",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965c4"
+					}
+				},
+				{
+					"de": "das Fieber",
+					"en": "fever",
+					"article": "",
+					"plural": "-",
+					"example": "Sie hat hohes Fieber.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965c5"
+					}
+				},
+				{
+					"de": "die Tablette",
+					"en": "tablet / pill",
+					"article": "",
+					"plural": "Tabletten",
+					"example": "Du sollst am Abend zwei Tabletten nehmen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965c6"
+					}
+				},
+				{
+					"de": "das Krankenhaus",
+					"en": "hospital",
+					"article": "",
+					"plural": "Krankenhäuser",
+					"example": "Er ist im Krankenhaus.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965c7"
+					}
+				},
+				{
+					"de": "die Apotheke",
+					"en": "pharmacy",
+					"article": "",
+					"plural": "Apotheken",
+					"example": "Das Medikament bekommen Sie in der Apotheke.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965c8"
+					}
+				},
+				{
+					"de": "der Termin",
+					"en": "appointment",
+					"article": "",
+					"plural": "Termine",
+					"example": "Am besten machen wir sofort einen Termin.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965c9"
+					}
+				},
+				{
+					"de": "gesund",
+					"en": "healthy",
+					"article": "",
+					"plural": "-",
+					"example": "Ich hatte Grippe. Jetzt bin ich wieder gesund.",
+					"tip": "Opposite: krank",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965ca"
+					}
+				},
+				{
+					"de": "krank",
+					"en": "ill / sick",
+					"article": "",
+					"plural": "-",
+					"example": "Ich kann heute nicht zur Arbeit kommen, ich bin krank.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965cb"
+					}
+				},
+				{
+					"de": "sich fühlen",
+					"en": "to feel",
+					"article": "",
+					"plural": "-",
+					"example": "Wie fühlen Sie sich?",
+					"tip": "Reflexive verb",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965cc"
+					}
+				},
+				{
+					"de": "das Medikament",
+					"en": "medication",
+					"article": "",
+					"plural": "Medikamente",
+					"example": "Nehmen Sie dieses Medikament dreimal pro Tag!",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965cd"
+					}
+				},
+				{
+					"de": "der Arzt",
+					"en": "doctor",
+					"article": "",
+					"plural": "Ärzte",
+					"example": "Wann warst du beim Zahnarzt?",
+					"tip": "f: die Ärztin",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965ce"
+					}
+				},
+				{
+					"de": "untersuchen",
+					"en": "to examine",
+					"article": "",
+					"plural": "-",
+					"example": "Der Arzt hat mich untersucht.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965cf"
+					}
+				},
+				{
+					"de": "das Rezept",
+					"en": "prescription",
+					"article": "",
+					"plural": "Rezepte",
+					"example": "Dieses Medikament gibt es nur auf Rezept.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965d0"
+					}
+				},
+				{
+					"de": "weh tun",
+					"en": "to hurt / to ache",
+					"article": "",
+					"plural": "-",
+					"example": "Wo tut es weh?",
+					"tip": "Mein Kopf tut weh = my head hurts",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965d1"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c965c2"
+			}
+		},
+		{
+			"topic": "Einkaufen",
+			"icon": "🛍️",
+			"words": [
+				{
+					"de": "der Preis",
+					"en": "price",
+					"article": "",
+					"plural": "Preise",
+					"example": "Die Preise sind hier viel höher als bei uns.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965d3"
+					}
+				},
+				{
+					"de": "das Angebot",
+					"en": "offer / deal",
+					"article": "",
+					"plural": "Angebote",
+					"example": "Heute sind Bananen im Angebot.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965d4"
+					}
+				},
+				{
+					"de": "die Kasse",
+					"en": "checkout / till",
+					"article": "",
+					"plural": "Kassen",
+					"example": "Zahlen Sie bitte an der Kasse.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965d5"
+					}
+				},
+				{
+					"de": "der Rabatt",
+					"en": "discount",
+					"article": "",
+					"plural": "Rabatte",
+					"example": "Gibt es einen Rabatt?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965d6"
+					}
+				},
+				{
+					"de": "die Größe",
+					"en": "size",
+					"article": "",
+					"plural": "Größen",
+					"example": "Haben Sie das T-Shirt auch in Größe M?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965d7"
+					}
+				},
+				{
+					"de": "die Quittung",
+					"en": "receipt",
+					"article": "",
+					"plural": "Quittungen",
+					"example": "Bitte geben Sie mir eine Quittung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965d8"
+					}
+				},
+				{
+					"de": "bar",
+					"en": "cash",
+					"article": "",
+					"plural": "-",
+					"example": "Muss ich bar zahlen oder geht's auch mit Karte?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965d9"
+					}
+				},
+				{
+					"de": "die Kreditkarte",
+					"en": "credit card",
+					"article": "",
+					"plural": "Kreditkarten",
+					"example": "Kann ich auch mit Karte bezahlen?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965da"
+					}
+				},
+				{
+					"de": "umtauschen",
+					"en": "to exchange",
+					"article": "",
+					"plural": "-",
+					"example": "Kann ich das umtauschen?",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965db"
+					}
+				},
+				{
+					"de": "das Kaufhaus",
+					"en": "department store",
+					"article": "",
+					"plural": "Kaufhäuser",
+					"example": "Meine Pullover kaufe ich immer im Kaufhaus.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965dc"
+					}
+				},
+				{
+					"de": "der Laden",
+					"en": "shop / store",
+					"article": "",
+					"plural": "Läden",
+					"example": "In diesem Laden gibt es immer günstige Angebote.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965dd"
+					}
+				},
+				{
+					"de": "billig",
+					"en": "cheap / inexpensive",
+					"article": "",
+					"plural": "-",
+					"example": "Die Jacke kostet nur 10 Euro! Die ist aber billig!",
+					"tip": "Opposite: teuer",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965de"
+					}
+				},
+				{
+					"de": "teuer",
+					"en": "expensive",
+					"article": "",
+					"plural": "-",
+					"example": "Das ist mir zu teuer.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965df"
+					}
+				},
+				{
+					"de": "kosten",
+					"en": "to cost",
+					"article": "",
+					"plural": "-",
+					"example": "Wie viel kostet das? – 10 Euro.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965e0"
+					}
+				},
+				{
+					"de": "der Supermarkt",
+					"en": "supermarket",
+					"article": "",
+					"plural": "Supermärkte",
+					"example": "Ich kaufe oft im Supermarkt ein.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965e1"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c965d2"
+			}
+		},
+		{
+			"topic": "Freizeit & Hobbys",
+			"icon": "🎭",
+			"words": [
+				{
+					"de": "das Hobby",
+					"en": "hobby",
+					"article": "",
+					"plural": "Hobbys",
+					"example": "Was sind Ihre Hobbys?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965e3"
+					}
+				},
+				{
+					"de": "der Sport",
+					"en": "sport",
+					"article": "",
+					"plural": "Sportarten",
+					"example": "Ich mache viel Sport.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965e4"
+					}
+				},
+				{
+					"de": "das Kino",
+					"en": "cinema",
+					"article": "",
+					"plural": "Kinos",
+					"example": "Gehen wir heute Abend zusammen ins Kino?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965e5"
+					}
+				},
+				{
+					"de": "das Konzert",
+					"en": "concert",
+					"article": "",
+					"plural": "Konzerte",
+					"example": "Das Konzert war toll.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965e6"
+					}
+				},
+				{
+					"de": "die Ausstellung",
+					"en": "exhibition",
+					"article": "",
+					"plural": "Ausstellungen",
+					"example": "Im Kunstmuseum gibt es eine neue Ausstellung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965e7"
+					}
+				},
+				{
+					"de": "lesen",
+					"en": "to read",
+					"article": "",
+					"plural": "-",
+					"example": "In der Schule lesen wir ein Buch von Goethe.",
+					"tip": "Strong verb: liest",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965e8"
+					}
+				},
+				{
+					"de": "reisen",
+					"en": "to travel",
+					"article": "",
+					"plural": "-",
+					"example": "Ich reise gern.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965e9"
+					}
+				},
+				{
+					"de": "kochen",
+					"en": "to cook",
+					"article": "",
+					"plural": "-",
+					"example": "Herr Georgi kann gut kochen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965ea"
+					}
+				},
+				{
+					"de": "schwimmen",
+					"en": "to swim",
+					"article": "",
+					"plural": "-",
+					"example": "Ich schwimme täglich einen Kilometer.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965eb"
+					}
+				},
+				{
+					"de": "das Mitglied",
+					"en": "member",
+					"article": "",
+					"plural": "Mitglieder",
+					"example": "Er ist seit vielen Jahren im Verein.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965ec"
+					}
+				},
+				{
+					"de": "tanzen",
+					"en": "to dance",
+					"article": "",
+					"plural": "-",
+					"example": "Tanzen Sie gern?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965ed"
+					}
+				},
+				{
+					"de": "spielen",
+					"en": "to play",
+					"article": "",
+					"plural": "-",
+					"example": "Die Kinder spielen draußen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965ee"
+					}
+				},
+				{
+					"de": "wandern",
+					"en": "to hike",
+					"article": "",
+					"plural": "-",
+					"example": "Wir wandern um den Chiemsee.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965ef"
+					}
+				},
+				{
+					"de": "der Verein",
+					"en": "club / association",
+					"article": "",
+					"plural": "Vereine",
+					"example": "Es gibt einen neuen Sportverein in der Stadt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965f0"
+					}
+				},
+				{
+					"de": "das Festival",
+					"en": "festival",
+					"article": "",
+					"plural": "Festivals",
+					"example": "Am Wochenende ist in der Stadt ein Musik-Festival.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965f1"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c965e2"
+			}
+		},
+		{
+			"topic": "Kommunikation & Medien",
+			"icon": "📱",
+			"words": [
+				{
+					"de": "das Handy",
+					"en": "mobile phone",
+					"article": "",
+					"plural": "Handys",
+					"example": "Kannst du mir bitte deine Handynummer geben?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965f3"
+					}
+				},
+				{
+					"de": "das Internet",
+					"en": "internet",
+					"article": "",
+					"plural": "-",
+					"example": "Das findest du im Internet.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965f4"
+					}
+				},
+				{
+					"de": "die E-Mail",
+					"en": "email",
+					"article": "",
+					"plural": "E-Mails",
+					"example": "Ich schreibe Ihnen eine E-Mail.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965f5"
+					}
+				},
+				{
+					"de": "anrufen",
+					"en": "to call / to ring",
+					"article": "",
+					"plural": "-",
+					"example": "Kann ich Sie heute Abend anrufen?",
+					"tip": "Separable: ruft an",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965f6"
+					}
+				},
+				{
+					"de": "chatten",
+					"en": "to chat online",
+					"article": "",
+					"plural": "-",
+					"example": "Luis chattet gern mit seinen Freunden.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965f7"
+					}
+				},
+				{
+					"de": "die Nachricht",
+					"en": "message / news",
+					"article": "",
+					"plural": "Nachrichten",
+					"example": "Ich sehe abends immer die Nachrichten im Fernsehen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965f8"
+					}
+				},
+				{
+					"de": "das Telefon",
+					"en": "telephone",
+					"article": "",
+					"plural": "Telefone",
+					"example": "Haben Sie Telefon?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965f9"
+					}
+				},
+				{
+					"de": "telefonieren",
+					"en": "to make a call",
+					"article": "",
+					"plural": "-",
+					"example": "Darf ich mal telefonieren?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965fa"
+					}
+				},
+				{
+					"de": "schreiben",
+					"en": "to write",
+					"article": "",
+					"plural": "-",
+					"example": "Er schreibt jeden Tag E-Mails.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965fb"
+					}
+				},
+				{
+					"de": "der Computer",
+					"en": "computer",
+					"article": "",
+					"plural": "Computer",
+					"example": "Wann bekommst du deinen neuen Computer?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965fc"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c965f2"
+			}
+		},
+		{
+			"topic": "Reisen & Unterkunft",
+			"icon": "✈️",
+			"words": [
+				{
+					"de": "die Reise",
+					"en": "trip / journey",
+					"article": "",
+					"plural": "Reisen",
+					"example": "Wir machen eine Reise nach Österreich.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965fe"
+					}
+				},
+				{
+					"de": "das Hotel",
+					"en": "hotel",
+					"article": "",
+					"plural": "Hotels",
+					"example": "Im Urlaub sind wir in einem Hotel am Meer.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c965ff"
+					}
+				},
+				{
+					"de": "das Zimmer",
+					"en": "room",
+					"article": "",
+					"plural": "Zimmer",
+					"example": "Ich habe ein Zimmer bestellt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96600"
+					}
+				},
+				{
+					"de": "buchen",
+					"en": "to book",
+					"article": "",
+					"plural": "-",
+					"example": "Morgen buche ich unsere Urlaubsreise.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96601"
+					}
+				},
+				{
+					"de": "reservieren",
+					"en": "to reserve",
+					"article": "",
+					"plural": "-",
+					"example": "Ich möchte gern einen Tisch für fünf Personen reservieren.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96602"
+					}
+				},
+				{
+					"de": "die Fahrkarte",
+					"en": "ticket",
+					"article": "",
+					"plural": "Fahrkarten",
+					"example": "Hast du schon eine Fahrkarte?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96603"
+					}
+				},
+				{
+					"de": "der Flug",
+					"en": "flight",
+					"article": "",
+					"plural": "Flüge",
+					"example": "Ich habe den Flug für Sie gebucht.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96604"
+					}
+				},
+				{
+					"de": "der Flughafen",
+					"en": "airport",
+					"article": "",
+					"plural": "Flughäfen",
+					"example": "Kannst du mich zum Flughafen bringen?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96605"
+					}
+				},
+				{
+					"de": "übernachten",
+					"en": "to stay overnight",
+					"article": "",
+					"plural": "-",
+					"example": "Du kannst bei mir übernachten.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96606"
+					}
+				},
+				{
+					"de": "der Pass",
+					"en": "passport",
+					"article": "",
+					"plural": "Pässe",
+					"example": "Am Flughafen brauchst du deinen Pass.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96607"
+					}
+				},
+				{
+					"de": "der Koffer",
+					"en": "suitcase",
+					"article": "",
+					"plural": "Koffer",
+					"example": "Hast du den Koffer schon gepackt?",
+					"tip": "Plural same as singular",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96608"
+					}
+				},
+				{
+					"de": "das Gepäck",
+					"en": "luggage / baggage",
+					"article": "",
+					"plural": "-",
+					"example": "Wollen Sie Ihr Gepäck mitnehmen?",
+					"tip": "Uncountable",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c96609"
+					}
+				},
+				{
+					"de": "der Ausflug",
+					"en": "excursion / day trip",
+					"article": "",
+					"plural": "Ausflüge",
+					"example": "Morgen machen wir einen Ausflug nach Heidelberg.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9660a"
+					}
+				},
+				{
+					"de": "die Verspätung",
+					"en": "delay",
+					"article": "",
+					"plural": "Verspätungen",
+					"example": "Unser Zug hat leider 15 Minuten Verspätung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9660b"
+					}
+				},
+				{
+					"de": "umsteigen",
+					"en": "to change (transport)",
+					"article": "",
+					"plural": "-",
+					"example": "Sie müssen in Mannheim umsteigen.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea938cd5f6cb19c9660c"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea938cd5f6cb19c965fd"
+			}
+		}
+	],
+	"updatedAt": {
+		"$date": "2026-05-30T13:48:03.983Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03ef"
+	},
+	"level": "B2",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.256Z"
+	},
+	"topics": [
+		{
+			"topic": "Wirtschaft & Finanzen",
+			"icon": "💹",
+			"words": [
+				{
+					"de": "die Investition",
+					"en": "investment",
+					"article": "",
+					"plural": "Investitionen",
+					"example": "Die Investition hat sich gelohnt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96721"
+					}
+				},
+				{
+					"de": "die Inflation",
+					"en": "inflation",
+					"article": "",
+					"plural": "-",
+					"example": "Die Inflation steigt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96722"
+					}
+				},
+				{
+					"de": "die Nachfrage",
+					"en": "demand",
+					"article": "",
+					"plural": "-",
+					"example": "Angebot und Nachfrage bestimmen den Preis.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96723"
+					}
+				},
+				{
+					"de": "die Steuer",
+					"en": "tax",
+					"article": "",
+					"plural": "Steuern",
+					"example": "Bei einem höheren Einkommen muss man mehr Steuern zahlen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96724"
+					}
+				},
+				{
+					"de": "der Gewinn",
+					"en": "profit",
+					"article": "",
+					"plural": "Gewinne",
+					"example": "Das Unternehmen macht Gewinn.",
+					"tip": "Opposite: der Verlust",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96725"
+					}
+				},
+				{
+					"de": "der Verlust",
+					"en": "loss",
+					"article": "",
+					"plural": "Verluste",
+					"example": "Wir haben einen großen Verlust gemacht.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96726"
+					}
+				},
+				{
+					"de": "die Schulden",
+					"en": "debts",
+					"article": "",
+					"plural": "-",
+					"example": "Er hat Schulden.",
+					"tip": "Always plural",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96727"
+					}
+				},
+				{
+					"de": "die Börse",
+					"en": "stock exchange",
+					"article": "",
+					"plural": "Börsen",
+					"example": "Die Börse steigt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96728"
+					}
+				},
+				{
+					"de": "finanzieren",
+					"en": "to finance",
+					"article": "",
+					"plural": "-",
+					"example": "Ich weiß nicht, wie ich das Auto finanzieren soll.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96729"
+					}
+				},
+				{
+					"de": "finanziell",
+					"en": "financial",
+					"article": "",
+					"plural": "-",
+					"example": "Finanziell geht es meinem Neffen jetzt besser.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9672a"
+					}
+				},
+				{
+					"de": "kalkulieren",
+					"en": "to calculate",
+					"article": "",
+					"plural": "-",
+					"example": "Die Kosten müssen wir genau kalkulieren.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9672b"
+					}
+				},
+				{
+					"de": "verhandeln",
+					"en": "to negotiate",
+					"article": "",
+					"plural": "-",
+					"example": "Wir müssen über den Preis verhandeln.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9672c"
+					}
+				},
+				{
+					"de": "übertragen",
+					"en": "to transfer / transmit",
+					"article": "",
+					"plural": "-",
+					"example": "Das Geld wird auf Ihr Konto übertragen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9672d"
+					}
+				},
+				{
+					"de": "überweisen",
+					"en": "to wire / bank transfer",
+					"article": "",
+					"plural": "-",
+					"example": "Sie können das Geld auch überweisen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9672e"
+					}
+				},
+				{
+					"de": "der Haushalt",
+					"en": "budget / household",
+					"article": "",
+					"plural": "Haushalte",
+					"example": "Der Staatshaushalt ist groß.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9672f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96720"
+			}
+		},
+		{
+			"topic": "Wissenschaft & Technik",
+			"icon": "🔬",
+			"words": [
+				{
+					"de": "die Forschung",
+					"en": "research",
+					"article": "",
+					"plural": "Forschungen",
+					"example": "Er arbeitet in der Forschung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96731"
+					}
+				},
+				{
+					"de": "die Erfindung",
+					"en": "invention",
+					"article": "",
+					"plural": "Erfindungen",
+					"example": "Das Rad wurde vor ca. 6.000 Jahren erfunden.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96732"
+					}
+				},
+				{
+					"de": "entwickeln",
+					"en": "to develop",
+					"article": "",
+					"plural": "-",
+					"example": "Die Firma hat ein neues Produkt entwickelt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96733"
+					}
+				},
+				{
+					"de": "die Daten",
+					"en": "data",
+					"article": "",
+					"plural": "-",
+					"example": "Daten werden gespeichert.",
+					"tip": "Always plural",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96734"
+					}
+				},
+				{
+					"de": "der Algorithmus",
+					"en": "algorithm",
+					"article": "",
+					"plural": "Algorithmen",
+					"example": "Der Algorithmus ist komplex.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96735"
+					}
+				},
+				{
+					"de": "künstliche Intelligenz",
+					"en": "artificial intelligence",
+					"article": "",
+					"plural": "-",
+					"example": "KI verändert die Welt.",
+					"tip": "Abbrev: KI",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96736"
+					}
+				},
+				{
+					"de": "das Experiment",
+					"en": "experiment",
+					"article": "",
+					"plural": "Experimente",
+					"example": "Das Experiment war erfolgreich.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96737"
+					}
+				},
+				{
+					"de": "beweisen",
+					"en": "to prove",
+					"article": "",
+					"plural": "-",
+					"example": "Das lässt sich nicht beweisen.",
+					"tip": "Strong verb",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96738"
+					}
+				},
+				{
+					"de": "die Hypothese",
+					"en": "hypothesis",
+					"article": "",
+					"plural": "Hypothesen",
+					"example": "Die Hypothese wurde bestätigt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96739"
+					}
+				},
+				{
+					"de": "das Ergebnis",
+					"en": "result / outcome",
+					"article": "",
+					"plural": "Ergebnisse",
+					"example": "Ein so gutes Ergebnis hat uns alle überrascht.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9673a"
+					}
+				},
+				{
+					"de": "analysieren",
+					"en": "to analyse",
+					"article": "",
+					"plural": "-",
+					"example": "Die Politiker analysieren die Situation.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9673b"
+					}
+				},
+				{
+					"de": "optimieren",
+					"en": "to optimise",
+					"article": "",
+					"plural": "-",
+					"example": "Wir müssen die Prozesse optimieren.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9673c"
+					}
+				},
+				{
+					"de": "programmieren",
+					"en": "to programme",
+					"article": "",
+					"plural": "-",
+					"example": "Er programmiert die neue App.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9673d"
+					}
+				},
+				{
+					"de": "digital",
+					"en": "digital",
+					"article": "",
+					"plural": "-",
+					"example": "Wir sollten die Daten elektronisch bearbeiten.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9673e"
+					}
+				},
+				{
+					"de": "die Software",
+					"en": "software",
+					"article": "",
+					"plural": "-",
+					"example": "Die neue Software ist sehr benutzerfreundlich.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9673f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96730"
+			}
+		},
+		{
+			"topic": "Psychologie & Verhalten",
+			"icon": "🧠",
+			"words": [
+				{
+					"de": "das Verhalten",
+					"en": "behaviour",
+					"article": "",
+					"plural": "-",
+					"example": "Sein Verhalten ist seltsam.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96741"
+					}
+				},
+				{
+					"de": "die Persönlichkeit",
+					"en": "personality",
+					"article": "",
+					"plural": "Persönlichkeiten",
+					"example": "Sie hat eine starke Persönlichkeit.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96742"
+					}
+				},
+				{
+					"de": "selbstbewusst",
+					"en": "self-confident",
+					"article": "",
+					"plural": "-",
+					"example": "Er ist sehr selbstbewusst.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96743"
+					}
+				},
+				{
+					"de": "die Angst",
+					"en": "fear / anxiety",
+					"article": "",
+					"plural": "Ängste",
+					"example": "Sie hat Angst vor Hunden.",
+					"tip": "Angst haben vor + dat.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96744"
+					}
+				},
+				{
+					"de": "die Enttäuschung",
+					"en": "disappointment",
+					"article": "",
+					"plural": "Enttäuschungen",
+					"example": "Das war eine große Enttäuschung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96745"
+					}
+				},
+				{
+					"de": "die Erwartung",
+					"en": "expectation",
+					"article": "",
+					"plural": "Erwartungen",
+					"example": "Meine Erwartungen waren hoch.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96746"
+					}
+				},
+				{
+					"de": "bewältigen",
+					"en": "to cope with",
+					"article": "",
+					"plural": "-",
+					"example": "Er bewältigt den Stress gut.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96747"
+					}
+				},
+				{
+					"de": "das Wohlbefinden",
+					"en": "wellbeing",
+					"article": "",
+					"plural": "-",
+					"example": "Ihr Wohlbefinden ist wichtig.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96748"
+					}
+				},
+				{
+					"de": "die Motivation",
+					"en": "motivation",
+					"article": "",
+					"plural": "Motivationen",
+					"example": "Was ist Ihre Motivation?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96749"
+					}
+				},
+				{
+					"de": "das Selbstvertrauen",
+					"en": "self-confidence",
+					"article": "",
+					"plural": "-",
+					"example": "Er hat viel Selbstvertrauen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9674a"
+					}
+				},
+				{
+					"de": "reflektieren",
+					"en": "to reflect",
+					"article": "",
+					"plural": "-",
+					"example": "Es ist wichtig, über das eigene Verhalten zu reflektieren.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9674b"
+					}
+				},
+				{
+					"de": "überwinden",
+					"en": "to overcome",
+					"article": "",
+					"plural": "-",
+					"example": "Sie hat ihre Angst überwunden.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9674c"
+					}
+				},
+				{
+					"de": "beeindrucken",
+					"en": "to impress",
+					"article": "",
+					"plural": "-",
+					"example": "Das Ergebnis hat uns sehr beeindruckt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9674d"
+					}
+				},
+				{
+					"de": "sich anstrengen",
+					"en": "to make an effort",
+					"article": "",
+					"plural": "-",
+					"example": "Wenn du die Prüfung schaffen willst, musst du dich mehr anstrengen.",
+					"tip": "Reflexive + separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9674e"
+					}
+				},
+				{
+					"de": "die Fähigkeit",
+					"en": "ability / capability",
+					"article": "",
+					"plural": "Fähigkeiten",
+					"example": "Sie hat die Fähigkeit, andere zu begeistern.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9674f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96740"
+			}
+		},
+		{
+			"topic": "Arbeit & Beruf (erweitert)",
+			"icon": "🏢",
+			"words": [
+				{
+					"de": "delegieren",
+					"en": "to delegate",
+					"article": "",
+					"plural": "-",
+					"example": "Als Chef muss man Aufgaben delegieren können.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96751"
+					}
+				},
+				{
+					"de": "kooperieren",
+					"en": "to cooperate",
+					"article": "",
+					"plural": "-",
+					"example": "Die Firmen kooperieren bei diesem Projekt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96752"
+					}
+				},
+				{
+					"de": "umsetzen",
+					"en": "to implement",
+					"article": "",
+					"plural": "-",
+					"example": "Die Idee muss jetzt umgesetzt werden.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96753"
+					}
+				},
+				{
+					"de": "verwalten",
+					"en": "to manage / administer",
+					"article": "",
+					"plural": "-",
+					"example": "Er verwaltet das Budget der Abteilung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96754"
+					}
+				},
+				{
+					"de": "qualifizieren",
+					"en": "to qualify",
+					"article": "",
+					"plural": "-",
+					"example": "Diese Ausbildung qualifiziert Sie für die Stelle.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96755"
+					}
+				},
+				{
+					"de": "die Abteilung",
+					"en": "department",
+					"article": "",
+					"plural": "Abteilungen",
+					"example": "Meine Freundin arbeitet in der Abteilung von Frau Kaufmann.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96756"
+					}
+				},
+				{
+					"de": "der Auftrag",
+					"en": "order / commission",
+					"article": "",
+					"plural": "Aufträge",
+					"example": "Im Moment hat die Firma besonders viele Aufträge.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96757"
+					}
+				},
+				{
+					"de": "die Forderung",
+					"en": "demand / claim",
+					"article": "",
+					"plural": "Forderungen",
+					"example": "Die Arbeitnehmer stellen Forderungen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96758"
+					}
+				},
+				{
+					"de": "fördern",
+					"en": "to support / promote",
+					"article": "",
+					"plural": "-",
+					"example": "Die Stadt fördert viele Sportprojekte.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96759"
+					}
+				},
+				{
+					"de": "die Förderung",
+					"en": "funding / support",
+					"article": "",
+					"plural": "Förderungen",
+					"example": "Für das Projekt bekommen wir eine Förderung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9675a"
+					}
+				},
+				{
+					"de": "einstellen",
+					"en": "to hire",
+					"article": "",
+					"plural": "-",
+					"example": "Die Firma wird drei neue Leute einstellen.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9675b"
+					}
+				},
+				{
+					"de": "entlassen",
+					"en": "to dismiss / fire",
+					"article": "",
+					"plural": "-",
+					"example": "Die Firma hat viele Mitarbeiter entlassen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9675c"
+					}
+				},
+				{
+					"de": "die Entlassung",
+					"en": "dismissal",
+					"article": "",
+					"plural": "Entlassungen",
+					"example": "Seine Entlassung aus der Firma kam überraschend.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9675d"
+					}
+				},
+				{
+					"de": "verantwortlich",
+					"en": "responsible",
+					"article": "",
+					"plural": "-",
+					"example": "Wer ist für diesen Bereich verantwortlich?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9675e"
+					}
+				},
+				{
+					"de": "die Arbeitslosigkeit",
+					"en": "unemployment",
+					"article": "",
+					"plural": "-",
+					"example": "Die Arbeitslosigkeit ist gesunken.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9675f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96750"
+			}
+		},
+		{
+			"topic": "Sprache & Stil",
+			"icon": "✍️",
+			"words": [
+				{
+					"de": "begründen",
+					"en": "to justify / give reasons",
+					"article": "",
+					"plural": "-",
+					"example": "Bitte begründen Sie Ihre Meinung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96761"
+					}
+				},
+				{
+					"de": "erläutern",
+					"en": "to explain / elaborate",
+					"article": "",
+					"plural": "-",
+					"example": "Der Lehrer erläutert den Unterschied.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96762"
+					}
+				},
+				{
+					"de": "beschreiben",
+					"en": "to describe",
+					"article": "",
+					"plural": "-",
+					"example": "Kannst du mir den Weg zum Bahnhof beschreiben?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96763"
+					}
+				},
+				{
+					"de": "vergleichen",
+					"en": "to compare",
+					"article": "",
+					"plural": "-",
+					"example": "Vergleichen Sie die Angebote!",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96764"
+					}
+				},
+				{
+					"de": "darstellen",
+					"en": "to present / depict",
+					"article": "",
+					"plural": "-",
+					"example": "Die Grafik stellt die Entwicklung dar.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96765"
+					}
+				},
+				{
+					"de": "zusammenfassen",
+					"en": "to summarise",
+					"article": "",
+					"plural": "-",
+					"example": "Fassen Sie den Text kurz zusammen.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96766"
+					}
+				},
+				{
+					"de": "die Aussage",
+					"en": "statement",
+					"article": "",
+					"plural": "Aussagen",
+					"example": "Sind die Aussagen richtig oder falsch?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96767"
+					}
+				},
+				{
+					"de": "der Standpunkt",
+					"en": "point of view / standpoint",
+					"article": "",
+					"plural": "Standpunkte",
+					"example": "Welchen Standpunkt vertreten Sie?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96768"
+					}
+				},
+				{
+					"de": "überzeugend",
+					"en": "convincing",
+					"article": "",
+					"plural": "-",
+					"example": "Sein Argument war sehr überzeugend.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96769"
+					}
+				},
+				{
+					"de": "ausführlich",
+					"en": "detailed / thorough",
+					"article": "",
+					"plural": "-",
+					"example": "Bitte antworten Sie ausführlich.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9676a"
+					}
+				},
+				{
+					"de": "inwieweit",
+					"en": "to what extent",
+					"article": "",
+					"plural": "-",
+					"example": "Inwieweit ist das relevant?",
+					"tip": "Key essay connector",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9676b"
+					}
+				},
+				{
+					"de": "einerseits … andererseits",
+					"en": "on the one hand … on the other",
+					"article": "",
+					"plural": "-",
+					"example": "Einerseits spart man Geld, andererseits verliert man Zeit.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9676c"
+					}
+				},
+				{
+					"de": "allerdings",
+					"en": "however / admittedly",
+					"article": "",
+					"plural": "-",
+					"example": "Wir können uns morgen treffen, allerdings habe ich erst ab Mittag Zeit.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9676d"
+					}
+				},
+				{
+					"de": "hingegen",
+					"en": "on the other hand / whereas",
+					"article": "",
+					"plural": "-",
+					"example": "Er ist sportlich, seine Schwester hingegen liest lieber.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9676e"
+					}
+				},
+				{
+					"de": "abwechslungsreich",
+					"en": "varied",
+					"article": "",
+					"plural": "-",
+					"example": "Die Arbeit ist sehr abwechslungsreich.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9676f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96760"
+			}
+		},
+		{
+			"topic": "Gesellschaft & Werte",
+			"icon": "🤝",
+			"words": [
+				{
+					"de": "die Integration",
+					"en": "integration",
+					"article": "",
+					"plural": "Integrationen",
+					"example": "Die Integration von Migranten ist wichtig.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96771"
+					}
+				},
+				{
+					"de": "die Gerechtigkeit",
+					"en": "justice / fairness",
+					"article": "",
+					"plural": "-",
+					"example": "Soziale Gerechtigkeit ist ein Grundwert.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96772"
+					}
+				},
+				{
+					"de": "die Freiheit",
+					"en": "freedom / liberty",
+					"article": "",
+					"plural": "-",
+					"example": "Wir wollen die Freiheit haben, unsere Meinung zu sagen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96773"
+					}
+				},
+				{
+					"de": "die Toleranz",
+					"en": "tolerance",
+					"article": "",
+					"plural": "-",
+					"example": "Toleranz ist die Basis einer offenen Gesellschaft.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96774"
+					}
+				},
+				{
+					"de": "die Verantwortung",
+					"en": "responsibility",
+					"article": "",
+					"plural": "Verantwortungen",
+					"example": "Jeder trägt Verantwortung für die Umwelt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96775"
+					}
+				},
+				{
+					"de": "die Solidarität",
+					"en": "solidarity",
+					"article": "",
+					"plural": "-",
+					"example": "In der Krise zeigte die Bevölkerung große Solidarität.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96776"
+					}
+				},
+				{
+					"de": "benachteiligen",
+					"en": "to disadvantage",
+					"article": "",
+					"plural": "-",
+					"example": "Diese Regelung benachteiligt Frauen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96777"
+					}
+				},
+				{
+					"de": "diskriminieren",
+					"en": "to discriminate",
+					"article": "",
+					"plural": "-",
+					"example": "Menschen dürfen nicht wegen ihrer Herkunft diskriminiert werden.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96778"
+					}
+				},
+				{
+					"de": "ehrenamtlich",
+					"en": "voluntary",
+					"article": "",
+					"plural": "-",
+					"example": "Sie arbeitet ehrenamtlich bei einer Hilfsorganisation.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96779"
+					}
+				},
+				{
+					"de": "nachhaltig",
+					"en": "sustainable",
+					"article": "",
+					"plural": "-",
+					"example": "Nachhaltiges Leben schont die Umwelt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9677a"
+					}
+				},
+				{
+					"de": "die Globalisierung",
+					"en": "globalisation",
+					"article": "",
+					"plural": "-",
+					"example": "Die Globalisierung verändert die Arbeitswelt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9677b"
+					}
+				},
+				{
+					"de": "der Wandel",
+					"en": "change / transformation",
+					"article": "",
+					"plural": "Wandel",
+					"example": "Der gesellschaftliche Wandel geschieht schnell.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9677c"
+					}
+				},
+				{
+					"de": "vielfältig",
+					"en": "diverse / varied",
+					"article": "",
+					"plural": "-",
+					"example": "Die Gesellschaft ist kulturell vielfältig.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9677d"
+					}
+				},
+				{
+					"de": "das Vorurteil",
+					"en": "prejudice",
+					"article": "",
+					"plural": "Vorurteile",
+					"example": "Vorurteile sind gefährlich.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9677e"
+					}
+				},
+				{
+					"de": "bewältigen",
+					"en": "to cope with / overcome",
+					"article": "",
+					"plural": "-",
+					"example": "Wie kann man Krisen bewältigen?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9677f"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96770"
+			}
+		}
+	],
+	"updatedAt": {
+		"$date": "2026-05-30T13:48:04.137Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6a118adcbbebe8a453dc03ee"
+	},
+	"level": "B1",
+	"__v": 0,
+	"createdAt": {
+		"$date": "2026-05-23T11:09:16.212Z"
+	},
+	"topics": [
+		{
+			"topic": "Gesellschaft & Politik",
+			"icon": "🏛️",
+			"words": [
+				{
+					"de": "die Demokratie",
+					"en": "democracy",
+					"article": "",
+					"plural": "Demokratien",
+					"example": "In Deutschland gibt es eine Demokratie.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9666a"
+					}
+				},
+				{
+					"de": "die Wahl",
+					"en": "election",
+					"article": "",
+					"plural": "Wahlen",
+					"example": "Bei der Wahl haben viele Menschen abgestimmt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9666b"
+					}
+				},
+				{
+					"de": "die Regierung",
+					"en": "government",
+					"article": "",
+					"plural": "Regierungen",
+					"example": "Die Regierung hat eine neue Maßnahme beschlossen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9666c"
+					}
+				},
+				{
+					"de": "das Gesetz",
+					"en": "law",
+					"article": "",
+					"plural": "Gesetze",
+					"example": "Das Gesetz gilt für alle Bürger.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9666d"
+					}
+				},
+				{
+					"de": "die Gleichberechtigung",
+					"en": "equal rights",
+					"article": "",
+					"plural": "-",
+					"example": "Gleichberechtigung ist ein wichtiges Thema.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9666e"
+					}
+				},
+				{
+					"de": "der Bürger",
+					"en": "citizen",
+					"article": "",
+					"plural": "Bürger",
+					"example": "Alle Bürger haben Rechte.",
+					"tip": "f: die Bürgerin",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9666f"
+					}
+				},
+				{
+					"de": "der Antrag",
+					"en": "application / form",
+					"article": "",
+					"plural": "Anträge",
+					"example": "Haben Sie schon einen Antrag ausgefüllt?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96670"
+					}
+				},
+				{
+					"de": "die Behörde",
+					"en": "authority / office",
+					"article": "",
+					"plural": "Behörden",
+					"example": "Sie müssen sich beim Amt anmelden.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96671"
+					}
+				},
+				{
+					"de": "das Recht",
+					"en": "right / law",
+					"article": "",
+					"plural": "Rechte",
+					"example": "Das ist mein Recht.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96672"
+					}
+				},
+				{
+					"de": "die Pflicht",
+					"en": "duty / obligation",
+					"article": "",
+					"plural": "Pflichten",
+					"example": "Das ist meine Pflicht.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96673"
+					}
+				},
+				{
+					"de": "das Parlament",
+					"en": "parliament",
+					"article": "",
+					"plural": "Parlamente",
+					"example": "Das Parlament entscheidet über neue Gesetze.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96674"
+					}
+				},
+				{
+					"de": "die Partei",
+					"en": "political party",
+					"article": "",
+					"plural": "Parteien",
+					"example": "Für welche Partei hast du gewählt?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96675"
+					}
+				},
+				{
+					"de": "der Staat",
+					"en": "state / nation",
+					"article": "",
+					"plural": "Staaten",
+					"example": "Der Staat sorgt für die Sicherheit der Bürger.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96676"
+					}
+				},
+				{
+					"de": "abstimmen",
+					"en": "to vote",
+					"article": "",
+					"plural": "-",
+					"example": "Lasst uns über diesen Punkt abstimmen.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96677"
+					}
+				},
+				{
+					"de": "anerkennen",
+					"en": "to recognise / acknowledge",
+					"article": "",
+					"plural": "-",
+					"example": "Meine Ausbildung wird hier nicht anerkannt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96678"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96669"
+			}
+		},
+		{
+			"topic": "Umwelt & Natur",
+			"icon": "🌿",
+			"words": [
+				{
+					"de": "die Umwelt",
+					"en": "environment",
+					"article": "",
+					"plural": "-",
+					"example": "Wir müssen die Umwelt schützen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9667a"
+					}
+				},
+				{
+					"de": "der Klimawandel",
+					"en": "climate change",
+					"article": "",
+					"plural": "-",
+					"example": "Der Klimawandel ist ein ernstes Problem.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9667b"
+					}
+				},
+				{
+					"de": "die Energie",
+					"en": "energy",
+					"article": "",
+					"plural": "Energien",
+					"example": "Wir müssen Energie sparen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9667c"
+					}
+				},
+				{
+					"de": "der Müll",
+					"en": "rubbish / waste",
+					"article": "",
+					"plural": "-",
+					"example": "Werfen Sie den Bioabfall nicht zum normalen Müll.",
+					"tip": "Müll trennen = to sort recycling",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9667d"
+					}
+				},
+				{
+					"de": "recyceln",
+					"en": "to recycle",
+					"article": "",
+					"plural": "-",
+					"example": "Wir recyceln Glas und Papier.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9667e"
+					}
+				},
+				{
+					"de": "nachhaltig",
+					"en": "sustainable",
+					"article": "",
+					"plural": "-",
+					"example": "Wir brauchen alternative und nachhaltige Energien.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9667f"
+					}
+				},
+				{
+					"de": "die Luftverschmutzung",
+					"en": "air pollution",
+					"article": "",
+					"plural": "-",
+					"example": "Die Luftverschmutzung ist in Großstädten ein Problem.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96680"
+					}
+				},
+				{
+					"de": "der Naturschutz",
+					"en": "nature conservation",
+					"article": "",
+					"plural": "-",
+					"example": "Naturschutz ist gesetzlich geregelt.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96681"
+					}
+				},
+				{
+					"de": "verbrauchen",
+					"en": "to consume",
+					"article": "",
+					"plural": "-",
+					"example": "Wir verbrauchen zu viel Energie.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96682"
+					}
+				},
+				{
+					"de": "entstehen",
+					"en": "to arise / be created",
+					"article": "",
+					"plural": "-",
+					"example": "Hier entsteht ein neues Einkaufszentrum.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96683"
+					}
+				},
+				{
+					"de": "die Entwicklung",
+					"en": "development",
+					"article": "",
+					"plural": "Entwicklungen",
+					"example": "Genug Schlaf ist wichtig für die Entwicklung Ihres Kindes.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96684"
+					}
+				},
+				{
+					"de": "die Fläche",
+					"en": "area / surface",
+					"article": "",
+					"plural": "Flächen",
+					"example": "Unsere Wohnung hat eine Wohnfläche von 100 m².",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96685"
+					}
+				},
+				{
+					"de": "das Feld",
+					"en": "field",
+					"article": "",
+					"plural": "Felder",
+					"example": "Auf diesem Feld wächst Gemüse.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96686"
+					}
+				},
+				{
+					"de": "die Pflanze",
+					"en": "plant",
+					"article": "",
+					"plural": "Pflanzen",
+					"example": "Können Sie sich um unsere Pflanzen kümmern?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96687"
+					}
+				},
+				{
+					"de": "schützen",
+					"en": "to protect",
+					"article": "",
+					"plural": "-",
+					"example": "Wir müssen die Umwelt schützen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96688"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96679"
+			}
+		},
+		{
+			"topic": "Medien & Kommunikation",
+			"icon": "📰",
+			"words": [
+				{
+					"de": "die Nachricht",
+					"en": "message / news item",
+					"article": "",
+					"plural": "Nachrichten",
+					"example": "Alle Zeitungen haben über diese Ereignisse berichtet.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9668a"
+					}
+				},
+				{
+					"de": "die Sendung",
+					"en": "broadcast / programme",
+					"article": "",
+					"plural": "Sendungen",
+					"example": "Welche Sendungen schaust du gern an?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9668b"
+					}
+				},
+				{
+					"de": "berichten",
+					"en": "to report",
+					"article": "",
+					"plural": "-",
+					"example": "Die Zeitung berichtet über den Unfall.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9668c"
+					}
+				},
+				{
+					"de": "die Meinung",
+					"en": "opinion",
+					"article": "",
+					"plural": "Meinungen",
+					"example": "Bitte begründen Sie Ihre Meinung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9668d"
+					}
+				},
+				{
+					"de": "die Werbung",
+					"en": "advertising",
+					"article": "",
+					"plural": "Werbungen",
+					"example": "Im TV gibt es viel Werbung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9668e"
+					}
+				},
+				{
+					"de": "der Bericht",
+					"en": "report",
+					"article": "",
+					"plural": "Berichte",
+					"example": "Der Bericht war sehr interessant.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9668f"
+					}
+				},
+				{
+					"de": "kommentieren",
+					"en": "to comment",
+					"article": "",
+					"plural": "-",
+					"example": "Er kommentiert den Artikel online.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96690"
+					}
+				},
+				{
+					"de": "die Quelle",
+					"en": "source",
+					"article": "",
+					"plural": "Quellen",
+					"example": "Was ist die Quelle dieser Information?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96691"
+					}
+				},
+				{
+					"de": "bloggen",
+					"en": "to blog",
+					"article": "",
+					"plural": "-",
+					"example": "Sie bloggt über Reisen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96692"
+					}
+				},
+				{
+					"de": "die Überschrift",
+					"en": "headline",
+					"article": "",
+					"plural": "Überschriften",
+					"example": "Die Überschrift ist sehr provokant.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96693"
+					}
+				},
+				{
+					"de": "das Forum",
+					"en": "forum",
+					"article": "",
+					"plural": "Foren",
+					"example": "Ich melde mich heute bei diesem Forum an.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96694"
+					}
+				},
+				{
+					"de": "online",
+					"en": "online",
+					"article": "",
+					"plural": "-",
+					"example": "Wann bist du wieder online?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96695"
+					}
+				},
+				{
+					"de": "herunterladen",
+					"en": "to download",
+					"article": "",
+					"plural": "-",
+					"example": "Er lädt die Musik aus dem Internet herunter.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96696"
+					}
+				},
+				{
+					"de": "speichern",
+					"en": "to save / store",
+					"article": "",
+					"plural": "-",
+					"example": "Sie müssen die Datei speichern.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96697"
+					}
+				},
+				{
+					"de": "die Plattform",
+					"en": "platform",
+					"article": "",
+					"plural": "Plattformen",
+					"example": "Auf dieser Plattform kann man Kurse kaufen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c96698"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96689"
+			}
+		},
+		{
+			"topic": "Bildung & Schule",
+			"icon": "📚",
+			"words": [
+				{
+					"de": "die Prüfung",
+					"en": "exam / test",
+					"article": "",
+					"plural": "Prüfungen",
+					"example": "Ich lerne für die Prüfung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9669a"
+					}
+				},
+				{
+					"de": "das Zeugnis",
+					"en": "report card / certificate",
+					"article": "",
+					"plural": "Zeugnisse",
+					"example": "Morgen bekommen die Kinder ihr Zeugnis.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9669b"
+					}
+				},
+				{
+					"de": "die Note",
+					"en": "grade / mark",
+					"article": "",
+					"plural": "Noten",
+					"example": "Er hat gute Noten in Deutsch.",
+					"tip": "1 = best in Germany",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9669c"
+					}
+				},
+				{
+					"de": "das Studium",
+					"en": "university studies",
+					"article": "",
+					"plural": "Studien",
+					"example": "Das Studium dauert drei Jahre.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9669d"
+					}
+				},
+				{
+					"de": "der Abschluss",
+					"en": "qualification / degree",
+					"article": "",
+					"plural": "Abschlüsse",
+					"example": "Ein guter Schulabschluss ist sehr wichtig.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9669e"
+					}
+				},
+				{
+					"de": "das Fach",
+					"en": "subject",
+					"article": "",
+					"plural": "Fächer",
+					"example": "Welches Fach magst du in der Schule am liebsten?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c9669f"
+					}
+				},
+				{
+					"de": "die Hausaufgabe",
+					"en": "homework",
+					"article": "",
+					"plural": "Hausaufgaben",
+					"example": "Hast du deine Hausaufgaben für die Schule schon gemacht?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966a0"
+					}
+				},
+				{
+					"de": "wiederholen",
+					"en": "to revise / repeat",
+					"article": "",
+					"plural": "-",
+					"example": "Können Sie das bitte wiederholen?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966a1"
+					}
+				},
+				{
+					"de": "nachschlagen",
+					"en": "to look up",
+					"article": "",
+					"plural": "-",
+					"example": "Ich schlage das Wort im Wörterbuch nach.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966a2"
+					}
+				},
+				{
+					"de": "die Kenntnisse",
+					"en": "knowledge / skills",
+					"article": "",
+					"plural": "-",
+					"example": "Deine Deutschkenntnisse sind sehr gut!",
+					"tip": "Usually plural",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966a3"
+					}
+				},
+				{
+					"de": "fortsetzen",
+					"en": "to continue",
+					"article": "",
+					"plural": "-",
+					"example": "Wir setzen die Behandlung am nächsten Donnerstag fort.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966a4"
+					}
+				},
+				{
+					"de": "der Fortschritt",
+					"en": "progress",
+					"article": "",
+					"plural": "Fortschritte",
+					"example": "Ich habe beim Deutschlernen große Fortschritte gemacht.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966a5"
+					}
+				},
+				{
+					"de": "die Fortbildung",
+					"en": "further training",
+					"article": "",
+					"plural": "Fortbildungen",
+					"example": "Die Fortbildung, die ich machen will, ist sehr teuer.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966a6"
+					}
+				},
+				{
+					"de": "erforderlich",
+					"en": "required / necessary",
+					"article": "",
+					"plural": "-",
+					"example": "Hier ist die Liste der erforderlichen Zutaten.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966a7"
+					}
+				},
+				{
+					"de": "die Fähigkeit",
+					"en": "ability / skill",
+					"article": "",
+					"plural": "Fähigkeiten",
+					"example": "In seiner Position braucht man die Fähigkeit, andere zu überzeugen.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966a8"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c96699"
+			}
+		},
+		{
+			"topic": "Wohnen & Alltag",
+			"icon": "🏡",
+			"words": [
+				{
+					"de": "die Einrichtung",
+					"en": "furnishings / interior",
+					"article": "",
+					"plural": "Einrichtungen",
+					"example": "Deine Wohnung ist sehr gemütlich, die Einrichtung gefällt mir.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966aa"
+					}
+				},
+				{
+					"de": "der Vermieter",
+					"en": "landlord",
+					"article": "",
+					"plural": "Vermieter",
+					"example": "Unser Vermieter ist nett.",
+					"tip": "f: die Vermieterin",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966ab"
+					}
+				},
+				{
+					"de": "der Strom",
+					"en": "electricity",
+					"article": "",
+					"plural": "-",
+					"example": "Die Stromrechnung ist diesen Monat sehr hoch.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966ac"
+					}
+				},
+				{
+					"de": "die Heizung",
+					"en": "heating",
+					"article": "",
+					"plural": "Heizungen",
+					"example": "Können Sie bitte die Heizung anstellen?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966ad"
+					}
+				},
+				{
+					"de": "aufräumen",
+					"en": "to tidy up",
+					"article": "",
+					"plural": "-",
+					"example": "Ich muss unbedingt noch meinen Schreibtisch aufräumen.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966ae"
+					}
+				},
+				{
+					"de": "renovieren",
+					"en": "to renovate",
+					"article": "",
+					"plural": "-",
+					"example": "Wir renovieren das ganze Haus.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966af"
+					}
+				},
+				{
+					"de": "reparieren",
+					"en": "to repair",
+					"article": "",
+					"plural": "-",
+					"example": "Er hat das Fahrrad repariert.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966b0"
+					}
+				},
+				{
+					"de": "anschaffen",
+					"en": "to purchase / acquire",
+					"article": "",
+					"plural": "-",
+					"example": "Wir haben uns neue Möbel angeschafft.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966b1"
+					}
+				},
+				{
+					"de": "der Nachbar",
+					"en": "neighbour",
+					"article": "",
+					"plural": "Nachbarn",
+					"example": "Die neuen Nachbarn sind sehr nett.",
+					"tip": "f: die Nachbarin",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966b2"
+					}
+				},
+				{
+					"de": "der Haushalt",
+					"en": "household / budget",
+					"article": "",
+					"plural": "Haushalte",
+					"example": "Wer macht bei euch den Haushalt?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966b3"
+					}
+				},
+				{
+					"de": "einsam",
+					"en": "lonely",
+					"article": "",
+					"plural": "-",
+					"example": "Ohne meine Familie fühle ich mich einsam.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966b4"
+					}
+				},
+				{
+					"de": "gemütlich",
+					"en": "cosy / comfortable",
+					"article": "",
+					"plural": "-",
+					"example": "Deine Wohnung ist sehr gemütlich.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966b5"
+					}
+				},
+				{
+					"de": "die Wohngemeinschaft",
+					"en": "shared flat (WG)",
+					"article": "",
+					"plural": "Wohngemeinschaften",
+					"example": "Ich wohne in einer WG mit drei anderen Studenten.",
+					"tip": "Abbrev: WG",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966b6"
+					}
+				},
+				{
+					"de": "einziehen",
+					"en": "to move in",
+					"article": "",
+					"plural": "-",
+					"example": "Im Juni ziehen unsere neuen Nachbarn ein.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966b7"
+					}
+				},
+				{
+					"de": "umziehen",
+					"en": "to move house",
+					"article": "",
+					"plural": "-",
+					"example": "Nächsten Monat ziehen wir um.",
+					"tip": "Separable",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966b8"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c966a9"
+			}
+		},
+		{
+			"topic": "Körper & Gefühle",
+			"icon": "❤️",
+			"words": [
+				{
+					"de": "sich fühlen",
+					"en": "to feel",
+					"article": "",
+					"plural": "-",
+					"example": "Wie fühlen Sie sich? - Danke, ich fühle mich wohl.",
+					"tip": "Reflexive",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966ba"
+					}
+				},
+				{
+					"de": "sich freuen",
+					"en": "to be happy / pleased",
+					"article": "",
+					"plural": "-",
+					"example": "Ich habe mich über Ihr Geschenk sehr gefreut.",
+					"tip": "sich freuen über / auf",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966bb"
+					}
+				},
+				{
+					"de": "sich ärgern",
+					"en": "to be annoyed",
+					"article": "",
+					"plural": "-",
+					"example": "Ärgern Sie sich nicht.",
+					"tip": "sich ärgern über + acc.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966bc"
+					}
+				},
+				{
+					"de": "enttäuschen",
+					"en": "to disappoint",
+					"article": "",
+					"plural": "-",
+					"example": "Leider hat mich sein Verhalten enttäuscht.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966bd"
+					}
+				},
+				{
+					"de": "die Enttäuschung",
+					"en": "disappointment",
+					"article": "",
+					"plural": "Enttäuschungen",
+					"example": "Das Ergebnis war eine große Enttäuschung.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966be"
+					}
+				},
+				{
+					"de": "die Angst",
+					"en": "fear / anxiety",
+					"article": "",
+					"plural": "Ängste",
+					"example": "Du brauchst keine Angst zu haben.",
+					"tip": "Angst haben vor + dat.",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966bf"
+					}
+				},
+				{
+					"de": "erschöpft",
+					"en": "exhausted",
+					"article": "",
+					"plural": "-",
+					"example": "Nach dem Sport bin ich immer sehr erschöpft.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966c0"
+					}
+				},
+				{
+					"de": "aufgeregt",
+					"en": "nervous / excited",
+					"article": "",
+					"plural": "-",
+					"example": "Heute hast du eine Prüfung. Bist du schon aufgeregt?",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966c1"
+					}
+				},
+				{
+					"de": "entspannend",
+					"en": "relaxing",
+					"article": "",
+					"plural": "-",
+					"example": "Der Urlaub war sehr entspannend.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966c2"
+					}
+				},
+				{
+					"de": "erleichtert",
+					"en": "relieved",
+					"article": "",
+					"plural": "-",
+					"example": "Ich bin erleichtert, dass alles so gut geklappt hat.",
+					"tip": "",
+					"_id": {
+						"$oid": "6a1aea948cd5f6cb19c966c3"
+					}
+				}
+			],
+			"_id": {
+				"$oid": "6a1aea948cd5f6cb19c966b9"
+			}
+		}
+	],
+	"updatedAt": {
+		"$date": "2026-05-30T13:48:04.082Z"
+	}
+}]
+
