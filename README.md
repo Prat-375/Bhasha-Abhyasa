@@ -383,13 +383,13 @@ flowchart LR
 
 | Environment | Frontend | Backend | Database | Who has access |
 | --- | --- | --- | --- | --- |
-| **Production** | Vercel | Render (free plan) | MongoDB Atlas, production project: real user data | Users through the website. the backend with its own database user. the operator through a read-only backup user |
+| **Production** | Vercel | Render (free plan) | MongoDB Atlas, production project: real user data | Users through the website. The backend with its own database user. The operator through a read-only backup user |
 | **Development** | personal laptop `npm run dev` | personal laptop `npm run dev` | bhasha-dev Atlas project, lesson content only and no users | Developer only: Atlas accepts the developer's IP; dev user with read/write on one database |
 
 ### Recovery targets
 
 - **RPO (data that may be lost):** target 24 hours. Today: up to 14 days of user progress, because backups are taken by hand every two weeks; automated nightly backups are planned.
-- **RTO (time the app may be down):** target 1 hour. Today: not measured. production has never been restored from a backup. Detection now takes about 5 minutes (uptime monitoring). in incident #9 it took four weeks. A timed restore drill is planned.
+- **RTO (time the app may be down):** target 1 hour. Today: not measured. Production has never been restored from a backup. Detection now takes about 5 minutes (uptime monitoring). In incident #9 it took four weeks. A timed restore drill is planned.
 
 ### Monitoring
 
