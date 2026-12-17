@@ -399,7 +399,7 @@ flowchart LR
 
 UptimeRobot calls the backend's `/api/health` endpoint every 5 minutes and emails the operator when it does not answer with success. The regular calls also keep the free backend awake, so its database connection stays open and the cluster is never paused for inactivity (incident #9).
 
-**Known gap:** `/api/health` does not check the database yet, so a database outage would not trigger an alert. A database-aware health check is planned.
+`/api/health` also pings the database. It answers `200` (`{"status":"ok","db":"up"}`) when the database responds and `503` (`{"status":"error","db":"down"}`) when it does not, so a database outage triggers the same alert. The backend only starts accepting requests after the database has connected. If it cannot connect, the process exits, so a deploy that cannot reach the database fails instead of going live.
 
 ### Runbooks and incidents
 

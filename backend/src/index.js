@@ -2,6 +2,7 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 import connectDB from "./config/db.js";
+import mongoose from "mongoose";
 import userRoutes from "./routes/userRoutes.js";
 import levelRoutes from "./routes/levelRoutes.js";
 import themeRoutes from "./routes/themeRoutes.js";
@@ -26,8 +27,6 @@ const allowedOrigins = [
   process.env.DOCKER_CLIENT_URL,
 ].filter(Boolean);
 
-connectDB();
-
 app.use(
   cors({
     origin: function (origin, callback) {
@@ -45,8 +44,16 @@ app.get("/", (req, res) => {
   res.json({ message: "Bhasha Abhyasa API is running" });
 });
 
-app.get("/api/health", (req, res) => {
-  res.status(200).json({ status: "ok" });
+app.get("/api/health", async (req, res) => {
+  if (mongoose.connection.readyState !== 1) {
+    return res.status(503).json({ status: "error", db: "down" });
+  }
+  try {
+    await mongoose.connection.db.admin().ping();
+    res.status(200).json({ status: "ok", db: "up" });
+  } catch {
+    res.status(503).json({ status: "error", db: "down" });
+  }
 });
 
 app.use("/api/auth", authRoutes);
@@ -63,6 +70,8 @@ app.use("/api/sentence", sentenceCheckRoutes);
 
 
 const PORT = process.env.PORT || 5000;
+
+await connectDB();
 
 app.listen(PORT, () => {
   console.log(`[INFO] Server running on port ${PORT}`);
