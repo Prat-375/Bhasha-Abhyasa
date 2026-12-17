@@ -41,7 +41,7 @@
 | Node.js + Express | REST API server (ES Modules) |
 | MongoDB + Mongoose | Database and ODM |
 | JWT | Authentication |
-| Nodemailer + Gmail | OTP email verification |
+| Brevo (HTTPS email API) | Password-reset emails |
 | Google Gemini API | AI translation + sentence checking |
 
 ### Infrastructure
@@ -409,7 +409,7 @@ UptimeRobot calls the backend's `/api/health` endpoint every 5 minutes and email
 
 ### Known risks
 
-Production's IP access list is open (0.0.0.0/0) because the free backend host has no fixed outgoing IP. Access is protected by strong credentials.
+Production's IP access list is open (0.0.0.0/0) because the free backend host has no fixed outgoing IP. Access is protected by strong credentials. The email API key (Brevo) is not restricted to an IP address for the same reason. It is limited to sending transactional email only.
 
 ## 📝 Data Models
 

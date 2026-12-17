@@ -2,21 +2,12 @@
 // backend/src/controllers/forgotPasswordController.js
 
 import crypto from "crypto";
-import nodemailer from "nodemailer";
 import User from "../models/User.js";
+import { sendEmail } from "../utils/sendEmail.js";
 
 // In-memory OTP store: { email: { code, expiresAt } }
 // For production use Redis or store in DB
 const otpStore = new Map();
-
-// ── Email transporter — created at request time so env vars are loaded ──
-const getTransporter = () => nodemailer.createTransport({
-  service: "gmail",
-  auth: {
-    user: process.env.EMAIL_USER,
-    pass: process.env.EMAIL_PASS,
-  },
-});
 
 // ── POST /api/auth/forgot-password ────────────────────────────
 // Sends a 6-digit OTP to the registered email
@@ -32,14 +23,13 @@ export const forgotPassword = async (req, res) => {
     }
 
     // Generate 6-digit code
-    const code = crypto.randomInt(100000, 999999).toString();
+    const code = crypto.randomInt(100000, 1000000).toString();
     const expiresAt = Date.now() + 15 * 60 * 1000; // 15 minutes
 
     otpStore.set(email.toLowerCase(), { code, expiresAt });
 
     // Send email
-    await getTransporter().sendMail({
-      from: `"Bhasha Abhyāsa" <${process.env.EMAIL_USER}>`,
+    await sendEmail({
       to: email,
       subject: "Your password reset code",
       html: `
@@ -59,8 +49,9 @@ export const forgotPassword = async (req, res) => {
 
     res.json({ message: "If this email is registered, a code has been sent." });
   } catch (err) {
-    console.error("forgotPassword error:", err);
-    res.status(500).json({ message: "Failed to send email" });
+    console.error("forgotPassword error:", err.message);
+    otpStore.delete(email.toLowerCase());
+    res.status(503).json({ message: "We could not send the email right now. Please try again in a few minutes." });
   }
 };
 
@@ -119,10 +110,15 @@ export const resetPassword = async (req, res) => {
     );
 
     otpStore.delete(email.toLowerCase());
+  } catch (err) {
+    console.error("resetPassword error:", err.message);
+    return res.status(500).json({ message: "Failed to reset password" });
+  }
 
-    // Send confirmation email
-    await getTransporter().sendMail({
-      from: `"Bhasha Abhyāsa" <${process.env.EMAIL_USER}>`,
+  // The password is already changed. The confirmation email is a courtesy:
+  // if it fails, log it, but still tell the user the reset worked.
+  try {
+    await sendEmail({
       to: email,
       subject: "Your password has been changed",
       html: `
@@ -134,10 +130,9 @@ export const resetPassword = async (req, res) => {
         </div>
       `,
     });
-
-    res.json({ message: "Password reset successfully" });
   } catch (err) {
-    console.error("resetPassword error:", err);
-    res.status(500).json({ message: "Failed to reset password" });
+    console.error("resetPassword confirmation email failed:", err.message);
   }
+
+  res.json({ message: "Password reset successfully" });
 };
