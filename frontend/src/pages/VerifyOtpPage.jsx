@@ -110,7 +110,7 @@ function VerifyOtpPage() {
         </form>
 
         <p className="section-text">
-          Didn't receive it?{" "}
+          Didn't receive it? Check your spam folder, or{" "}
           <Link to="/forgot-password">Resend code</Link>
         </p>
       </div>
