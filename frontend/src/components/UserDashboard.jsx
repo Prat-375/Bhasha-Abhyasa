@@ -1,6 +1,5 @@
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router";
-import { getToken } from "../utils/auth";
 
 const API = import.meta.env.VITE_API_URL;
 
