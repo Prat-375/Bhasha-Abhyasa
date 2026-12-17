@@ -173,7 +173,16 @@ npm run dev
 
 The log should show `MongoDB connected`. The backend runs at `http://localhost:5000`.
 
-### 5. Frontend
+### 5. Run the backend tests
+
+```bash
+cd backend
+npm test
+```
+
+The tests start their own temporary MongoDB (downloaded on the first run, about 100 MB) and never connect to Atlas.
+
+### 6. Frontend
 
 In a second terminal, from the repository root:
 
