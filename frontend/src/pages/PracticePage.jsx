@@ -1,7 +1,7 @@
 // PracticePage.jsx
 import { useState, useEffect, useCallback } from "react";
 import { useParams, Link } from "react-router";
-import { getToken, getUser } from "../utils/auth";
+import { getToken } from "../utils/auth";
 
 const API = import.meta.env.VITE_API_URL;
 
@@ -318,7 +318,6 @@ function MixedCountPicker({ color, onStart }) {
 
 // ─── Sentence Check Component ──────────────────────────────────────────────────
 function SentenceCheck({ level, color }) {
-  const user = getUser();
   const [phase, setPhase]           = useState("idle"); // idle | loading | writing | checking | result | error | locked | ratelimit
   const [sentence, setSentence]     = useState(null);
   const [userAnswer, setUserAnswer] = useState("");
@@ -603,7 +602,6 @@ function SentenceCheck({ level, color }) {
 
 // ─── Tab content ───────────────────────────────────────────────────────────────
 function TabContent({ level, color, activeTab }) {
-  const [quizUrl, setQuizUrl]         = useState(null);
   const [quizType, setQuizType]       = useState(null);
   const [questions, setQuestions]     = useState(null);
   const [loadingQuiz, setLoadingQuiz] = useState(false);
@@ -630,7 +628,7 @@ function TabContent({ level, color, activeTab }) {
       const r = await fetch(url);
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       const data = await r.json();
-      setQuestions(data.questions); setQuizType(type); setQuizUrl(url);
+      setQuestions(data.questions); setQuizType(type);
     } catch (e) {
       setQuizError(e.message);
     } finally {
@@ -638,7 +636,7 @@ function TabContent({ level, color, activeTab }) {
     }
   };
 
-  const resetQuiz = () => { setQuestions(null); setQuizUrl(null); setQuizType(null); setQuizError(null); };
+  const resetQuiz = () => { setQuestions(null); setQuizType(null); setQuizError(null); };
 
   if (loadingQuiz) return (
     <div className="quiz-loading">

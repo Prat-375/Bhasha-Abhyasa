@@ -148,7 +148,7 @@ function TopicSelect({ topics, lessonProgress, level, color, glow, onSelect }) {
 }
 
 // ─── Stacked Flashcard Screen ──────────────────────────────────────────────────
-function FlashcardScreen({ topic, topicIndex, color, glow, level, lessonProgress, onProgressUpdate, onBack }) {
+function FlashcardScreen({ topic, topicIndex, color, glow, level, onProgressUpdate, onBack }) {
   const [queue, setQueue]         = useState(() => topic.words.map((_, i) => i));
   const [flipped, setFlipped]     = useState(false);
   const [flyDir, setFlyDir]       = useState(null);
@@ -159,7 +159,6 @@ function FlashcardScreen({ topic, topicIndex, color, glow, level, lessonProgress
   const total     = topic.words.length;
   const remaining = queue.length;
   const topIdx    = queue[0];
-  const word      = topic.words[topIdx];
 
   const flyAway = (dir, callback) => {
     if (animating) return;
@@ -445,7 +444,7 @@ function GrammarExercise({ exercises, color, lessonIndex, lessonId, level, onCom
 }
 
 // ─── Blackboard Slide ─────────────────────────────────────────────────────────
-function BlackboardSlide({ items, color, title }) {
+function BlackboardSlide({ items, color }) {
   const [startIndex, setStartIndex] = useState(0);
 
   const getVisible = () => {
@@ -672,7 +671,7 @@ function GrammarSection({ level, color, glow, lessonProgress, onProgressUpdate }
 }
 
 // ─── Sub nav ───────────────────────────────────────────────────────────────────
-function SubNav({ active, onChange, color, glow }) {
+function SubNav({ active, onChange, color }) {
   return (
     <div className="gs-subnav">
       {[
