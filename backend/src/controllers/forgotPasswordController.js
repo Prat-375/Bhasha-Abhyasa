@@ -67,7 +67,13 @@ export const verifyOtp = async (req, res) => {
     otpStore.delete(email.toLowerCase());
     return res.status(400).json({ message: "Code has expired. Please request a new one." });
   }
+  
   if (entry.code !== code.trim()) {
+    entry.attempts = (entry.attempts || 0) + 1;
+    if (entry.attempts >= 5) {
+      otpStore.delete(email.toLowerCase());
+      return res.status(429).json({ message: "Too many wrong codes. Please request a new one." });
+    }
     return res.status(400).json({ message: "Invalid code. Please try again." });
   }
 
