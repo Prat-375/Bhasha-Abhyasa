@@ -10,12 +10,12 @@ Numbers are permanent IDs: they are never reused or renumbered.
 | 20 | 2026-12-17 | Known vulnerabilities in production dependencies (database driver, web framework internals) | Medium | Partly resolved: 5 → 3 by patch updates. The driver fix needs a major upgrade (planned) | – |
 | 19 | 2026-12-17 | Password-reset code could be guessed: no limit on wrong attempts | High | Resolved the same day: code deleted after 5 wrong attempts; regression test added | – |
 | 18 | 2026-12-17 | New email API key not allowed to send transactional email | Low | Resolved: permission added, key kept limited to sending email | – |
-| 17 | 2026-12-17 | Deploy failed: connection options pasted twice into the database connection string | Low | Resolved. the failed deploy never went live | – |
+| 17 | 2026-12-17 | Deploy failed: connection options pasted twice into the database connection string | Low | Resolved. The failed deploy never went live | – |
 | 16 | 2026-12-17 | New production database password printed in an error message during a connection test | Medium | Resolved: password changed before the new user was ever used | – |
 | 15 | 2026-12-15 | Live app connected to production with full admin rights | Medium | Resolved: app moved to a read/write user on one database, admin user deleted | – |
 | 14 | 2026-12-14 | Dev database password shown in an error message, shared in a screenshot | Medium | Resolved: user recreated with least privilege, admin user deleted | [Credentials exposed](2026-10-16-db-credentials-exposed.md) |
 | 13 | 2026-12-14 | Password-reset email never sent in production (hosting blocks SMTP) | High | Resolved: email sent over an HTTPS API with a 10-second timeout | [Password-reset email](2026-12-14-password-reset-email-blocked.md) |
-| 12 | 2026-12-14 | Password-manager master password forgotten. secrets and backup passphrase locked | High | Resolved: secrets rebuilt from their sources, new backup taken | [Unusable backups](2026-10-16-unreadable-encrypted-backup.md) |
+| 12 | 2026-12-14 | Password-manager master password forgotten. Secrets and backup passphrase locked | High | Resolved: secrets rebuilt from their sources, new backup taken | [Unusable backups](2026-10-16-unreadable-encrypted-backup.md) |
 | 11 | 2026-12-14 | Work laptop dead | High | Recovered. Old disk still to be wiped | – |
 | 10 | 2026-11-17 – 2026-12-14 | Dev database auto-paused after 30 idle days | Low | Resolved | – |
 | 9 | 2026-11-16 – 2026-12-14 | Production down about 4 weeks: database auto-paused, no alert | High | Resolved: uptime alert added; health check now reports database outages (503) | [Production outage](2026-12-14-prod-outage-atlas-autopause.md) |
@@ -24,7 +24,7 @@ Numbers are permanent IDs: they are never reused or renumbered.
 | 6 | 2026-10-16 | "bad auth" right after rotating a database password | Low | Resolved | – |
 | 5 | 2026-10-16 | Production database password shown in a shared screenshot | High | Resolved: rotated within minutes | [Credentials exposed](2026-10-16-db-credentials-exposed.md) |
 | 4 | 2026-10-16 | Shell variable empty after pasting a secret | Low | Resolved | – |
-| 3 | 2026-10-16 | Local project folders deleted. production secrets existed only in the hosting dashboard | High | Resolved | – |
+| 3 | 2026-10-16 | Local project folders deleted. Production secrets existed only in the hosting dashboard | High | Resolved | – |
 | 2 | 2026-10-16 | Package manager error: HashiCorp repository signing key missing | Low | Open: fix before installing Terraform | – |
 | 1 | 2026-10-16 | Docker Compose missing and Docker permission denied on WSL2 | Low | Resolved | – |
 
