@@ -126,6 +126,16 @@ bhasha_abhyasa/
 - **A MongoDB database:** a local Docker container (below) or a MongoDB Atlas cluster
 - *Optional:* a Google Gemini API key (AI features) and email settings (password reset). The app runs without them; only those features are off.
 
+### Quick start with Docker
+
+With Docker installed and `backend/.env` created (step 4 below; only `JWT_SECRET` is required), the whole app runs with one command, against a local database:
+
+```bash
+docker compose up --build
+```
+
+Open <http://localhost:8080>. `docker compose down` stops it and keeps the data; `docker compose down -v` also deletes the local database. The steps below run the parts one by one instead.
+
 ### 1. Clone
 
 ```bash

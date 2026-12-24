@@ -1,22 +1,65 @@
+# Local development: the whole app with one command, no Atlas and no IP access list.
+#   docker compose up --build      start everything, open http://localhost:8080
+#   docker compose down            stop (data is kept)
+#   docker compose down -v         stop and delete the local database
+# Needs backend/.env with at least JWT_SECRET (see Getting Started, step 4).
+
 services:
+  mongo:
+    image: mongo:8
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  # Loads the lesson content from backend/seed into the local database.
+  # Upsert: running it on every start changes nothing once the content is there.
+  seed:
+    image: mongo:8
+    depends_on:
+      mongo:
+        condition: service_healthy
+    volumes:
+      - ./backend/seed:/seed:ro
+    command:
+      - sh
+      - -c
+      - |
+        for f in /seed/*.json; do
+          c=$$(basename "$$f" .json)
+          mongoimport --uri mongodb://mongo:27017/Bhasha_abhyasha_config --collection "$$c" --file "$$f" --jsonArray --mode=upsert --quiet
+          echo "seeded $$c"
+        done
+    restart: "no"
+
   backend:
     build: ./backend
-    container_name: ba-backend
     env_file:
-      - ./backend/.env
-    ports:
-      - "5000:5000"
-    healthcheck:
-      test: ["CMD", "node", "-e", "fetch('http://localhost:5000/api/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
-      interval: 10s
-      timeout: 5s
-      retries: 6
-      start_period: 20s
+      - path: ./backend/.env
+        required: false
+    environment:
+      # These win over backend/.env, so a dev or Atlas URI in .env is never used here.
+      MONGO_URI: mongodb://mongo:27017/Bhasha_abhyasha_config
+      DOCKER_CLIENT_URL: http://localhost:8080
+      NODE_ENV: development
+    depends_on:
+      mongo:
+        condition: service_healthy
+      seed:
+        condition: service_completed_successfully
+    # No published port: the browser reaches the API only through the frontend's /api proxy.
 
   frontend:
     build: ./frontend
-    container_name: ba-frontend
     ports:
-      - "8080:8080"
+      # Bound to this machine only, not to the local network.
+      - "127.0.0.1:8080:8080"
     depends_on:
-      - backend
+      backend:
+        condition: service_healthy
+
+volumes:
+  mongo-data:
