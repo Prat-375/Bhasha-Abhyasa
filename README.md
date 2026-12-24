@@ -175,6 +175,8 @@ The log should show `MongoDB connected`. The backend runs at `http://localhost:5
 
 ### 5. Run the backend tests
 
+In a new terminal, from the repository root:
+
 ```bash
 cd backend
 npm test
@@ -452,11 +454,17 @@ Production's IP access list is open (0.0.0.0/0) because the free backend host ha
 
 ## 🤝 Contributing
 
-1. Fork the repository
-2. Create your feature branch: `git checkout -b feature/amazing-feature`
-3. Commit your changes: `git commit -m 'Add amazing feature'`
-4. Push to the branch: `git push origin feature/amazing-feature`
-5. Open a Pull Request
+`main` is protected: every change goes through a pull request.
+
+1. Start every branch from an up-to-date `main`:
+   ```bash
+   git checkout main && git pull --ff-only && git checkout -b feat/short-description
+   ```
+   Prefixes: `feat/`, `fix/`, `docs/`, `chore/`, `test/`.
+2. Before pushing: `npm test` in `backend/` and `npm run lint` in `frontend/` must pass.
+3. Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/), e.g. `fix: limit wrong reset-code attempts to 5`.
+4. Open a pull request and fill in the template. Pull requests are squash-merged; keep the title in the same format.
+5. After the merge, delete the branch. Use `git branch -D <branch>`: after a squash merge Git does not recognise the branch as merged.
 
 ---
 
