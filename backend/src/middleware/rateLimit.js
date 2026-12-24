@@ -1,4 +1,4 @@
-import { rateLimit } from "express-rate-limit";
+import { rateLimit, ipKeyGenerator } from "express-rate-limit";
 
 // Limits can be changed per environment (tests use high limits); defaults are for production.
 const fromEnv = (name, fallback) => {
@@ -6,7 +6,20 @@ const fromEnv = (name, fallback) => {
   return Number.isInteger(value) && value > 0 ? value : fallback;
 };
 
+// On Render the number of proxies in front of the app is not fixed, so req.ip is not reliable there.
+// Render's edge (Cloudflare) puts the visitor's address in True-Client-IP and overwrites any value a
+// visitor sends. Set CLIENT_IP_HEADER=true-client-ip on Render only: elsewhere (Docker, a VM) nothing
+// overwrites that header, and trusting it would let visitors choose their own address.
+const clientIpHeader = process.env.CLIENT_IP_HEADER?.toLowerCase();
+
+const visitorKey = (req) => {
+  const fromHeader = clientIpHeader ? req.headers[clientIpHeader] : undefined;
+  const ip = typeof fromHeader === "string" && fromHeader.trim() ? fromHeader.split(",")[0].trim() : req.ip;
+  return ipKeyGenerator(ip); // IPv6 addresses are grouped by /56, so one visitor cannot rotate addresses
+};
+
 const common = {
+  keyGenerator: visitorKey,
   standardHeaders: "draft-8", // tells clients how many tries are left
   legacyHeaders: false,
 };
