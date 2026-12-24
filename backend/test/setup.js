@@ -1,6 +1,10 @@
 // Runs before every test file: start a throwaway MongoDB in memory and connect to it.
 // Tests never see MONGO_URI, so they cannot reach Atlas by accident.
 import { beforeAll, afterAll, afterEach } from "vitest";
+
+// High limits for the normal tests; rateLimit.test.js sets its own low ones.
+process.env.AUTH_RATE_LIMIT ??= "1000";
+process.env.RESET_EMAIL_RATE_LIMIT ??= "1000";
 import mongoose from "mongoose";
 import { MongoMemoryServer } from "mongodb-memory-server";
 

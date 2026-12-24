@@ -1,0 +1,28 @@
+import { rateLimit } from "express-rate-limit";
+
+// Limits can be changed per environment (tests use high limits); defaults are for production.
+const fromEnv = (name, fallback) => {
+  const value = Number(process.env[name]);
+  return Number.isInteger(value) && value > 0 ? value : fallback;
+};
+
+const common = {
+  standardHeaders: "draft-8", // tells clients how many tries are left
+  legacyHeaders: false,
+};
+
+// Login, signup, reset code checks: 20 tries per visitor in 15 minutes. Slows down password guessing.
+export const authLimiter = rateLimit({
+  ...common,
+  windowMs: 15 * 60 * 1000,
+  limit: fromEnv("AUTH_RATE_LIMIT", 20),
+  message: { message: "Too many attempts. Please wait 15 minutes and try again." },
+});
+
+// Reset emails: 5 per visitor per hour, so nobody can use up the daily email quota (follow-up to incident #19).
+export const resetEmailLimiter = rateLimit({
+  ...common,
+  windowMs: 60 * 60 * 1000,
+  limit: fromEnv("RESET_EMAIL_RATE_LIMIT", 5),
+  message: { message: "Too many reset emails requested. Please try again in an hour." },
+});

@@ -433,6 +433,8 @@ UptimeRobot calls the backend's `/api/health` endpoint every 5 minutes and email
 
 Production's IP access list is open (0.0.0.0/0) because the free backend host has no fixed outgoing IP. Access is protected by strong credentials. The email API key (Brevo) is not restricted to an IP address for the same reason. It is limited to sending transactional email only.
 
+Login, signup and password-reset requests are rate-limited per visitor (20 tries per 15 minutes, 5 reset emails per hour). The counters live in the backend's memory, so they reset on every deploy and would not be shared if the backend ran on several instances.
+
 ## 📝 Data Models
 
 ### Vocabulary Word
