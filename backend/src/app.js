@@ -12,8 +12,13 @@ import vocabRoutes from "./routes/vocabRoutes.js";
 import grammarRoutes from "./routes/grammarRoutes.js";
 import quizRoutes          from "./routes/quizRoutes.js";
 import forgotPasswordRoutes from "./routes/forgotPasswordRoutes.js";
+import { authLimiter, resetEmailLimiter } from "./middleware/rateLimit.js";
 
 const app = express();
+
+// The app always runs behind exactly one proxy (Render, or nginx in Docker). Trusting one hop makes
+// req.ip the visitor's address instead of the proxy's; trusting more would let visitors fake it.
+app.set("trust proxy", Number(process.env.TRUST_PROXY ?? 1));
 
 const allowedOrigins = [
   process.env.CLIENT_URL,
@@ -50,6 +55,8 @@ app.get("/api/health", async (req, res) => {
   }
 });
 
+app.use("/api/auth", authLimiter);
+app.use("/api/auth/forgot-password", resetEmailLimiter);
 app.use("/api/auth", authRoutes);
 app.use("/api/levels", levelRoutes);
 app.use("/api/themes", themeRoutes);
