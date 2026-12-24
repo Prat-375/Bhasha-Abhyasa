@@ -37,6 +37,8 @@ chmod 600 ~/.bhasha/prod.env
 sed 's#://[^@]*@#://USER:***@#' ~/.bhasha/prod.env   # check without showing the password
 ```
 
+Expected: exactly one line, starting with `PROD_URI=mongodb+srv://USER:***@`. If `PROD_URI=` appears twice or the line contains another `NAME=`, fix the file before running anything: a malformed connection string makes the tools print it, password included, in their error message (incident #16).
+
 ### 3. Record the current counts (read-only)
 
 ```bash
