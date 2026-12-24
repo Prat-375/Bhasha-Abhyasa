@@ -1,4 +1,13 @@
+# Only package files and src/ are copied, but keep the build context small and secret-free too.
 node_modules
 .env
+.env.*
+!.env.example
 .git
-npm-debug.log
+test
+seed
+coverage
+vitest.config.js
+npm-debug.log*
+Dockerfile
+.dockerignore
