@@ -1,7 +1,6 @@
 import express from "express";
 import cors from "cors";
 import mongoose from "mongoose";
-import userRoutes from "./routes/userRoutes.js";
 import levelRoutes from "./routes/levelRoutes.js";
 import themeRoutes from "./routes/themeRoutes.js";
 import practiceQuestionRoutes from "./routes/practiceQuestionRoutes.js";
@@ -52,7 +51,6 @@ app.get("/api/health", async (req, res) => {
 });
 
 app.use("/api/auth", authRoutes);
-app.use("/api/users", userRoutes);
 app.use("/api/levels", levelRoutes);
 app.use("/api/themes", themeRoutes);
 app.use("/api/practice-questions", practiceQuestionRoutes);
