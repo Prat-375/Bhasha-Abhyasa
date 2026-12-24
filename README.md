@@ -426,6 +426,7 @@ UptimeRobot calls the backend's `/api/health` endpoint every 5 minutes and email
 
 - [Backup and restore runbook](docs/runbooks/backup-restore.md)
 - [Incident log and postmortems](docs/incidents/README.md)
+- [Drill: bad database connection and outage](docs/drills/2026-12-24-bad-database-uri.md)
 - Every change goes through a pull request; `main` is protected.
 
 ### Known risks
