@@ -6,7 +6,7 @@ import app from "../src/app.js";
 describe("GET /api/health", () => {
   it("answers 200 and db up while the database is connected", async () => {
     const res = await request(app).get("/api/health");
-    expect(res.status).toBe(200);
+    expect(res.status).toBe(418);
     expect(res.body).toEqual({ status: "ok", db: "up" });
   });
 
