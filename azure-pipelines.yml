@@ -1,5 +1,5 @@
 # Continuous integration: runs on every pull request to main and on every push to main.
-# A red result means: do not merge. Nothing here deploys; deploying stays with Render and Vercel for now.
+# A red result means: do not merge. Nothing here deploys, deploying stays with Render and Vercel for now.
 
 trigger:
   branches:
