@@ -1,0 +1,69 @@
+# Continuous integration: runs on every pull request to main and on every push to main.
+# A red result means: do not merge. Nothing here deploys, deploying stays with Render and Vercel for now.
+
+trigger:
+  branches:
+    include: [main]
+
+pr:
+  branches:
+    include: [main]
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  NODE_VERSION: '24.x'
+
+jobs:
+  - job: backend
+    displayName: 'Backend: install, audit, test'
+    timeoutInMinutes: 15
+    steps:
+      - task: NodeTool@0
+        displayName: 'Use Node $(NODE_VERSION)'
+        inputs:
+          versionSpec: $(NODE_VERSION)
+
+      - script: npm ci
+        displayName: 'Install exactly what the lockfile says'
+        workingDirectory: backend
+
+      # Fails on high or critical findings in what runs in production. Moderate ones show in the log.
+      - script: npm audit --omit=dev --audit-level=high
+        displayName: 'Audit production dependencies'
+        workingDirectory: backend
+
+      # Tests use their own in-memory MongoDB; no secrets, no Atlas.
+      - script: npx vitest run --reporter=default --reporter=junit --outputFile.junit=test-results.xml
+        displayName: 'Run API tests'
+        workingDirectory: backend
+
+      - task: PublishTestResults@2
+        displayName: 'Show test results in the pipeline'
+        condition: succeededOrFailed()
+        inputs:
+          testResultsFormat: JUnit
+          testResultsFiles: backend/test-results.xml
+          testRunTitle: 'Backend API tests'
+
+  - job: frontend
+    displayName: 'Frontend: install, lint, build'
+    timeoutInMinutes: 15
+    steps:
+      - task: NodeTool@0
+        displayName: 'Use Node $(NODE_VERSION)'
+        inputs:
+          versionSpec: $(NODE_VERSION)
+
+      - script: npm ci
+        displayName: 'Install exactly what the lockfile says'
+        workingDirectory: frontend
+
+      - script: npm run lint
+        displayName: 'Lint'
+        workingDirectory: frontend
+
+      - script: npm run build
+        displayName: 'Build'
+        workingDirectory: frontend
