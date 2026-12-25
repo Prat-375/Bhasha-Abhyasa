@@ -1,0 +1,2 @@
+# Secret for the Jenkins agent; created by hand from the node page in Jenkins
+agent.env
