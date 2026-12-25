@@ -1,0 +1,35 @@
+# Local Jenkins for learning (plan step 27a). Separate from the app's docker-compose.yml.
+#   docker compose -f jenkins/compose.yml up -d controller     first start, then the setup wizard
+#   docker compose -f jenkins/compose.yml up -d                 controller + agent (after jenkins/agent.env exists)
+#   docker compose -f jenkins/compose.yml down                  stop (data in the volume is kept)
+#
+# Builds run on the agent, never on the controller. Neither container gets the Docker socket:
+# access to /var/run/docker.sock is root access to this laptop.
+
+services:
+  controller:
+    image: jenkins/jenkins:lts-jdk21
+    ports:
+      - "127.0.0.1:8081:8080"   # Jenkins UI; 8080 is taken by the app's frontend
+    volumes:
+      - jenkins-home:/var/jenkins_home
+    environment:
+      JAVA_OPTS: -Djenkins.install.runSetupWizard=true
+    restart: unless-stopped
+
+  agent:
+    build: ./agent
+    depends_on:
+      - controller
+    env_file:
+      - path: agent.env         # JENKINS_SECRET from the node page in Jenkins; never committed
+        required: false
+    environment:
+      JENKINS_URL: http://controller:8080
+      JENKINS_AGENT_NAME: node24-agent
+      JENKINS_WEB_SOCKET: "true"
+      JENKINS_AGENT_WORKDIR: /home/jenkins/agent
+    restart: unless-stopped
+
+volumes:
+  jenkins-home:
