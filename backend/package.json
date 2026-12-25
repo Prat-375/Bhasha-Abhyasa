@@ -4,7 +4,7 @@
   "description": "Bhasha Abhyasa backend",
   "main": "src/index.js",
   "engines": {
-    "node": "^20.19.0 || >=22.12.0"
+    "node": "24.x"
   },
   "type": "module",
   "scripts": {
