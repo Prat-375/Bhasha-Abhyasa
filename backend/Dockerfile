@@ -22,6 +22,9 @@ COPY --chown=1000:0 src ./src
 # Never run as root.
 USER 1000
 
+# Links the image on GitHub Container Registry to this repository.
+LABEL org.opencontainers.image.source="https://github.com/Prat-375/Bhasha-Abhyasa"
+
 EXPOSE 5000
 
 # Uses Node's built-in fetch, so the image needs no curl.
