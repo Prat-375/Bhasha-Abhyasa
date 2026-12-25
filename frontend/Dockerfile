@@ -19,6 +19,9 @@ ENV BACKEND_URL=http://backend:5000 \
     NGINX_RESOLVER=127.0.0.11
 COPY nginx.conf.template /etc/nginx/templates/default.conf.template
 COPY --from=build /app/dist /usr/share/nginx/html
+# Links the image on GitHub Container Registry to this repository.
+LABEL org.opencontainers.image.source="https://github.com/Prat-375/Bhasha-Abhyasa"
+
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
   CMD wget -q -O /dev/null http://127.0.0.1:8080/ || exit 1

@@ -67,3 +67,33 @@ jobs:
       - script: npm run build
         displayName: 'Build'
         workingDirectory: frontend
+
+  # Builds both images on every run, so a broken Dockerfile turns a pull request red.
+  # Pushes only from main, tagged with the commit SHA, so every image can be traced to one commit.
+  - job: images
+    displayName: 'Images: build, push on main'
+    dependsOn: [backend, frontend]
+    timeoutInMinutes: 20
+    variables:
+      REGISTRY: ghcr.io/prat-375
+      TAG: $(Build.SourceVersion)
+      IS_MAIN_PUSH: $[and(eq(variables['Build.SourceBranch'], 'refs/heads/main'), ne(variables['Build.Reason'], 'PullRequest'))]
+    steps:
+      - script: |
+          docker build --label org.opencontainers.image.revision=$(TAG) -t $(REGISTRY)/bhasha-abhyasa-backend:$(TAG) backend
+          docker build --label org.opencontainers.image.revision=$(TAG) -t $(REGISTRY)/bhasha-abhyasa-frontend:$(TAG) frontend
+          docker images "$(REGISTRY)/*"
+        displayName: 'Build backend and frontend images'
+
+      - task: Docker@2
+        displayName: 'Log in to GitHub Container Registry'
+        condition: and(succeeded(), eq(variables.IS_MAIN_PUSH, 'True'))
+        inputs:
+          command: login
+          containerRegistry: ghcr-push
+
+      - script: |
+          docker push $(REGISTRY)/bhasha-abhyasa-backend:$(TAG)
+          docker push $(REGISTRY)/bhasha-abhyasa-frontend:$(TAG)
+        displayName: 'Push images tagged with the commit SHA'
+        condition: and(succeeded(), eq(variables.IS_MAIN_PUSH, 'True'))
