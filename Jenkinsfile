@@ -1,82 +1,60 @@
+// The same checks as azure-pipelines.yml, on a self-run Jenkins (plan step 27b).
+// Runs on the Node 24 agent; the controller has no executors. No secrets are needed.
 pipeline {
-    agent any
+    agent { label 'node24' }
+
+    options {
+        timestamps()
+        timeout(time: 20, unit: 'MINUTES')
+        disableConcurrentBuilds()
+        buildDiscarder(logRotator(numToKeepStr: '20'))
+    }
+
+    // GitHub cannot reach a laptop, so Jenkins asks GitHub for new commits every 5 minutes instead.
+    triggers {
+        pollSCM('H/5 * * * *')
+    }
 
     stages {
-        stage('Checkout') {
+        stage('Backend: install') {
             steps {
-                checkout scm
+                dir('backend') { sh 'npm ci' }
             }
         }
-
-        stage('Create env file') {
+        stage('Backend: audit') {
             steps {
-                withCredentials([file(credentialsId: 'backend-env-file', variable: 'ENV_FILE')]) {
-                    sh '''
-                        mkdir -p backend
-                        cp "$ENV_FILE" backend/.env
-                        chmod 600 backend/.env
-
-                        grep -q '^MONGO_URI=' backend/.env && echo "MONGO_URI exists" || (echo "MONGO_URI missing" && exit 1)
-                    '''
+                // Fails on high or critical findings in production dependencies, like the Azure pipeline.
+                dir('backend') { sh 'npm audit --omit=dev --audit-level=high' }
+            }
+        }
+        stage('Backend: test') {
+            steps {
+                dir('backend') {
+                    sh 'npx vitest run --reporter=default --reporter=junit --outputFile.junit=test-results.xml'
                 }
             }
         }
-
-        stage('Deploy') {
+        stage('Frontend: install') {
             steps {
-                sh '''
-                    docker compose down || true
-                    docker rm -f ba-backend ba-frontend || true
-                    docker compose up -d --build --force-recreate
-                '''
+                dir('frontend') { sh 'npm ci' }
             }
         }
-
-        stage('Wait for Backend') {
+        stage('Frontend: lint') {
             steps {
-                sh '''
-                    echo "Waiting for backend to become healthy..."
-
-                    timeout=120
-                    elapsed=0
-
-                    while true; do
-                        status=$(docker inspect --format='{{if .State.Health}}{{.State.Health.Status}}{{else}}no-healthcheck{{end}}' ba-backend 2>/dev/null || echo "missing")
-
-                        echo "Current backend status: $status"
-
-                        if [ "$status" = "healthy" ]; then
-                            echo "Backend is healthy"
-                            break
-                        fi
-
-                        if [ "$status" = "unhealthy" ] || [ "$status" = "missing" ]; then
-                            echo "Backend failed to start"
-                            docker compose ps -a
-                            docker logs ba-backend || true
-                            exit 1
-                        fi
-
-                        if [ $elapsed -ge $timeout ]; then
-                            echo "Timed out waiting for backend"
-                            docker compose ps -a
-                            docker logs ba-backend || true
-                            exit 1
-                        fi
-
-                        sleep 5
-                        elapsed=$((elapsed + 5))
-                    done
-                '''
+                dir('frontend') { sh 'npm run lint' }
             }
         }
-
-        stage('Verify') {
+        stage('Frontend: build') {
             steps {
-                sh '''
-                    docker compose ps -a
-                '''
+                dir('frontend') { sh 'npm run build' }
             }
+        }
+    }
+
+    post {
+        always {
+            junit allowEmptyResults: true, testResults: 'backend/test-results.xml'
+            cleanWs()
         }
     }
 }
