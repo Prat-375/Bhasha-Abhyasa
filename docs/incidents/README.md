@@ -7,7 +7,9 @@ Numbers are permanent IDs: they are never reused or renumbered.
 
 | # | Date | Problem | Severity | Status | Write-up |
 | --- | --- | --- | --- | --- | --- |
-| 20 | 2026-12-17 | Known vulnerabilities in production dependencies (database driver, web framework internals) | Medium | Partly resolved: 5 → 3 by patch updates. The driver fix needs a major upgrade (planned) | – |
+| 22 | 2026-12-25 | Rate limiter counted proxy addresses instead of visitors on the hosting platform | Medium | Resolved the same day: visitors identified by the header the platform's edge sets; checked live, including that the header cannot be faked | – |
+| 21 | 2026-12-25 | Unused API route listed every user with email and password hash; content could be added without login | High | Resolved the same day: routes removed, tests added; only the operator's own test accounts were affected | – |
+| 20 | 2026-12-17 | Known vulnerabilities in production dependencies (database driver, web framework internals) | Medium | Resolved: 5 → 0 by patch updates and a major upgrade of the database library | – |
 | 19 | 2026-12-17 | Password-reset code could be guessed: no limit on wrong attempts | High | Resolved the same day: code deleted after 5 wrong attempts; regression test added | – |
 | 18 | 2026-12-17 | New email API key not allowed to send transactional email | Low | Resolved: permission added, key kept limited to sending email | – |
 | 17 | 2026-12-17 | Deploy failed: connection options pasted twice into the database connection string | Low | Resolved. The failed deploy never went live | – |
@@ -38,3 +40,5 @@ Numbers are permanent IDs: they are never reused or renumbered.
 - **Check a secret's format before using it, without printing it** (#16, #17).
 - **Reading nearby code finds problems nobody reported** (#19).
 - **Dependencies age silently. Check them on every change** (#20).
+- **Unused code is still attack surface: remove routes nobody calls** (#21).
+- **Check behaviour in production, not configuration: the tests passed and the setting looked right** (#22).
