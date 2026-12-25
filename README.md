@@ -121,7 +121,7 @@ bhasha_abhyasa/
 
 ### Prerequisites
 
-- **Node.js 22.12+** (or 20.19+), required by Vite 8
+- **Node.js 24** (the same version as production and the Docker images)
 - **Docker**, used by the seed script, and for a local test database
 - **A MongoDB database:** a local Docker container (below) or a MongoDB Atlas cluster
 - *Optional:* a Google Gemini API key (AI features) and email settings (password reset). The app runs without them; only those features are off.

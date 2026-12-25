@@ -32,7 +32,8 @@ app.use(
       if (!origin || allowedOrigins.includes(origin)) {
         return callback(null, true);
       }
-      return callback(new Error("Not allowed by CORS"));
+      // Unknown origin: answer without CORS headers, so the browser blocks it. No error, no stack trace in the logs.
+      return callback(null, false);
     },
     credentials: true,
   })
