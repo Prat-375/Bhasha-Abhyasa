@@ -36,6 +36,10 @@ resource "azurerm_storage_account" "tfstate" {
     }
   }
 
+  lifecycle {
+    prevent_destroy = true # state storage is deleted only deliberately, as the very last teardown step
+  }
+
   tags = var.tags
 }
 
